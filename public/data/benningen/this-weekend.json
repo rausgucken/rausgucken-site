@@ -1,37 +1,68 @@
 {
   "subset": "this-weekend",
-  "generated_at": "2026-11-29T06:00:02.242134+01:00",
-  "event_count": 1,
+  "generated_at": "2026-11-30T06:00:02.032003+01:00",
+  "event_count": 2,
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
   "events": [
     {
-      "id": "d459abb3727b8819",
-      "title": "Seniorenadvent",
-      "date_start": "2026-11-29",
+      "id": "20dd04017daac293",
+      "title": "Weihnachtskonzert",
+      "date_start": "2026-12-05",
       "date_end": null,
       "time": "13:00",
-      "description": "In der Gemeindehalle findet der Seniorenadvent statt, ein Veranstaltungsort für intergenerationale Treffen und Unterhaltung.",
+      "description": "In der Gemeindehalle findet ein Weihnachtskonzert statt, das Musikanten von verschiedenen Genres präsentieren wird. Ein familienfreundliches Programm für alle Altersgruppen.",
       "location": "Gemeindehalle",
       "price": null,
-      "age_min": null,
+      "age_min": 4,
       "age_max": null,
-      "tags": [],
-      "link": "https://exchange.cmcitymedia.de/benningen/veranstaltungenIcal.php?id=58762964",
-      "original_url": "https://exchange.cmcitymedia.de/benningen/veranstaltungenIcal.php?id=58762964",
+      "tags": [
+        "Familie"
+      ],
+      "link": "https://exchange.cmcitymedia.de/benningen/veranstaltungenIcal.php?id=58762965",
+      "original_url": "https://exchange.cmcitymedia.de/benningen/veranstaltungenIcal.php?id=58762965",
       "source": "benningen_stadt",
       "city": "benningen",
-      "slug": "seniorenadvent-2026-11-29-benn",
+      "slug": "weihnachtskonzert-2026-12-05-benn",
       "weekdays": [
-        0
+        6
       ],
-      "scraped_at": "2026-11-29T02:04:20.746199+01:00",
+      "scraped_at": "2026-11-30T02:02:54.810518+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
       "sponsored": false,
       "editorial_tip": null,
       "source_label": "Gemeinde Benningen am Neckar",
-      "canonical_url": "https://www.rausgucken.de/benningen/events/seniorenadvent-2026-11-29-benn"
+      "canonical_url": "https://www.rausgucken.de/benningen/events/weihnachtskonzert-2026-12-05-benn"
+    },
+    {
+      "id": "0c9959fb48e281fb",
+      "title": "Christmasjazz",
+      "date_start": "2026-12-06",
+      "date_end": null,
+      "time": "13:00",
+      "description": "In dieser Veranstaltung wird Jazzmusik im Kelter zu Weihnachtsstimmung verklärt. Ein unverwechselbarer Sound rundet den traditionellen Weihnachtsgemütsrausch ab.",
+      "location": "Kelter",
+      "price": null,
+      "age_min": null,
+      "age_max": null,
+      "tags": [],
+      "link": "https://exchange.cmcitymedia.de/benningen/veranstaltungenIcal.php?id=58840055",
+      "original_url": "https://exchange.cmcitymedia.de/benningen/veranstaltungenIcal.php?id=58840055",
+      "source": "benningen_stadt",
+      "city": "benningen",
+      "slug": "christmasjazz-2026-12-06-benn",
+      "weekdays": [
+        0
+      ],
+      "scraped_at": "2026-11-30T02:02:54.810530+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": false,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Gemeinde Benningen am Neckar",
+      "canonical_url": "https://www.rausgucken.de/benningen/events/christmasjazz-2026-12-06-benn"
     }
   ]
 }
