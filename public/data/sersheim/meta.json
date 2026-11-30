@@ -1,44 +1,40 @@
 {
-  "scraped_at": "2026-11-29T06:57:43.683845+01:00",
+  "scraped_at": "2026-11-30T07:41:02.670790+01:00",
   "city": "sersheim",
-  "event_count": 13,
+  "event_count": 12,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
     "sersheim_gemeinde"
   ],
   "source_counts": {
-    "sersheim_gemeinde": 13
+    "sersheim_gemeinde": 12
   },
   "sources_failed": [],
-  "data_hash": "238106558e85cbe5",
+  "data_hash": "8a4c8b29113ae90c",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 29.11.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 30.11.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
-    "sersheim_gemeinde": 0.69
+    "sersheim_gemeinde": 0.68
   },
   "source_event_counts": {
-    "sersheim_gemeinde": 13
+    "sersheim_gemeinde": 12
   },
-  "count_drift_warnings": {
-    "sersheim_gemeinde": "Count drift: 13 vs historical avg 19"
-  },
+  "count_drift_warnings": {},
   "quality_report": {
     "regression_pass_rate": 1.0,
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 390.5,
-    "runtime_delta_vs_baseline": 1.182,
+    "runtime_minutes": 371.3,
+    "runtime_delta_vs_baseline": 1.074,
     "source_health": {
-      "sersheim_gemeinde": 0.69
+      "sersheim_gemeinde": 0.68
     },
-    "count_drift_warnings": {
-      "sersheim_gemeinde": "Count drift: 13 vs historical avg 19"
-    },
+    "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-11-29T08:44:48.023480+01:00"
+    "generated_at": "2026-11-30T08:25:43.695295+01:00"
   }
 }
