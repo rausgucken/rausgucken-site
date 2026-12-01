@@ -1,12 +1,26 @@
 {
-  "generated_at": "2026-11-30T06:41:40.867907+01:00",
+  "generated_at": "2026-12-01T07:44:58.782979+01:00",
   "city": "eberdingen",
   "sources": [
     "eberdingen_veranstaltungen"
   ],
-  "previous_run": "2026-11-29T06:44:19.308174+01:00",
-  "count_added": 0,
-  "count_removed": 0,
-  "added": [],
-  "removed": []
+  "previous_run": "2026-11-30T06:41:40.941623+01:00",
+  "count_added": 1,
+  "count_removed": 1,
+  "added": [
+    {
+      "id": "bf7cfa276189def0",
+      "title": "Christbaumverkauf",
+      "date_start": "2026-12-12",
+      "source": "eberdingen_veranstaltungen"
+    }
+  ],
+  "removed": [
+    {
+      "id": "2e8f7a45dd29dec1",
+      "title": "Faschingsbar",
+      "date_start": "2027-01-30",
+      "source": "eberdingen_veranstaltungen"
+    }
+  ]
 }

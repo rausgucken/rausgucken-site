@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-11-30T08:11:16.768332+01:00",
+  "scraped_at": "2026-12-01T09:18:13.610440+01:00",
   "city": "ludwigsburg",
-  "event_count": 607,
+  "event_count": 564,
   "flagged_count": 0,
   "expired_count": 1,
   "sources_scraped": [
@@ -15,20 +15,18 @@
     "labyrinth",
     "lisbert_queer",
     "ludwigsburg_stadt",
-    "museum",
     "musikhalle_lb",
     "schloss",
     "stabi"
   ],
   "source_counts": {
     "ludwigsburg_stadt": 46,
-    "kunstverein_ausstellungen": 2,
-    "museum": 47,
+    "kunstverein_ausstellungen": 3,
     "blueba": 2,
-    "karlskaserne_veranstaltungen": 102,
+    "karlskaserne_veranstaltungen": 105,
     "stabi": 194,
-    "labyrinth": 68,
-    "kunstverein_veranstaltungen": 1,
+    "labyrinth": 67,
+    "kunstverein_veranstaltungen": 2,
     "lisbert_queer": 1,
     "schloss": 48,
     "musikhalle_lb": 46,
@@ -37,14 +35,13 @@
     "garnisonmuseum": 3
   },
   "sources_failed": [],
-  "data_hash": "c46e992c9588e4d4",
+  "data_hash": "00a8446d34fec338",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 30.11.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 01.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "ludwigsburg_stadt": 1.0,
     "kunstverein_ausstellungen": 1.0,
-    "museum": 1.0,
     "blueba": 0.76,
     "karlskaserne_veranstaltungen": 1.0,
     "stabi": 1.0,
@@ -59,13 +56,12 @@
   },
   "source_event_counts": {
     "ludwigsburg_stadt": 46,
-    "kunstverein_ausstellungen": 2,
-    "museum": 47,
+    "kunstverein_ausstellungen": 3,
     "blueba": 2,
-    "karlskaserne_veranstaltungen": 102,
+    "karlskaserne_veranstaltungen": 105,
     "stabi": 194,
-    "labyrinth": 68,
-    "kunstverein_veranstaltungen": 1,
+    "labyrinth": 67,
+    "kunstverein_veranstaltungen": 2,
     "lisbert_queer": 1,
     "schloss": 48,
     "musikhalle_lb": 46,
@@ -79,12 +75,11 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 371.3,
-    "runtime_delta_vs_baseline": 1.074,
+    "runtime_minutes": 438.2,
+    "runtime_delta_vs_baseline": 1.448,
     "source_health": {
       "ludwigsburg_stadt": 1.0,
       "kunstverein_ausstellungen": 1.0,
-      "museum": 1.0,
       "blueba": 0.76,
       "karlskaserne_veranstaltungen": 1.0,
       "stabi": 1.0,
@@ -100,6 +95,6 @@
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-11-30T08:25:42.797130+01:00"
+    "generated_at": "2026-12-01T09:32:38.395406+01:00"
   }
 }
