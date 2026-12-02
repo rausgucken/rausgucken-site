@@ -1,25 +1,25 @@
 {
-  "scraped_at": "2026-12-01T07:56:19.998110+01:00",
+  "scraped_at": "2026-12-02T08:20:41.150343+01:00",
   "city": "erligheim",
-  "event_count": 12,
+  "event_count": 11,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
     "erligheim_gemeinde"
   ],
   "source_counts": {
-    "erligheim_gemeinde": 12
+    "erligheim_gemeinde": 11
   },
   "sources_failed": [],
-  "data_hash": "13ed9d7960b63d86",
+  "data_hash": "09a0ff2199acff4c",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 01.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 02.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
-    "erligheim_gemeinde": 0.96
+    "erligheim_gemeinde": 0.97
   },
   "source_event_counts": {
-    "erligheim_gemeinde": 12
+    "erligheim_gemeinde": 11
   },
   "count_drift_warnings": {},
   "quality_report": {
@@ -27,14 +27,14 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 438.2,
-    "runtime_delta_vs_baseline": 1.448,
+    "runtime_minutes": 543.9,
+    "runtime_delta_vs_baseline": 2.039,
     "source_health": {
-      "erligheim_gemeinde": 0.96
+      "erligheim_gemeinde": 0.97
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-01T09:32:37.383116+01:00"
+    "generated_at": "2026-12-02T11:19:10.343983+01:00"
   }
 }

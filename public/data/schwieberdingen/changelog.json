@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01T07:27:42.751908+01:00",
+  "generated_at": "2026-12-02T07:08:34.209219+01:00",
   "city": "schwieberdingen",
   "sources": [
     "schwieberdingen_gemeinde"
   ],
-  "previous_run": "2026-11-30T06:41:02.660858+01:00",
+  "previous_run": "2026-12-01T07:27:42.825401+01:00",
   "count_added": 1,
-  "count_removed": 0,
+  "count_removed": 1,
   "added": [
     {
       "id": "9e820ec72fb28cd4",
@@ -15,5 +15,12 @@
       "source": "schwieberdingen_gemeinde"
     }
   ],
-  "removed": []
+  "removed": [
+    {
+      "id": "eff9f68c005153ab",
+      "title": "Persönliche Beratung",
+      "date_start": "2026-12-01",
+      "source": "schwieberdingen_gemeinde"
+    }
+  ]
 }
