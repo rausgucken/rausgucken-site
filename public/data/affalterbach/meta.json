@@ -1,25 +1,25 @@
 {
-  "scraped_at": "2026-12-01T05:49:24.801181+01:00",
+  "scraped_at": "2026-12-02T04:59:45.464372+01:00",
   "city": "affalterbach",
-  "event_count": 45,
+  "event_count": 44,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
     "affalterbach_stadt"
   ],
   "source_counts": {
-    "affalterbach_stadt": 45
+    "affalterbach_stadt": 44
   },
   "sources_failed": [],
-  "data_hash": "5d02aa2e9eaf8132",
+  "data_hash": "c1e64484520089e6",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 01.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 02.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "affalterbach_stadt": 1.0
   },
   "source_event_counts": {
-    "affalterbach_stadt": 45
+    "affalterbach_stadt": 44
   },
   "count_drift_warnings": {},
   "quality_report": {
@@ -27,14 +27,14 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 438.2,
-    "runtime_delta_vs_baseline": 1.448,
+    "runtime_minutes": 543.9,
+    "runtime_delta_vs_baseline": 2.039,
     "source_health": {
       "affalterbach_stadt": 1.0
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-01T09:32:36.687274+01:00"
+    "generated_at": "2026-12-02T11:19:03.993802+01:00"
   }
 }

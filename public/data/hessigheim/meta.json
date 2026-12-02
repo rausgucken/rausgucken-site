@@ -1,25 +1,25 @@
 {
-  "scraped_at": "2026-12-01T07:58:15.896010+01:00",
+  "scraped_at": "2026-12-02T08:22:34.445568+01:00",
   "city": "hessigheim",
-  "event_count": 10,
+  "event_count": 11,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
     "hessigheim_gemeinde"
   ],
   "source_counts": {
-    "hessigheim_gemeinde": 10
+    "hessigheim_gemeinde": 11
   },
   "sources_failed": [],
-  "data_hash": "56505076e51a7e4f",
+  "data_hash": "f8bbafa8011e4e01",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 01.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 02.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
-    "hessigheim_gemeinde": 0.93
+    "hessigheim_gemeinde": 0.92
   },
   "source_event_counts": {
-    "hessigheim_gemeinde": 10
+    "hessigheim_gemeinde": 11
   },
   "count_drift_warnings": {},
   "quality_report": {
@@ -27,14 +27,14 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 438.2,
-    "runtime_delta_vs_baseline": 1.448,
+    "runtime_minutes": 543.9,
+    "runtime_delta_vs_baseline": 2.039,
     "source_health": {
-      "hessigheim_gemeinde": 0.93
+      "hessigheim_gemeinde": 0.92
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-01T09:32:37.925981+01:00"
+    "generated_at": "2026-12-02T11:19:15.284706+01:00"
   }
 }

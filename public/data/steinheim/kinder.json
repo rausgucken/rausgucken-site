@@ -1,7 +1,7 @@
 {
   "subset": "kinder",
-  "generated_at": "2026-12-02T06:00:04.074412+01:00",
-  "event_count": 3,
+  "generated_at": "2026-12-02T09:19:40.251422+01:00",
+  "event_count": 6,
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
   "events": [
     {
@@ -27,7 +27,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-01T02:04:20.891891+01:00",
+      "scraped_at": "2026-12-02T02:04:45.287230+01:00",
       "extraction_confidence": 0.65,
       "is_new": false,
       "is_booked_out": false,
@@ -58,7 +58,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-01T02:04:34.934990+01:00",
+      "scraped_at": "2026-12-02T02:05:04.824789+01:00",
       "extraction_confidence": 0.85,
       "is_new": false,
       "is_booked_out": false,
@@ -89,7 +89,7 @@
       "weekdays": [
         1
       ],
-      "scraped_at": "2026-12-01T02:04:40.931548+01:00",
+      "scraped_at": "2026-12-02T02:05:10.860829+01:00",
       "extraction_confidence": 0.65,
       "is_new": false,
       "is_booked_out": false,
@@ -97,6 +97,100 @@
       "editorial_tip": null,
       "source_label": "Stadt Steinheim an der Murr",
       "canonical_url": "https://www.rausgucken.de/steinheim/events/gsv-seniorenfeier-65plus-2026-12-28-stei"
+    },
+    {
+      "id": "269dd9af56359cb7",
+      "title": "Christbaumsammlung",
+      "date_start": "2027-01-09",
+      "date_end": null,
+      "time": "09:00 – 14:00",
+      "description": "In der Christbaumsammlung des CVJM Steinheim e.V. werden Weihnachtsbäume von Familien gesammelt, um sie an geeignete Stellen zu stellen. Bitte legen Sie Ihren Baum (ohne Lametta) bis 9:00 Uhr am Abholtag vor die Tür. Eine Spende von 2 € wird erbeten.",
+      "location": "Steinheim (ohne Kleinbottwar und Höpfigheim)",
+      "price": "2,00 Euro",
+      "age_min": 4,
+      "age_max": null,
+      "tags": [
+        "Familie"
+      ],
+      "link": "https://www.stadt-steinheim.de/kultur-sport/veranstaltungen/555/christbaumsammlung-im-stadtgebiet-steinheim",
+      "original_url": "https://www.stadt-steinheim.de/kultur-sport/veranstaltungen/555/christbaumsammlung-im-stadtgebiet-steinheim",
+      "source": "steinheim_stadt",
+      "city": "steinheim",
+      "slug": "christbaumsammlung-2027-01-09-stei",
+      "weekdays": [
+        6
+      ],
+      "scraped_at": "2026-12-02T02:05:30.109760+01:00",
+      "extraction_confidence": 0.6,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Stadt Steinheim an der Murr",
+      "canonical_url": "https://www.rausgucken.de/steinheim/events/christbaumsammlung-2027-01-09-stei"
+    },
+    {
+      "id": "f76e647add989e37",
+      "title": "Sommerkonzert vom Chor al dente",
+      "date_start": "2027-06-17",
+      "date_end": null,
+      "time": "19:00 – 21:30",
+      "description": "In der Bottwartalhalle bietet sich ein Sommersonntag für die ganze Familie an. Der GSV-Chor \"al dente\" führt mit seinen Liedern eine kulturelle Soiree durch das Tal.",
+      "location": "Bottwartalhalle",
+      "price": null,
+      "age_min": 4,
+      "age_max": null,
+      "tags": [
+        "Familie"
+      ],
+      "link": "https://www.stadt-steinheim.de/kultur-sport/veranstaltungen/1981/sommerkonzert-vom-chor-al-dente",
+      "original_url": "https://www.stadt-steinheim.de/kultur-sport/veranstaltungen/1981/sommerkonzert-vom-chor-al-dente",
+      "source": "steinheim_stadt",
+      "city": "steinheim",
+      "slug": "sommerkonzert-vom-chor-al-dente-2027-06-17-stei",
+      "weekdays": [
+        4
+      ],
+      "scraped_at": "2026-12-02T02:06:50.141767+01:00",
+      "extraction_confidence": 0.6,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Stadt Steinheim an der Murr",
+      "canonical_url": "https://www.rausgucken.de/steinheim/events/sommerkonzert-vom-chor-al-dente-2027-06-17-stei"
+    },
+    {
+      "id": "0deba90129bbeaf8",
+      "title": "Steinheimer Sportwoche",
+      "date_start": "2027-08-09",
+      "date_end": null,
+      "time": "09:00 – 16:00",
+      "description": "In der Steinheimer Sportwoche können Kinder verschiedene Sportarten ausprobieren und kennenlernen. Von Fußball bis Schwimmen - ein buntes Angebot für die Ferien.",
+      "location": "Blankensteinhalle",
+      "price": null,
+      "age_min": 4,
+      "age_max": 12,
+      "tags": [
+        "Kinder",
+        "Familie"
+      ],
+      "link": "https://www.stadt-steinheim.de/kultur-sport/veranstaltungen/2026/tsg-3-steinheimer-sportwoche",
+      "original_url": "https://www.stadt-steinheim.de/kultur-sport/veranstaltungen/2026/tsg-3-steinheimer-sportwoche",
+      "source": "steinheim_stadt",
+      "city": "steinheim",
+      "slug": "steinheimer-sportwoche-2027-08-09-stei",
+      "weekdays": [
+        1
+      ],
+      "scraped_at": "2026-12-02T02:06:58.284538+01:00",
+      "extraction_confidence": 0.6,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Stadt Steinheim an der Murr",
+      "canonical_url": "https://www.rausgucken.de/steinheim/events/steinheimer-sportwoche-2027-08-09-stei"
     }
   ]
 }

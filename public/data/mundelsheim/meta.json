@@ -1,25 +1,25 @@
 {
-  "scraped_at": "2026-12-01T07:27:43.498728+01:00",
+  "scraped_at": "2026-12-02T05:29:04.030838+01:00",
   "city": "mundelsheim",
-  "event_count": 8,
+  "event_count": 7,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
     "mundelsheim_veranstaltungen"
   ],
   "source_counts": {
-    "mundelsheim_veranstaltungen": 8
+    "mundelsheim_veranstaltungen": 7
   },
   "sources_failed": [],
-  "data_hash": "18f38f61e3b6b44a",
+  "data_hash": "9485d5c4d767b318",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 01.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 02.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
-    "mundelsheim_veranstaltungen": 0.92
+    "mundelsheim_veranstaltungen": 0.88
   },
   "source_event_counts": {
-    "mundelsheim_veranstaltungen": 8
+    "mundelsheim_veranstaltungen": 7
   },
   "count_drift_warnings": {},
   "quality_report": {
@@ -27,14 +27,14 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 438.2,
-    "runtime_delta_vs_baseline": 1.448,
+    "runtime_minutes": 543.9,
+    "runtime_delta_vs_baseline": 2.039,
     "source_health": {
-      "mundelsheim_veranstaltungen": 0.92
+      "mundelsheim_veranstaltungen": 0.88
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-01T09:32:38.702994+01:00"
+    "generated_at": "2026-12-02T11:19:22.337170+01:00"
   }
 }
