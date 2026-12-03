@@ -111,3 +111,8 @@ html body .rg-sr-only { position:absolute; width:1px; height:1px; margin:-1px; p
 @media (min-width: 1280px) {
   html body div.city-sidebar.city-sidebar { left: auto; right: 1.5rem; }
 }
+
+/* RG-SEARCH-DARK: Pagefind UI runs with resetStyles:false, so its input has no text colour
+   and falls back to black. Page-level <style> rules are Astro-scoped and never reach it. */
+html body .pagefind-ui .pagefind-ui__search-input { color: var(--text); caret-color: var(--text); }
+html body .pagefind-ui .pagefind-ui__search-input::placeholder { color: var(--text-60); opacity: 1; }
