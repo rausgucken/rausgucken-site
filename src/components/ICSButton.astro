@@ -16,7 +16,7 @@ const uid = Math.random().toString(36).slice(2, 8);
 </button>
 <div data-ics-data={uid} aria-hidden="true" style="display:none" set:text={JSON.stringify(events)} />
 <script type="module">
-import { generateCollectionICS } from "/scripts/ics-export.js";
+import { generateCollectionICS } from "../../public/scripts/ics-export.js";
 document.querySelectorAll("[data-ics-btn]").forEach(btn => {
   if (btn._icsWired) return;
   btn._icsWired = true;

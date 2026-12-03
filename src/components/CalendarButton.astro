@@ -23,7 +23,7 @@ const { events, label } = Astro.props;
 <script type="application/json" id="cal-events-data" aria-hidden="true" set:text={JSON.stringify(events)} />
 
 <script type="module">
-import { generateCollectionICS } from "/scripts/ics-export.js";
+import { generateCollectionICS } from "../../public/scripts/ics-export.js";
 
 const btn  = document.getElementById("cal-btn-collection");
 const menu = btn && btn.nextElementSibling;
