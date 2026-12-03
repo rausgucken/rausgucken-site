@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-02T04:38:59.698210+01:00",
+  "generated_at": "2026-12-03T02:13:59.395555+01:00",
   "city": "asperg",
   "sources": [
+    "asperg_veranstaltungen",
     "asperg_fuehrungen",
-    "glasperlenspiel",
-    "asperg_veranstaltungen"
+    "glasperlenspiel"
   ],
-  "previous_run": "2026-12-01T05:07:02.694601+01:00",
-  "count_added": 29,
-  "count_removed": 1,
+  "previous_run": "2026-12-02T04:39:00.405630+01:00",
+  "count_added": 25,
+  "count_removed": 5,
   "added": [
     {
       "id": "fd2706ada4fe62ad",
@@ -159,17 +159,19 @@
       "title": "Black stories 2.0 – Tatort vor der Haustür",
       "date_start": "2026-11-15",
       "source": "asperg_fuehrungen"
-    },
+    }
+  ],
+  "removed": [
     {
-      "id": "08789374e1320cb2",
-      "title": "Alte Liebe",
-      "date_start": "2026-11-21",
+      "id": "711faf0b312c963f",
+      "title": "Barbara Mergenthaler und Katharina Reich: Mascha Kaléko - Philosophie der Lyrik",
+      "date_start": "2027-11-01",
       "source": "glasperlenspiel"
     },
     {
-      "id": "cb7d4d5e64cac6fd",
-      "title": "Ausstellung",
-      "date_start": "2026-11-22",
+      "id": "daa822c7ef49f599",
+      "title": "Physik in Hollywood II",
+      "date_start": "2027-11-08",
       "source": "glasperlenspiel"
     },
     {
@@ -183,14 +185,12 @@
       "title": "Gruppe Live - Die Shadows des 50er Jähre",
       "date_start": "2027-11-20",
       "source": "glasperlenspiel"
-    }
-  ],
-  "removed": [
+    },
     {
-      "id": "48ba9c7b6bdd0bc0",
-      "title": "Städtische Seniorenweihnachtsfeier",
-      "date_start": "2026-12-01",
-      "source": "asperg_veranstaltungen"
+      "id": "2e52e27877d22bd6",
+      "title": "kein Weihnachtskonzert",
+      "date_start": "2027-11-27",
+      "source": "glasperlenspiel"
     }
   ]
 }

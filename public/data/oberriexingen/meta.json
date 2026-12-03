@@ -1,25 +1,25 @@
 {
-  "scraped_at": "2026-12-02T08:22:39.531292+01:00",
+  "scraped_at": "2026-12-03T02:17:09.382033+01:00",
   "city": "oberriexingen",
-  "event_count": 14,
+  "event_count": 12,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
     "oberriexingen_stadt"
   ],
   "source_counts": {
-    "oberriexingen_stadt": 14
+    "oberriexingen_stadt": 12
   },
   "sources_failed": [],
-  "data_hash": "540923232f3a2615",
+  "data_hash": "60922dea890747a1",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 02.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 03.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "oberriexingen_stadt": 0.96
   },
   "source_event_counts": {
-    "oberriexingen_stadt": 14
+    "oberriexingen_stadt": 12
   },
   "count_drift_warnings": {},
   "quality_report": {
@@ -27,14 +27,14 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 543.9,
-    "runtime_delta_vs_baseline": 2.039,
+    "runtime_minutes": 25.0,
+    "runtime_delta_vs_baseline": -0.86,
     "source_health": {
       "oberriexingen_stadt": 0.96
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-02T11:19:23.743412+01:00"
+    "generated_at": "2026-12-03T02:26:06.528337+01:00"
   }
 }
