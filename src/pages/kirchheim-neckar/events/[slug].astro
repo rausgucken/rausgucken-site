@@ -11,6 +11,7 @@
 // ============================================================
 import Base from "../../../layouts/Base.astro";
 import { venueImage } from "../../../lib/venue-image";
+import { venueCredit } from "../../../lib/venue-credit";
 import tipsData from "../../../data/editorial-tips.json";
 
 export async function getStaticPaths() {
@@ -33,6 +34,7 @@ const cityWebsite = "https://www.kirchheim-neckar.de";
 // ── Fixed constants ───────────────────────────────────────────────────────────
 const siteUrl     = "https://www.rausgucken.de";
 const ogImage = venueImage(ev.source, city);
+const photoCredit = venueCredit(ev.source);
 const canonical   = `${siteUrl}/${city}/events/${ev.slug}/`;
 const icsUrl      = `/${city}/events/${ev.slug}.ics`;
 
@@ -365,6 +367,16 @@ const relatedEvents: any[] = isExpired
         onerror="this.closest('.event-hero').style.display='none'"
       />
     </div>
+    {photoCredit && (
+      <p class="hero-credit" data-pagefind-ignore>
+        Foto:{" "}
+        {photoCredit.url
+          ? <a href={photoCredit.url} target="_blank" rel="noopener noreferrer">{photoCredit.author || "Quelle"}</a>
+          : photoCredit.author}
+        {photoCredit.license && ` / ${photoCredit.license}`}
+        {" · "}<a href="/bildnachweis/">Bildnachweis</a>
+      </p>
+    )}
 
     <!-- ── Meta grid ──────────────────────────────────────────────────────── -->
     <dl class="meta-grid" data-pagefind-ignore>
