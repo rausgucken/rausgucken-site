@@ -7,6 +7,7 @@
 
 import eventsRaw from "../../../public/data/markgroeningen/events-current.json";
 
+import { venueImage } from "../../lib/venue-image";
 const SITE     = "https://www.rausgucken.de";
 const CITY_ID  = "markgroeningen";
 const FEED_URL = `${SITE}/${CITY_ID}/feed.xml`;
@@ -44,7 +45,7 @@ export async function GET() {
     const summary    = esc(ev.description || "");
     const published  = toAtomDate(ev.date_start);
     const updated_ev = toAtomDate(ev.scraped_at || ev.date_start);
-    const ogImage    = `${SITE}/og/${CITY_ID}/${esc(ev.slug)}.jpg`;
+    const ogImage    = SITE + venueImage(ev.source, CITY_ID);
 
     const dateLabel    = ev.date_start
       ? new Date(ev.date_start).toLocaleDateString("de-DE", {
