@@ -47,7 +47,13 @@ export const onRequest: PagesFunction = async (context) => {
   }
 
   // Enforce trailing slash on all paths (except files with extensions)
-  if (!url.pathname.endsWith('/') && !url.pathname.match(/\.[a-zA-Z0-9]+$/)) {
+  // Files (anything with a dot-extension, incl. Pagefind's .pf_meta/.pf_index/.pf_fragment)
+  // and /pagefind/* must never get a trailing slash.
+  if (
+    !url.pathname.startsWith('/pagefind/') &&
+    !url.pathname.endsWith('/') &&
+    !url.pathname.match(/\.[a-zA-Z0-9_-]+$/)
+  ) {
     const newUrl = new URL(url.pathname + '/' + url.search, url.origin);
     return Response.redirect(newUrl.toString(), 301);
   }
