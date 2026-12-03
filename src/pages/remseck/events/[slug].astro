@@ -13,8 +13,7 @@ import Base from "../../../layouts/Base.astro";
 import tipsData from "../../../data/editorial-tips.json";
 
 export async function getStaticPaths() {
-  const mod = await import("../../../../public/data/remseck/events-current.json",
-    { assert: { type: "json" } });
+  const mod = await import("../../../../public/data/remseck/events-current.json");
   const events: any[] = (mod.default as any).events ?? mod.default;
   const seen = new Set<string>();
   return events
@@ -265,8 +264,7 @@ const breadcrumbSchema = {
 
 // ── Related events (expired pages only) ──────────────────────────────────────
 const relatedEvents: any[] = isExpired
-  ? (await import("../../../../public/data/remseck/events-current.json",
-      { assert: { type: "json" } }).then(m => (m.default as any).events ?? m.default).catch(() => []) as any[])
+  ? (await import("../../../../public/data/remseck/events-current.json").then(m => (m.default as any).events ?? m.default).catch(() => []) as any[])
       .filter((e: any) =>
         e.slug !== ev.slug &&
         e.date_start && e.date_start >= today &&
