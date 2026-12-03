@@ -10,6 +10,7 @@
 //   https://www.oberriexingen.de     → fallback organizer URL, e.g. "https://www.kornwestheim.de"
 // ============================================================
 import Base from "../../../layouts/Base.astro";
+import { venueImage } from "../../../lib/venue-image";
 import tipsData from "../../../data/editorial-tips.json";
 
 export async function getStaticPaths() {
@@ -31,7 +32,7 @@ const cityWebsite = "https://www.oberriexingen.de";
 
 // ── Fixed constants ───────────────────────────────────────────────────────────
 const siteUrl     = "https://www.rausgucken.de";
-const ogImage     = `/og/${city}/${ev.slug}.jpg`;
+const ogImage = venueImage(ev.source, city);
 const canonical   = `${siteUrl}/${city}/events/${ev.slug}/`;
 const icsUrl      = `/${city}/events/${ev.slug}.ics`;
 
