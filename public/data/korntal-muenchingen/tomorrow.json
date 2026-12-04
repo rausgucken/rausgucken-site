@@ -1,40 +1,68 @@
 {
   "subset": "tomorrow",
-  "generated_at": "2026-12-03T06:00:02.743512+01:00",
-  "event_count": 1,
+  "generated_at": "2026-12-04T05:23:42.600480+01:00",
+  "event_count": 2,
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
   "events": [
     {
-      "id": "5f8090de1d144210",
-      "title": "Adventsaktion",
-      "date_start": "2026-12-04",
+      "id": "665062ed33ac2392",
+      "title": "Korntaler Weihnachtsmarkt",
+      "date_start": "2026-12-05",
       "date_end": null,
-      "time": "16:00 - 18:00",
-      "description": "In der Adventsaktion am Stadtbücherei Korntal können Kinder ab 9 Jahren vorlesen und basteln.",
-      "location": "Stadtbücherei Korntal",
+      "time": "17:00 - 22:00",
+      "description": "Bei dem Korntaler Weihnachtsmarkt finden Sie einen Vielzahl von Ständen und Verkaufsständen. Genießen Sie die Atmosphäre der Vorweihnachtzeit in dieser traditionellen Veranstaltung.",
+      "location": null,
       "price": null,
-      "age_min": 9,
+      "age_min": null,
       "age_max": null,
-      "tags": [
-        "Kinder",
-        "Lesung"
-      ],
-      "link": "https://www.korntal-muenchingen.de/de/Aktuelles/Veranstaltungen/Veranstaltung?view=publish&item=eventDate&id=2518",
-      "original_url": "https://www.korntal-muenchingen.de/de/Aktuelles/Veranstaltungen/Veranstaltung?view=publish&item=eventDate&id=2518",
+      "tags": [],
+      "link": "https://www.korntal-muenchingen.de/de/Aktuelles/Veranstaltungen/Veranstaltung?view=publish&item=eventDate&id=2502",
+      "original_url": "https://www.korntal-muenchingen.de/de/Aktuelles/Veranstaltungen/Veranstaltung?view=publish&item=eventDate&id=2502",
       "source": "korntal_muenchingen",
       "city": "korntal-muenchingen",
-      "slug": "adventsaktion-2026-12-04-korn",
+      "slug": "korntaler-weihnachtsmarkt-2026-12-05-korn",
       "weekdays": [
-        5
+        6
       ],
-      "scraped_at": "2026-12-03T02:05:41.726084+01:00",
-      "extraction_confidence": 1.0,
+      "scraped_at": "2026-12-04T02:06:42.872524+01:00",
+      "extraction_confidence": 0.85,
       "is_new": false,
       "is_booked_out": false,
       "sponsored": false,
       "editorial_tip": null,
       "source_label": "Stadt Korntal-Münchingen",
-      "canonical_url": "https://www.rausgucken.de/korntal-muenchingen/events/adventsaktion-2026-12-04-korn"
+      "canonical_url": "https://www.rausgucken.de/korntal-muenchingen/events/korntaler-weihnachtsmarkt-2026-12-05-korn"
+    },
+    {
+      "id": "ecd05ffc2c56b661",
+      "title": "Konzertlesung nach Heinrich Böll",
+      "date_start": "2026-12-05",
+      "date_end": null,
+      "time": "19:30 - 19:30",
+      "description": "In der Konzertlesung nach Heinrich Böll verbinden Dietmar Bär mit seiner Lesung und Stefan Weinzierl mit seiner musikalischen Begleitung. Ein einzigartiges literarisches Erlebnis ohne zeitliche Beschränkungen.",
+      "location": "Stadthalle Korntal",
+      "price": null,
+      "age_min": null,
+      "age_max": null,
+      "tags": [
+        "Lesung"
+      ],
+      "link": "https://www.korntal-muenchingen.de/de/Aktuelles/Veranstaltungen/Veranstaltung?view=publish&item=eventDate&id=2389",
+      "original_url": "https://www.korntal-muenchingen.de/de/Aktuelles/Veranstaltungen/Veranstaltung?view=publish&item=eventDate&id=2389",
+      "source": "korntal_muenchingen",
+      "city": "korntal-muenchingen",
+      "slug": "konzertlesung-nach-heinrich-boell-2026-12-05-korn",
+      "weekdays": [
+        6
+      ],
+      "scraped_at": "2026-12-04T02:06:42.872611+01:00",
+      "extraction_confidence": 0.92,
+      "is_new": false,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Stadt Korntal-Münchingen",
+      "canonical_url": "https://www.rausgucken.de/korntal-muenchingen/events/konzertlesung-nach-heinrich-boell-2026-12-05-korn"
     }
   ]
 }

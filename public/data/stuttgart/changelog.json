@@ -1,1350 +1,442 @@
 {
-  "generated_at": "2026-12-03T02:23:11.920426+01:00",
+  "generated_at": "2026-12-04T05:26:18.893861+01:00",
   "city": "stuttgart",
   "sources": [
-    "werkstatthaus",
     "stadtbibliothek_stuttgart",
-    "stuttgart_master_feed_index",
     "linkes_zentrum_lilo_hermann",
+    "werkstatthaus",
+    "stuttgart_master_feed_index",
     "schwarzer_keiler"
   ],
-  "previous_run": "2026-12-02T09:45:19.690301+01:00",
-  "count_added": 182,
-  "count_removed": 47,
+  "previous_run": "2026-12-03T02:23:12.669634+01:00",
+  "count_added": 78,
+  "count_removed": 53,
   "added": [
     {
-      "id": "9543f1d84cb91e35",
-      "title": "In Bewegung. Heimat, Herkunft und das östliche Europa",
-      "date_start": null,
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "46d670f65650a5be",
-      "title": "Papa-Kind-Zeit in Bad Cannstatt",
-      "date_start": null,
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "6b31dd3c6e394ab6",
-      "title": "Leiser Freitag",
-      "date_start": "2026-12-04",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "b963c8e47326cecf",
-      "title": "Konzertreihe \"Aufs Podium!\"",
-      "date_start": "2026-12-08",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "9cdda22dc12163d5",
-      "title": "Ausstellungseröffnung \"OPERNHAUS\"",
-      "date_start": "2026-12-08",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "a1480b999cc265a4",
-      "title": "Debatte – das Stuttgart-Gespräch im StadtPalais",
-      "date_start": "2026-12-09",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "3c419327a0776a4d",
-      "title": "Basteltreff mit dem Freundinnen-Kollektiv",
-      "date_start": "2026-12-09",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "70195fe5334ed0a6",
-      "title": "Kosmische Kollisionen",
-      "date_start": "2027-01-07",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "d426209acbcbcf39",
-      "title": "Kosmische Kollisionen",
-      "date_start": "2027-01-12",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "21eefd675921195b",
-      "title": "Kosmische Kollisionen",
-      "date_start": "2027-01-15",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "f8bbcc4550af7686",
-      "title": "Kosmische Kollisionen",
-      "date_start": "2027-01-20",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "9dccbc910ab456d9",
-      "title": "Kosmische Kollisionen",
-      "date_start": "2027-01-29",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "686d025acabf57d6",
-      "title": "Kosmische Kollisionen",
-      "date_start": "2027-02-05",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "1c549a7c5d50a382",
-      "title": "Kosmische Kollisionen",
-      "date_start": "2027-02-13",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "2e9a5843beb916ea",
-      "title": "Kosmische Kollisionen",
-      "date_start": "2027-02-17",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "dabb7b06149c8371",
-      "title": "Kosmische Kollisionen",
-      "date_start": "2027-02-19",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "49a3b517994c7534",
-      "title": "Kosmische Kollisionen",
-      "date_start": "2027-02-23",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "d6f3cada7ef4e057",
-      "title": "Kosmische Kollisionen",
-      "date_start": "2027-03-03",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "44367eaa7dc544ef",
-      "title": "Kosmische Kollisionen",
-      "date_start": "2027-03-05",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "08dad0fa799701b0",
-      "title": "Kosmische Kollisionen",
-      "date_start": "2027-03-10",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "68d582a1415f5b9a",
-      "title": "Kosmische Kollisionen",
-      "date_start": "2027-03-12",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "b6e272c4c3d6d42d",
-      "title": "Kosmische Kollisionen",
-      "date_start": "2027-03-16",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "59ab9853d767595c",
-      "title": "Kosmische Kollisionen",
-      "date_start": "2027-03-24",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "9cd780fa710b4140",
-      "title": "Kosmische Kollisionen",
-      "date_start": "2027-03-30",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "5d762ade7d867d86",
-      "title": "Hinter den Kulissen",
-      "date_start": "2027-02-10",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "d34ee38e94f3151b",
-      "title": "Ferne Welten - Fremdes Leben",
-      "date_start": "2027-01-21",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "245f38964ca108f9",
-      "title": "Ferne Welten - Fremdes Leben",
-      "date_start": "2027-02-10",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "64b18cdd4ee816d4",
-      "title": "Ferne Welten - Fremdes Leben",
-      "date_start": "2027-03-24",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "1d4e0a34095d6e1a",
-      "title": "Ferne Welten - Fremdes Leben",
-      "date_start": "2027-03-31",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "f305a4582f975f4b",
-      "title": "Hausforschertag: Winterstadt – Drucken und Stempeln",
-      "date_start": "2026-12-12",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "2a7540a7585e7a36",
-      "title": "Plötzlich Astronaut",
-      "date_start": "2027-01-08",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "1da6f4443e85da45",
-      "title": "Plötzlich Astronaut",
-      "date_start": "2027-01-10",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "1b8d0218e15b2733",
-      "title": "Plötzlich Astronaut",
-      "date_start": "2027-01-13",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "f999069617f17219",
-      "title": "Plötzlich Astronaut",
-      "date_start": "2027-01-16",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "3ecb7bc34b698f59",
-      "title": "Plötzlich Astronaut",
-      "date_start": "2027-01-19",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "c4f1e1521c18707a",
-      "title": "Plötzlich Astronaut",
-      "date_start": "2027-01-24",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "d6a5f1a431f29092",
-      "title": "Plötzlich Astronaut",
-      "date_start": "2027-01-27",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "1722d71b196ffce8",
-      "title": "Plötzlich Astronaut",
-      "date_start": "2027-01-31",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "06c9d34f99ce17a0",
-      "title": "Plötzlich Astronaut",
-      "date_start": "2027-02-03",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "387c130aaa55c6d3",
-      "title": "Plötzlich Astronaut",
-      "date_start": "2027-02-07",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "b05658d646ad6762",
-      "title": "Plötzlich Astronaut",
-      "date_start": "2027-02-09",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "c59002b637f3f7b0",
-      "title": "Plötzlich Astronaut",
-      "date_start": "2027-02-12",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "c0828000217a41dd",
-      "title": "Plötzlich Astronaut",
-      "date_start": "2027-02-13",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "34be7669fc28d0fa",
-      "title": "Plötzlich Astronaut",
-      "date_start": "2027-02-17",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "1638823dfce5b99a",
-      "title": "Plötzlich Astronaut",
-      "date_start": "2027-02-20",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "0767c8f846e8d6c5",
-      "title": "Plötzlich Astronaut",
-      "date_start": "2027-02-26",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "d92b6e22edad3410",
-      "title": "Plötzlich Astronaut",
-      "date_start": "2027-02-28",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "772f799274bc70b2",
-      "title": "Plötzlich Astronaut",
-      "date_start": "2027-03-03",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "ea4abb048af8aa58",
-      "title": "Plötzlich Astronaut",
-      "date_start": "2027-03-06",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "5f41c77e22e3386e",
-      "title": "Plötzlich Astronaut",
-      "date_start": "2027-03-09",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "d82ce6b276b0b6d4",
-      "title": "Plötzlich Astronaut",
-      "date_start": "2027-03-11",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "3fee10c2db4e47ab",
-      "title": "Plötzlich Astronaut",
-      "date_start": "2027-03-13",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "bc9a3730b1eaf4d8",
-      "title": "Plötzlich Astronaut",
-      "date_start": "2027-03-17",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "a7f649b0aaa7b1f8",
-      "title": "Plötzlich Astronaut",
-      "date_start": "2027-03-21",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "890772d831af7bcd",
-      "title": "Plötzlich Astronaut",
-      "date_start": "2027-03-24",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "26f712bfdcaebae0",
-      "title": "Plötzlich Astronaut",
-      "date_start": "2027-03-27",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "f4c0968d94f335b4",
-      "title": "Plötzlich Astronaut",
-      "date_start": "2027-03-30",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "976781547d430205",
-      "title": "Impossible Space",
-      "date_start": "2027-01-10",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "daa6702215decbf3",
-      "title": "Impossible Space",
-      "date_start": "2027-01-16",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "1d7fc6c3064f5505",
-      "title": "Impossible Space",
-      "date_start": "2027-01-22",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "1fa570275b70be01",
-      "title": "Impossible Space",
-      "date_start": "2027-02-07",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "b0978e289784a2c3",
-      "title": "Impossible Space",
-      "date_start": "2027-02-13",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "04a995b8b77865a0",
-      "title": "Impossible Space",
-      "date_start": "2027-03-06",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "2f6dde805d53558d",
-      "title": "Impossible Space",
-      "date_start": "2027-03-12",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "666b1d689731ce79",
-      "title": "Planeten - Expedition ins Sonnensystem",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "45a85ffda25f8f50",
-      "title": "Planeten - Expedition ins Sonnensystem",
-      "date_start": "2027-01-07",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "2969e77008c9f6e7",
-      "title": "Planeten - Expedition ins Sonnensystem",
-      "date_start": "2027-01-08",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "c0b56d77d1334652",
-      "title": "Planeten - Expedition ins Sonnensystem",
-      "date_start": "2027-01-15",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "98400b9021442743",
-      "title": "Planeten - Expedition ins Sonnensystem",
-      "date_start": "2027-01-16",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "e04ee54283d36153",
-      "title": "Planeten - Expedition ins Sonnensystem",
-      "date_start": "2027-01-19",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "c0199ed52918f4df",
-      "title": "Planeten - Expedition ins Sonnensystem",
-      "date_start": "2027-01-22",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "71da08410f5e2ae8",
-      "title": "Planeten - Expedition ins Sonnensystem",
-      "date_start": "2027-01-24",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "af70a04ee23f2a0c",
-      "title": "Planeten - Expedition ins Sonnensystem",
-      "date_start": "2027-01-26",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "2a00931ac49f0ec3",
-      "title": "Planeten - Expedition ins Sonnensystem",
-      "date_start": "2027-01-27",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "1469c740bccc015f",
-      "title": "Planeten - Expedition ins Sonnensystem",
-      "date_start": "2027-01-28",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "1b8c845c7f7e3c7e",
-      "title": "Planeten - Expedition ins Sonnensystem",
-      "date_start": "2027-01-30",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "0534452eb4c4248e",
-      "title": "Planeten - Expedition ins Sonnensystem",
-      "date_start": "2027-02-03",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "4117ea2eca85c9fd",
-      "title": "Planeten - Expedition ins Sonnensystem",
-      "date_start": "2027-02-12",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "7095dc753b55c158",
-      "title": "Planeten - Expedition ins Sonnensystem",
-      "date_start": "2027-02-16",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "bfc1e0b164a4f5c1",
-      "title": "Planeten - Expedition ins Sonnensystem",
-      "date_start": "2027-02-21",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "e0359fa75cb6c9f6",
-      "title": "Planeten - Expedition ins Sonnensystem",
-      "date_start": "2027-02-25",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "e3bfae987f0c0f3f",
-      "title": "Planeten - Expedition ins Sonnensystem",
-      "date_start": "2027-03-04",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "05c450171405f7bd",
-      "title": "Planeten - Expedition ins Sonnensystem",
-      "date_start": "2027-03-10",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "f84479614caad8ef",
-      "title": "Planeten - Expedition ins Sonnensystem",
-      "date_start": "2027-03-12",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "2d9c0f084dd14cba",
-      "title": "Planeten - Expedition ins Sonnensystem",
-      "date_start": "2027-03-14",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "03a0741ae4c70947",
-      "title": "Planeten - Expedition ins Sonnensystem",
-      "date_start": "2027-03-17",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "fc23d57e1f89cd7e",
-      "title": "Planeten - Expedition ins Sonnensystem",
-      "date_start": "2027-03-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "0f1e9cd6bb7e8d2d",
-      "title": "Planeten - Expedition ins Sonnensystem",
-      "date_start": "2027-03-19",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "6dc08a4fe8edbf7b",
-      "title": "Planeten - Expedition ins Sonnensystem",
-      "date_start": "2027-03-23",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "b9111b1ee4df72c4",
-      "title": "Planeten - Expedition ins Sonnensystem",
-      "date_start": "2027-03-28",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "9a54f9ec61fb80d1",
-      "title": "Polaris und das Geheimnis der Nacht",
-      "date_start": "2026-12-17",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "1d392a6580adf471",
-      "title": "Polaris und das Geheimnis der Nacht",
-      "date_start": "2027-01-08",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "e28318dc0d603792",
-      "title": "Polaris und das Geheimnis der Nacht",
-      "date_start": "2027-01-09",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "6a8c4aeee1debe92",
-      "title": "Polaris und das Geheimnis der Nacht",
-      "date_start": "2027-01-12",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "1ed44b608c9c7d24",
-      "title": "Polaris und das Geheimnis der Nacht",
-      "date_start": "2027-01-14",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "5406b5d4644f772a",
-      "title": "Polaris und das Geheimnis der Nacht",
-      "date_start": "2027-01-17",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "dfb964e8e25ede21",
-      "title": "Polaris und das Geheimnis der Nacht",
-      "date_start": "2027-01-20",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "be1c9a64435b61dc",
-      "title": "Polaris und das Geheimnis der Nacht",
-      "date_start": "2027-01-23",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "1f88ac3253f7fe57",
-      "title": "Polaris und das Geheimnis der Nacht",
-      "date_start": "2027-01-30",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "da566b1a1851353b",
-      "title": "Polaris und das Geheimnis der Nacht",
-      "date_start": "2027-02-03",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "e32e83ab77d18df8",
-      "title": "Polaris und das Geheimnis der Nacht",
-      "date_start": "2027-02-05",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "70e3ea10bb7247a3",
-      "title": "Polaris und das Geheimnis der Nacht",
-      "date_start": "2027-02-06",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "013be30dc4934d4c",
-      "title": "Polaris und das Geheimnis der Nacht",
-      "date_start": "2027-02-09",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "75a4b9d621b86d1a",
-      "title": "Polaris und das Geheimnis der Nacht",
-      "date_start": "2027-02-12",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "70e3a69987991c67",
-      "title": "Polaris und das Geheimnis der Nacht",
-      "date_start": "2027-02-13",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "2de824286945b179",
-      "title": "Polaris und das Geheimnis der Nacht",
-      "date_start": "2027-02-14",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "102cd75de5cc4491",
-      "title": "Polaris und das Geheimnis der Nacht",
-      "date_start": "2027-02-17",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "14d29b5f6dfdd8fc",
-      "title": "Polaris und das Geheimnis der Nacht",
-      "date_start": "2027-02-21",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "eb49ed9cff61d3c4",
-      "title": "Polaris und das Geheimnis der Nacht",
-      "date_start": "2027-02-23",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "46216922d291e0ce",
-      "title": "Polaris und das Geheimnis der Nacht",
-      "date_start": "2027-02-27",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "c41f919ffff63db1",
-      "title": "Polaris und das Geheimnis der Nacht",
-      "date_start": "2027-03-02",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "781917369def3949",
-      "title": "Polaris und das Geheimnis der Nacht",
-      "date_start": "2027-03-06",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "54705987fcc7e4f8",
-      "title": "Polaris und das Geheimnis der Nacht",
-      "date_start": "2027-03-07",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "2375934f8ff06856",
-      "title": "Polaris und das Geheimnis der Nacht",
-      "date_start": "2027-03-10",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "c9cb410321fe7d6d",
-      "title": "Polaris und das Geheimnis der Nacht",
-      "date_start": "2027-03-13",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "776357e6ca3b94dc",
-      "title": "Polaris und das Geheimnis der Nacht",
-      "date_start": "2027-03-14",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "522e36843dfd2f28",
-      "title": "Polaris und das Geheimnis der Nacht",
-      "date_start": "2027-03-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "c8426c0d6424ae95",
-      "title": "Polaris und das Geheimnis der Nacht",
-      "date_start": "2027-03-23",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "812205cf77aaecbd",
-      "title": "Polaris und das Geheimnis der Nacht",
-      "date_start": "2027-03-25",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "0fec951588918466",
-      "title": "Polaris und das Geheimnis der Nacht",
-      "date_start": "2027-03-28",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "d407aef77eb92216",
-      "title": "Polaris und das Geheimnis der Nacht",
-      "date_start": "2027-03-30",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "2cd543a848fedd5c",
-      "title": "Führung Rathausturm und Glockenspiel",
-      "date_start": "2027-01-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "4611fc9fe76adfd1",
-      "title": "Führung Rathausturm und Glockenspiel",
-      "date_start": "2027-02-01",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "65da12c96ddea4a4",
-      "title": "Führung Rathausturm und Glockenspiel",
-      "date_start": "2027-03-01",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "ec718ab0511a9c8c",
-      "title": "Probe des Offenen Chors",
-      "date_start": "2026-12-15",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "b84035d433f1fa3d",
-      "title": "Zeitreise - Vom Urknall zum Menschen",
-      "date_start": "2027-01-09",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "28410ff4e8030d02",
-      "title": "Zeitreise - Vom Urknall zum Menschen",
-      "date_start": "2027-01-13",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "9ac236310dad5a5a",
-      "title": "Zeitreise - Vom Urknall zum Menschen",
-      "date_start": "2027-01-22",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "c908473421100b49",
-      "title": "Zeitreise - Vom Urknall zum Menschen",
-      "date_start": "2027-02-02",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "6a7b774bf782f2f9",
-      "title": "Zeitreise - Vom Urknall zum Menschen",
-      "date_start": "2027-02-03",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "5307585fddb2dea6",
-      "title": "Zeitreise - Vom Urknall zum Menschen",
-      "date_start": "2027-02-04",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "9d75c9bfdcdfebeb",
-      "title": "Zeitreise - Vom Urknall zum Menschen",
-      "date_start": "2027-02-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "2310eb52cecb7ee8",
-      "title": "Zeitreise - Vom Urknall zum Menschen",
-      "date_start": "2027-02-23",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "7e89b26a97b14ee5",
-      "title": "Zeitreise - Vom Urknall zum Menschen",
-      "date_start": "2027-02-24",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "29cf516d1cfd7e99",
-      "title": "Zeitreise - Vom Urknall zum Menschen",
-      "date_start": "2027-02-27",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "bad526485f283682",
-      "title": "Zeitreise - Vom Urknall zum Menschen",
-      "date_start": "2027-02-28",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "40cef90174d0cd86",
-      "title": "Zeitreise - Vom Urknall zum Menschen",
-      "date_start": "2027-03-17",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "eeb3ab733e06cc7e",
-      "title": "Musik und Geschichten im Advent",
-      "date_start": "2026-12-17",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "ea72e66232949ffc",
-      "title": "Explore! - Mit Kepler ins All",
-      "date_start": "2027-01-08",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "3abb05274a00165f",
-      "title": "Explore! - Mit Kepler ins All",
-      "date_start": "2027-01-13",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "8f864998980f30d3",
-      "title": "Explore! - Mit Kepler ins All",
-      "date_start": "2027-01-20",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "be209c2bb3b2b077",
-      "title": "Explore! - Mit Kepler ins All",
-      "date_start": "2027-01-23",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "17670cdce4dfaf07",
-      "title": "Explore! - Mit Kepler ins All",
-      "date_start": "2027-01-27",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "f45b08d9661d7ada",
-      "title": "Explore! - Mit Kepler ins All",
-      "date_start": "2027-02-02",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "dbe6eab438ab9f89",
-      "title": "Explore! - Mit Kepler ins All",
-      "date_start": "2027-02-11",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "365a8a5f09b0e062",
-      "title": "Explore! - Mit Kepler ins All",
-      "date_start": "2027-02-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "2b924f027c7b2100",
-      "title": "Explore! - Mit Kepler ins All",
-      "date_start": "2027-02-20",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "0156087471b535b5",
-      "title": "Explore! - Mit Kepler ins All",
-      "date_start": "2027-02-24",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "afa443fd315c711d",
-      "title": "Explore! - Mit Kepler ins All",
-      "date_start": "2027-02-26",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "c8b98995894428aa",
-      "title": "Explore! - Mit Kepler ins All",
-      "date_start": "2027-03-04",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "09f16fc40a7ff7eb",
-      "title": "Explore! - Mit Kepler ins All",
-      "date_start": "2027-03-06",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "6fc622d7e52d8dc9",
-      "title": "Explore! - Mit Kepler ins All",
-      "date_start": "2027-03-19",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "8b12bf0858a22bff",
-      "title": "Explore! - Mit Kepler ins All",
-      "date_start": "2027-03-24",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "c4ad5099a1422cbd",
-      "title": "Explore! - Mit Kepler ins All",
-      "date_start": "2027-03-25",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "84d8703390dd07f0",
-      "title": "Explore! - Mit Kepler ins All",
-      "date_start": "2027-03-27",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "5786189f036b1142",
-      "title": "LABYRINTH Theater: Santa Graus – Ich muß hier raus!",
-      "date_start": "2026-12-20",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "c60e86c18dedb8e3",
-      "title": "Klezmer-Konzert",
-      "date_start": "2026-12-21",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "1172052a13e6ff2b",
-      "title": "Probe des Offenen Chors",
-      "date_start": "2026-12-22",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "b1ebe4834101e07c",
-      "title": "Sonnenstürme - Gefahr für die Erde",
-      "date_start": "2027-01-13",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "6f0010d7e3502e8a",
-      "title": "Sonnenstürme - Gefahr für die Erde",
-      "date_start": "2027-01-19",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "add3c25622112313",
-      "title": "Sonnenstürme - Gefahr für die Erde",
-      "date_start": "2027-02-19",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "1cafd3be8f1482e5",
-      "title": "Sonnenstürme - Gefahr für die Erde",
-      "date_start": "2027-03-02",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "2864f09b2e5cb7a5",
-      "title": "Sonnenstürme - Gefahr für die Erde",
-      "date_start": "2027-03-05",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "3778a86490057e06",
-      "title": "Sonnenstürme - Gefahr für die Erde",
-      "date_start": "2027-03-09",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "c951f84666ea07d0",
-      "title": "Hexentaufe und Hallenfasnet 2027",
-      "date_start": "2027-01-09",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "473b633379facc11",
-      "title": "Lawrence Fields Supersonic Trio // BIX TIPP",
-      "date_start": "2027-01-09",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "1e57a40a3195f06c",
-      "title": "Neujahrskonzert mit NeckArs",
-      "date_start": "2027-01-09",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "cde12f2fdb466462",
-      "title": "Bookclub in italiano",
-      "date_start": "2026-12-05",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "e13effe253ac0643",
-      "title": "Leseohren aufgeklappt - Eine Geschichte nur für dich!",
-      "date_start": "2027-01-09",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "7484f931cdc291de",
+      "id": "750e3c67f0a949ca",
       "title": "Der Schneedieb",
       "date_start": "2027-01-12",
       "source": "stadtbibliothek_stuttgart"
     },
     {
-      "id": "44ea7fa0cf5fef0f",
-      "title": "Sprachwerkstatt",
-      "date_start": "2027-01-13",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "558e8bb9abf2be9c",
-      "title": "Klicken mit Durchblick",
-      "date_start": "2027-01-15",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "709de7a88eace45d",
-      "title": "Leseohren aufgeklappt - Eine Geschichte nur für dich!",
-      "date_start": "2027-01-16",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "2927ca72b805d0fa",
-      "title": "Kamishibai",
-      "date_start": "2027-01-19",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "532cea4ec2fd9698",
-      "title": "Die Olchis aus Schmuddelfing von Erhard Dietl",
-      "date_start": "2027-01-19",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "4154c5fd26e1d351",
-      "title": "Sprachwerkstatt",
-      "date_start": "2027-01-20",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "1680ff7d04db7355",
-      "title": "Leseohren aufgeklappt - Eine Geschichte nur für dich!",
-      "date_start": "2027-01-23",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "118b5f30cbca16fe",
-      "title": "Libriamo - il club del libro",
-      "date_start": "2027-01-23",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "df4f0ecac71ccbd3",
-      "title": "Sprachwerkstatt",
-      "date_start": "2027-01-27",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "092ed5fad33b7048",
-      "title": "Leseohren aufgeklappt - Eine Geschichte nur für dich!",
-      "date_start": "2027-01-30",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "62c081092e3b42fe",
-      "title": "Die kleine Hexe: Winterzauber mit Abraxas von von Otfried Preußler, Susanne Preußler-Bitsch und Daniel Napp",
-      "date_start": "2027-02-16",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "6ffad384a9e40c65",
-      "title": "Interaktive VR-Experience \"Im Labyrinth der Demokratie: Finde Deinen Weg!\"",
-      "date_start": "2027-02-18",
-      "source": "stadtbibliothek_stuttgart"
-    }
-  ],
-  "removed": [
-    {
-      "id": "fff6207063a72b7f",
-      "title": "Der Reisende (von Ulrich A. Boschwitz)",
-      "date_start": "2026-12-02",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "afae61fe1f126b9b",
-      "title": "Weihnachtswerkstatt",
-      "date_start": "2026-12-02",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "d553fc825f5e05ef",
-      "title": "Achtung, Weihnachtschaos in der Bibliothek!",
-      "date_start": "2026-12-02",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "69918c43bedbd613",
-      "title": "Herr Eichhorn und der erste Schnee",
-      "date_start": "2026-12-02",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "da5e3f06a77865e7",
-      "title": "Lotta feiert Weihnachten",
-      "date_start": "2026-12-02",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "686c0b31ab572966",
-      "title": "Rechtsextremer Terror",
-      "date_start": "2026-12-02",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "2726d473002b9e8c",
-      "title": "Thelonius Silberbaum Märchenkabinett",
-      "date_start": "2026-12-02",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "e670cb146a833ae4",
-      "title": "Leseohren aufgeklappt: Eine Geschichte nur für dich!",
-      "date_start": "2026-12-02",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "5d15e5dec4807e08",
-      "title": "Großeltern – das kleine Einmaleins für eine liebevolle und harmonische Begleitung in Stuttgart Mitte",
-      "date_start": "2026-12-02",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "df4b6f4ff384cc4d",
-      "title": "Gaming zwischen Büchern",
-      "date_start": "2026-12-02",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "2dd8102b26d3be43",
-      "title": "Hilfe! Hausaufgaben!",
-      "date_start": "2026-12-02",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "2e035ed5ce7a78f6",
-      "title": "W wie Werkstatt der Buchkinder Stuttgart",
-      "date_start": "2026-12-02",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "79ecd963a144a2ff",
-      "title": "Offener Treff für Getrennt - und Alleinerziehende in Vaihingen",
-      "date_start": "2026-12-02",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "9507e6fe18096931",
-      "title": "Leseohren aufgeklappt: Eine Geschichte nur für dich!",
-      "date_start": "2026-12-02",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "734d52545e6f070f",
-      "title": "Leseohren aufgeklappt: Eine Geschichte nur für dich!",
-      "date_start": "2026-12-02",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "dd56759a187f4fc0",
-      "title": "Lernlounge",
-      "date_start": "2026-12-02",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "a39e939e006b5405",
-      "title": "Leseohren aufgeklappt - Eine Geschichte nur für dich!",
-      "date_start": "2026-12-02",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "480acdaaadbfbabf",
-      "title": "Resilienz - Erkenne was dich stärkt",
-      "date_start": "2026-12-02",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "a4ff4faa48d147dd",
-      "title": "Sprachwerkstatt",
-      "date_start": "2026-12-02",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "9d94dae3d59f9db3",
-      "title": "Philosophisches Café: Wie halten wir es mit der Wahrheit?",
-      "date_start": "2026-12-02",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "566cf3441c61a600",
-      "title": "Wer steuert wen? KI und Demokratie",
-      "date_start": "2026-12-02",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "a407c195fca3ddf1",
-      "title": "Frauenkirche. Kirche anders.",
-      "date_start": "2026-12-02",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "390f8f79ae656923",
-      "title": "Kirche anders. Frauenkirche | Ökumenische Frauenkirche im Advent",
-      "date_start": "2026-12-02",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "cd9182ab112fed5a",
-      "title": "Konzert zum 1.Advent",
-      "date_start": "2026-12-02",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "c32d0eabe4242d6b",
-      "title": "Witch Hunt - Was können wir gegen digitale Gewalt tun?",
-      "date_start": "2026-12-02",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "a69a4caf99961403",
-      "title": "LABYRINTH Supper Club | Weihnachtsgebäck aus Portugal",
-      "date_start": "2026-12-02",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "2f76fa864ba4a5ad",
-      "title": "Witch Hunt - Was können wir gegen digitale Gewalt tun?",
-      "date_start": "2026-12-02",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "1b465317b334308d",
-      "title": "Stuvo-Podium",
-      "date_start": "2026-12-02",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "ac521be0f210efe2",
-      "title": "Heimsuchung",
-      "date_start": "2026-12-02",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "7b9227391fead397",
-      "title": "Station Paradiso",
-      "date_start": "2026-12-02",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "9873de1e24b2a405",
-      "title": "Online - Impulse für Grundschuleltern - Wie können wir die Entwicklung unserer Kinder fördern?",
-      "date_start": "2026-12-02",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "683b406fb64cff29",
-      "title": "Nathan der Weise",
-      "date_start": "2026-12-02",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "3d76b6a7e2f15bca",
-      "title": "Mammoth",
-      "date_start": "2026-12-02",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "dfdc5a9513cacaf0",
-      "title": "Helmut Schleich - Live 2026",
-      "date_start": "2026-12-02",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "15bf0b309ae4a3be",
-      "title": "Science in the Bar - Warum uns Asteroiden (fast) immer nur in den Schlagzeilen treffen",
-      "date_start": "2026-12-02",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "4ec59074314ed1c8",
-      "title": "\"HAUTNAH III - Jenseits des Fassbaren\"",
-      "date_start": "2026-12-02",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "a82af5f303667e79",
-      "title": "Caroll Vanwelden // Shakespeare Revisited",
-      "date_start": "2026-12-02",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "062c6d671bd6c986",
-      "title": "In seeliger Ruh...",
+      "id": "7c7541accbf4f067",
+      "title": "St. Theresia - Frühschicht der Jugend im Gemeindesaal",
       "date_start": "2026-12-04",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "9490c2117552a0bb",
-      "title": "Offene Solar-Sprechstunde der SolarScouts Stuttgart im Merlin",
-      "date_start": "2027-01-21",
+      "id": "71a766fb1e2fad6c",
+      "title": "Weisse Nächte. Dostojewskij",
+      "date_start": "2026-12-05",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "394431efb25276c0",
-      "title": "Offene Solar-Sprechstunde der SolarScouts Stuttgart im Merlin",
-      "date_start": "2027-02-18",
+      "id": "c1326807c4ce5d00",
+      "title": "Weisse Nächte. Dostojewskij",
+      "date_start": "2026-12-06",
       "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "fbcb103a0daf6e2e",
+      "title": "Weisse Nächte. Dostojewskij",
+      "date_start": "2027-01-29",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "08adfe9e026d43e3",
+      "title": "Weisse Nächte. Dostojewskij",
+      "date_start": "2027-01-30",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "621dba1b9cb9c10a",
+      "title": "Cembaloklänge im Kerzenschein",
+      "date_start": "2026-12-05",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "9e651313619d817c",
+      "title": "Salvator - Nikolausabend",
+      "date_start": "2026-12-05",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "6fc229ebd0e4791d",
+      "title": "Tunesday im Planetarium Stuttgart",
+      "date_start": "2027-02-02",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "1731efae0c1b0197",
+      "title": "Tunesday im Planetarium Stuttgart",
+      "date_start": "2027-03-02",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "3285ba27a33d1a50",
+      "title": "Wonderland Ave. (von Sibylle Berg)",
+      "date_start": "2027-02-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "0a5f6cd164f9ddc9",
+      "title": "Wonderland Ave. (von Sibylle Berg)",
+      "date_start": "2027-02-20",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "096bd9971169cf7a",
+      "title": "Queen Heaven - The Original",
+      "date_start": "2027-01-09",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "db353804d4200c65",
+      "title": "Queen Heaven - The Original",
+      "date_start": "2027-01-15",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "eaab8384b8035391",
+      "title": "Queen Heaven - The Original",
+      "date_start": "2027-01-24",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "0728fca2ba623f23",
+      "title": "Queen Heaven - The Original",
+      "date_start": "2027-01-31",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "0dbc4f1907b2018f",
+      "title": "Queen Heaven - The Original",
+      "date_start": "2027-02-06",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "47fd24624cc4a43c",
+      "title": "Queen Heaven - The Original",
+      "date_start": "2027-02-12",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "c607270f94615091",
+      "title": "Queen Heaven - The Original",
+      "date_start": "2027-02-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "1e920fe35d55f1b0",
+      "title": "Queen Heaven - The Original",
+      "date_start": "2027-02-26",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "06df58df4518331a",
+      "title": "Queen Heaven - The Original",
+      "date_start": "2027-02-28",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "9231a70847af54b6",
+      "title": "Queen Heaven - The Original",
+      "date_start": "2027-03-05",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "c5ead82c7bdb83af",
+      "title": "Queen Heaven - The Original",
+      "date_start": "2027-03-14",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "3dc446a4ab4fd6f0",
+      "title": "Queen Heaven - The Original",
+      "date_start": "2027-03-21",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "34b0195761caa684",
+      "title": "Queen Heaven - The Original",
+      "date_start": "2027-03-27",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "8453827d982d0b0c",
+      "title": "Stolz und Vorurteil* (*oder so) (von Isobel McArthur)",
+      "date_start": "2027-02-23",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "149b0cc1d22a118b",
+      "title": "Stolz und Vorurteil* (*oder so) (von Isobel McArthur)",
+      "date_start": "2027-02-24",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "f4dd732f70149a8a",
+      "title": "Stolz und Vorurteil* (*oder so) (von Isobel McArthur)",
+      "date_start": "2027-02-25",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "288dc67e678996a0",
+      "title": "Pink Floyd - The Dark Side of the Moon",
+      "date_start": "2027-01-08",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "32279adf4a361bae",
+      "title": "Pink Floyd - The Dark Side of the Moon",
+      "date_start": "2027-01-17",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "0bc1133aed8acd21",
+      "title": "Pink Floyd - The Dark Side of the Moon",
+      "date_start": "2027-01-23",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "621229a60c9a74f7",
+      "title": "Pink Floyd - The Dark Side of the Moon",
+      "date_start": "2027-01-30",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "f554573ce20895d6",
+      "title": "Pink Floyd - The Dark Side of the Moon",
+      "date_start": "2027-02-05",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "e58a0fe796007d29",
+      "title": "Pink Floyd - The Dark Side of the Moon",
+      "date_start": "2027-02-14",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "8bf362f3c793ff5f",
+      "title": "Pink Floyd - The Dark Side of the Moon",
+      "date_start": "2027-02-21",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "d86cf33b690612cb",
+      "title": "Pink Floyd - The Dark Side of the Moon",
+      "date_start": "2027-02-27",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "272198d3611d9068",
+      "title": "Pink Floyd - The Dark Side of the Moon",
+      "date_start": "2027-03-13",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "7861732da954e41f",
+      "title": "Pink Floyd - The Dark Side of the Moon",
+      "date_start": "2027-03-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "926b9a31082ae4eb",
+      "title": "Pink Floyd - The Dark Side of the Moon",
+      "date_start": "2027-03-28",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "c8ba335cf7ba236e",
+      "title": "Sturm (von William Shakespeare)",
+      "date_start": "2027-02-26",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "b70b7369f0764f09",
+      "title": "Sturm (von William Shakespeare)",
+      "date_start": "2027-02-27",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "4c5e75e73a70862f",
+      "title": "Konfetti! Ein Zauberabend für politisch Verwirrte (von Ingrid Lausund)",
+      "date_start": "2027-02-11",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "1c571b1862e323f4",
+      "title": "Konfetti! Ein Zauberabend für politisch Verwirrte (von Ingrid Lausund)",
+      "date_start": "2027-02-12",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "6c76226490d7c298",
+      "title": "Konfetti! Ein Zauberabend für politisch Verwirrte (von Ingrid Lausund)",
+      "date_start": "2027-02-13",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "8776c805e2f88f36",
+      "title": "La vie en flûte",
+      "date_start": "2027-01-09",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "46e212193e91615e",
+      "title": "Kathi Wolf - Psycho Royal",
+      "date_start": "2027-01-09",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "70cf0350b670b938",
+      "title": "Licht aus dem Orient - vertrau auf Gott, aber binde dein Kamel an",
+      "date_start": "2027-01-09",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "4704bdb144c7fd53",
+      "title": "Vom kleinen Maulwurf, der wissen wollte, wer ihm auf den Kopf gemacht hat",
+      "date_start": "2027-01-09",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "e249d12780042bac",
+      "title": "Vom kleinen Maulwurf, der wissen wollte, wer ihm auf den Kopf gemacht hat",
+      "date_start": "2027-02-13",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "a1314fe67114c361",
+      "title": "Vom kleinen Maulwurf, der wissen wollte, wer ihm auf den Kopf gemacht hat",
+      "date_start": "2027-03-13",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "bf27a3095157342a",
+      "title": "Vom kleinen Maulwurf, der wissen wollte, wer ihm auf den Kopf gemacht hat",
+      "date_start": "2027-04-24",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "3d508e14db81f108",
+      "title": "Vom kleinen Maulwurf, der wissen wollte, wer ihm auf den Kopf gemacht hat",
+      "date_start": "2027-05-09",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "e39c942178b2244a",
+      "title": "Vom kleinen Maulwurf, der wissen wollte, wer ihm auf den Kopf gemacht hat",
+      "date_start": "2027-06-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "06f822037d7734ce",
+      "title": "La Cenerentola",
+      "date_start": "2027-01-10",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "d65c60723695a085",
+      "title": "La Cenerentola",
+      "date_start": "2027-01-12",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "812a146061b2ca22",
+      "title": "La Cenerentola",
+      "date_start": "2027-01-25",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "d439d8cb2743ae2e",
+      "title": "La Cenerentola",
+      "date_start": "2027-02-16",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "43eadd5ba9f24211",
+      "title": "La Cenerentola",
+      "date_start": "2027-03-28",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "8985266c5613e185",
+      "title": "La Cenerentola",
+      "date_start": "2027-04-01",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "f6ae2aa80c41f792",
+      "title": "La Cenerentola",
+      "date_start": "2027-04-13",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "cdba2d10da2fd03f",
+      "title": "La Cenerentola",
+      "date_start": "2027-04-26",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "c35fc15433bf1e2a",
+      "title": "Ein Fest für alle",
+      "date_start": "2026-12-09",
+      "source": "stadtbibliothek_stuttgart"
+    },
+    {
+      "id": "5548e3071a986adb",
+      "title": "Leseohren aufgeklappt: Eine Geschichte nur für dich!",
+      "date_start": "2027-01-14",
+      "source": "stadtbibliothek_stuttgart"
+    },
+    {
+      "id": "96e7f9f4dba07be5",
+      "title": "Pen & Paper zwischen Büchern",
+      "date_start": "2027-01-29",
+      "source": "stadtbibliothek_stuttgart"
+    },
+    {
+      "id": "7a1f6e804916b649",
+      "title": "Leseohren aufgeklappt: Eine Geschichte nur für dich!",
+      "date_start": "2027-02-04",
+      "source": "stadtbibliothek_stuttgart"
+    },
+    {
+      "id": "cd3bfad5073612d1",
+      "title": "Das Parlament der Tiere",
+      "date_start": "2027-02-18",
+      "source": "stadtbibliothek_stuttgart"
+    },
+    {
+      "id": "b08d8f2a9cf324a9",
+      "title": "Im Dschungel wird gewählt",
+      "date_start": "2027-02-18",
+      "source": "stadtbibliothek_stuttgart"
+    },
+    {
+      "id": "3ebc3d124376a4b6",
+      "title": "Alle sind auf der Demo!",
+      "date_start": "2027-02-19",
+      "source": "stadtbibliothek_stuttgart"
+    },
+    {
+      "id": "465927b4e7fd7366",
+      "title": "Wahlparty! Kuscheltier-Wahl: Jede Stimme zählt",
+      "date_start": "2027-02-23",
+      "source": "stadtbibliothek_stuttgart"
+    },
+    {
+      "id": "cb44d16f80f9ea81",
+      "title": "Bestimmer sein : wie Elvis die Demokratie erfand",
+      "date_start": "2027-02-24",
+      "source": "stadtbibliothek_stuttgart"
+    },
+    {
+      "id": "5256752503717f7e",
+      "title": "Genug gebrüllt, Löwe: jetzt bestimmen wir!",
+      "date_start": "2027-02-24",
+      "source": "stadtbibliothek_stuttgart"
     },
     {
       "id": "2e5bf34f10fb1ba1",
@@ -1371,20 +463,340 @@
       "source": "stadtbibliothek_stuttgart"
     },
     {
-      "id": "4cd2bd5a1846bb50",
-      "title": "Offene Solar-Sprechstunde der SolarScouts Stuttgart im Merlin",
-      "date_start": "2027-03-18",
+      "id": "06ec13b48b49b4b6",
+      "title": "Impuls vhs & Bibliothek: Künstliche Intelligenz in Alltag und Freizeit - Nutzen und Risiken",
+      "date_start": "2027-02-26",
+      "source": "stadtbibliothek_stuttgart"
+    },
+    {
+      "id": "2a05328306c721c3",
+      "title": "Pen & Paper zwischen Büchern",
+      "date_start": "2027-02-26",
+      "source": "stadtbibliothek_stuttgart"
+    },
+    {
+      "id": "6423efbc3ff89911",
+      "title": "Tonie-Tauschbörse in der Stadtteilbibliothek",
+      "date_start": "2027-02-27",
+      "source": "stadtbibliothek_stuttgart"
+    }
+  ],
+  "removed": [
+    {
+      "id": "e85a02d6bf2e5f52",
+      "title": "Hermann Eiselen Symposium 2026",
+      "date_start": "2026-12-03",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "6894a220f70b71ea",
-      "title": "Führung durch das Stadtarchiv Stuttgart",
-      "date_start": null,
+      "id": "8718280dc58e41f9",
+      "title": "Die Zeitmaschine",
+      "date_start": "2026-12-03",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "adf3edb23b16e752",
-      "title": "In Bewegung. Heimat, Herkunft und das östliche Europa",
+      "id": "bad386cd69050d25",
+      "title": "Herr Eichhorn und der erste Schnee",
+      "date_start": "2026-12-03",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "71b0ea16af17d795",
+      "title": "Henni Haselmaus und die leckersten Plätzchen der Welt",
+      "date_start": "2026-12-03",
+      "source": "stadtbibliothek_stuttgart"
+    },
+    {
+      "id": "d255ff33c21674ba",
+      "title": "Lotta feiert Weihnachten",
+      "date_start": "2026-12-03",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "8ccf89596d54d644",
+      "title": "Eltern-Baby-Zeit Gelassen ins Abenteuer Familie starten in Stuttgart Wangen",
+      "date_start": "2026-12-03",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "1ddb0f1bf8f16c5a",
+      "title": "Rechtsextremer Terror",
+      "date_start": "2026-12-03",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "cf29d36bf105197e",
+      "title": "Der Reisende (von Ulrich A. Boschwitz)",
+      "date_start": "2026-12-03",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "7229687deca91f80",
+      "title": "Kamishibai: Winterzauber mit Abraxas",
+      "date_start": "2026-12-03",
+      "source": "stadtbibliothek_stuttgart"
+    },
+    {
+      "id": "17e9e2219dc4802a",
+      "title": "Mittagskonzert",
+      "date_start": "2026-12-03",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "92fd446e90c91f21",
+      "title": "Weibliche Genitalverstümmelung/-beschneidung (FGM/C) im Kontext von Gewalt im Namen der „Ehre“",
+      "date_start": "2026-12-03",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "7ed216c9566e66b0",
+      "title": "Onilo Adventskalender: Dr. Brumm feiert Weihnachten",
+      "date_start": "2026-12-03",
+      "source": "stadtbibliothek_stuttgart"
+    },
+    {
+      "id": "f230dc5e3407c35c",
+      "title": "Filmcafé mit Feuerzangenbowle",
+      "date_start": "2026-12-03",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "49889cd6e090955a",
+      "title": "Digital-Café - gemeinsam die Welt entdecken",
+      "date_start": "2026-12-03",
+      "source": "stadtbibliothek_stuttgart"
+    },
+    {
+      "id": "3b12aaaac5db1aab",
+      "title": "Kurs: Liebevoll Grenzen setzen",
+      "date_start": "2026-12-03",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "d2206e37fc517435",
+      "title": "Leseohren aufgeklappt: Eine Geschichte nur für dich!",
+      "date_start": "2026-12-03",
+      "source": "stadtbibliothek_stuttgart"
+    },
+    {
+      "id": "08e8d37f423a58ee",
+      "title": "Do-Kuti: Donnerstag ist Kuti-Tag",
+      "date_start": "2026-12-03",
+      "source": "stadtbibliothek_stuttgart"
+    },
+    {
+      "id": "968467d50e9be5c7",
+      "title": "Benno Bär",
+      "date_start": "2026-12-03",
+      "source": "stadtbibliothek_stuttgart"
+    },
+    {
+      "id": "c938361d819e8669",
+      "title": "Maskeraden der Gewalt",
+      "date_start": "2026-12-03",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "993ea7286864559b",
+      "title": "Offene Werkstatt Bildhauerei | B 4926 OWB",
+      "date_start": "2026-12-03",
+      "source": "werkstatthaus"
+    },
+    {
+      "id": "b3c6dd985491ff6f",
+      "title": "Leseohren aufgeklappt: Eine Geschichte nur für dich!",
+      "date_start": "2026-12-03",
+      "source": "stadtbibliothek_stuttgart"
+    },
+    {
+      "id": "c4fac7e6387e9814",
+      "title": "Leseohren aufgeklappt: Eine Geschichte nur für Dich!",
+      "date_start": "2026-12-03",
+      "source": "stadtbibliothek_stuttgart"
+    },
+    {
+      "id": "0ddc4cf57b0ccba0",
+      "title": "Hilfe! Hausaufgaben!",
+      "date_start": "2026-12-03",
+      "source": "stadtbibliothek_stuttgart"
+    },
+    {
+      "id": "ad39750425363fb3",
+      "title": "Leseohren aufgeklappt: Eine Geschichte nur für dich!",
+      "date_start": "2026-12-03",
+      "source": "stadtbibliothek_stuttgart"
+    },
+    {
+      "id": "f7fa0dcb0f7334be",
+      "title": "Klicken mit Durchblick!",
+      "date_start": "2026-12-03",
+      "source": "stadtbibliothek_stuttgart"
+    },
+    {
+      "id": "260f9d1c2a913c3b",
+      "title": "J/T wie Teenstreff Junior der Buchkinder Stuttgart",
+      "date_start": "2026-12-03",
+      "source": "stadtbibliothek_stuttgart"
+    },
+    {
+      "id": "15fca346f44f1b7a",
+      "title": "Klicken mit Durchblick",
+      "date_start": "2026-12-03",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "a938e3811f85c28f",
+      "title": "Stammheimer Adventskalender",
+      "date_start": "2026-12-03",
+      "source": "stadtbibliothek_stuttgart"
+    },
+    {
+      "id": "b95fd3f8de611b63",
+      "title": "»Und in den großen Himmeln steht ein Stern«",
+      "date_start": "2026-12-03",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "93c69cbb0c04e600",
+      "title": "THE DESTRUCTIVE CHARACTER SHOWING",
+      "date_start": "2026-12-03",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "3b80d489bf461d5f",
+      "title": "Briefe aus meinem Garten",
+      "date_start": "2026-12-03",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "3b7c1c6214f52791",
+      "title": "Care & Act – Premiere: Forumtheater zum Thema Pflege von und mit Improtheater Stuttgart",
+      "date_start": "2026-12-03",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "fbc0199e8ae66cad",
+      "title": "Modular-Synthesizer-Workshop – „Kabel stecken, Klänge entdecken“ | Me4926",
+      "date_start": "2026-12-03",
+      "source": "werkstatthaus"
+    },
+    {
+      "id": "4bd3e78334b1955e",
+      "title": "Hänsel und Gretel",
+      "date_start": "2026-12-03",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "77115c0ec777a6a5",
+      "title": "Antifaschistisches Aktionsbündnis Stuttgart &Region",
+      "date_start": "2026-12-03",
+      "source": "linkes_zentrum_lilo_hermann"
+    },
+    {
+      "id": "63c9e87e99c79845",
+      "title": "Nähatelier T4926/NAT",
+      "date_start": "2026-12-03",
+      "source": "werkstatthaus"
+    },
+    {
+      "id": "b2d031ac2ec9a5c6",
+      "title": "Heimsuchung",
+      "date_start": "2026-12-03",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "c90530ac9063de99",
+      "title": "Das Panorama des Schreibens",
+      "date_start": "2026-12-03",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "06835f1dfa59bd3c",
+      "title": "Ziemlich beste Freunde",
+      "date_start": "2026-12-03",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "1d68885d49600fd0",
+      "title": "Nathan der Weise",
+      "date_start": "2026-12-03",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "298ecfb1647553fd",
+      "title": "Luisa Charlotte Schulz - STABIL INSTABIL",
+      "date_start": "2026-12-03",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "fa5d931008a783a3",
+      "title": "HAUTNAH IV - Rätselhafte Spiele",
+      "date_start": "2026-12-03",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "47eb28e196ad0d7d",
+      "title": "JABB – Just Another Blues Band",
+      "date_start": "2026-12-03",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "6b10e29c6212200c",
+      "title": "Lukas Wögler Quartett",
+      "date_start": "2026-12-03",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "0bcc4cee0a111d8e",
+      "title": "Skeleton Pit † Bitterness † Violent Vortex † Surprise! You’re Thrashed! † Schwarzer Keiler Stuttgart",
+      "date_start": "2026-12-03",
+      "source": "schwarzer_keiler"
+    },
+    {
+      "id": "417dacdffabda9ce",
+      "title": "Weisse Nächte",
+      "date_start": "2026-12-05",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "e0e8ca29c0fd6847",
+      "title": "Weisse Nächte",
+      "date_start": "2026-12-06",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "a2d5cff4a8ab91ff",
+      "title": "Ein fest für alle",
+      "date_start": "2026-12-09",
+      "source": "stadtbibliothek_stuttgart"
+    },
+    {
+      "id": "e22a8b2df342e98c",
+      "title": "\"W\" wie Werkstatt der Buchkinder Stuttgart",
+      "date_start": "2026-12-25",
+      "source": "stadtbibliothek_stuttgart"
+    },
+    {
+      "id": "7484f931cdc291de",
+      "title": "Der Schneedieb",
+      "date_start": "2027-01-12",
+      "source": "stadtbibliothek_stuttgart"
+    },
+    {
+      "id": "a3e3dd638518ca97",
+      "title": "Weisse Nächte",
+      "date_start": "2027-01-29",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "9fc51c042980d1c6",
+      "title": "Weisse Nächte",
+      "date_start": "2027-01-30",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "4693792ab3a54b45",
+      "title": "Impro-Theater mit der Gruppe frackwürdig",
       "date_start": null,
       "source": "stuttgart_master_feed_index"
     }
