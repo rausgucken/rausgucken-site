@@ -84,7 +84,12 @@ const featuredEvent = featuredSlug
   </div>
 
   <!-- Pagefind search — build-time index, German stemming -->
-  <div id="search" class="pagefind-search-wrap"></div>
+  <div id="search" class="pagefind-search-wrap" data-pagefind-ignore>
+    <pagefind-config bundle-path="/pagefind/" lang="de" excerpt-length="15"></pagefind-config>
+    <pagefind-input placeholder="Veranstaltungen suchen…"></pagefind-input>
+    <pagefind-summary></pagefind-summary>
+    <pagefind-results></pagefind-results>
+  </div>
 
   <FilterBar />
   <div style="max-width:720px;margin:0 auto 1.25rem;">
@@ -259,34 +264,14 @@ const featuredEvent = featuredSlug
   <script src="/scripts/app.js" is:inline></script>
 
   <!-- Pagefind: loaded after build, not present in dev mode -->
-  <link rel="stylesheet" href="/pagefind/pagefind-ui.css" />
+  <!-- RG-PAGEFIND-COMPONENT: Pagefind Component UI (classic script, loaded after DOMContentLoaded) -->
+  <link rel="stylesheet" href="/pagefind/pagefind-component-ui.css" />
   <script is:inline>
-    window.addEventListener('DOMContentLoaded', function() {
+    window.addEventListener('DOMContentLoaded', function () {
       if (typeof window.__pagefind_loaded === 'undefined' && document.getElementById('search')) {
         window.__pagefind_loaded = true;
         var s = document.createElement('script');
-        s.src = '/pagefind/pagefind-ui.js';
-        s.onload = function() {
-          new PagefindUI({
-            element: '#search',
-            showImages: false,
-            resetStyles: false,
-            excerptLength: 15,
-            translations: {
-              placeholder: 'Veranstaltungen suchen…',
-              zero_results: 'Keine Ergebnisse für "[SEARCH_TERM]"',
-              many_results: '[COUNT] Ergebnisse für "[SEARCH_TERM]"',
-              one_result: '1 Ergebnis für "[SEARCH_TERM]"',
-              load_more: 'Mehr laden',
-              searching: 'Suche läuft…',
-            }
-          });
-          // RG-SEARCH-LABEL: accessible name for the search input (axe label-title-only)
-          (function () {
-            var lab = function () { var i = document.querySelector('#search .pagefind-ui__search-input'); if (i && !i.getAttribute('aria-label')) { i.setAttribute('aria-label', 'Veranstaltungen suchen'); return true; } return false; };
-            if (!lab()) { var mo = new MutationObserver(function () { if (lab()) mo.disconnect(); }); mo.observe(document.getElementById('search'), { childList: true, subtree: true }); }
-          })();
-        };
+        s.src = '/pagefind/pagefind-component-ui.js';
         document.head.appendChild(s);
       }
     });
