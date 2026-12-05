@@ -1,25 +1,25 @@
 {
-  "scraped_at": "2026-12-04T05:22:52.493263+01:00",
+  "scraped_at": "2026-12-05T05:26:46.200115+01:00",
   "city": "freudental",
-  "event_count": 52,
+  "event_count": 51,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
     "freudental_gemeinde"
   ],
   "source_counts": {
-    "freudental_gemeinde": 52
+    "freudental_gemeinde": 51
   },
   "sources_failed": [],
-  "data_hash": "e41e30f756331a5f",
+  "data_hash": "388e12bb27708081",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 04.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 05.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "freudental_gemeinde": 1.0
   },
   "source_event_counts": {
-    "freudental_gemeinde": 52
+    "freudental_gemeinde": 51
   },
   "count_drift_warnings": {},
   "quality_report": {
@@ -27,14 +27,14 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 208.3,
-    "runtime_delta_vs_baseline": 0.164,
+    "runtime_minutes": 219.5,
+    "runtime_delta_vs_baseline": 0.226,
     "source_health": {
       "freudental_gemeinde": 1.0
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-04T05:29:11.694118+01:00"
+    "generated_at": "2026-12-05T05:40:27.511879+01:00"
   }
 }
