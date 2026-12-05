@@ -34,6 +34,7 @@ const showNew     = ev.is_new && !isSponsored;
 const showAge     = ev.age_min != null;
 const ageText     = showAge ? ("ab " + ev.age_min + " J." + (ev.age_max ? "–" + ev.age_max : "+")) : "";
 const weekdayAttr = ev.weekdays ? ev.weekdays.join(",") : "";
+const exceptAttr  = Array.isArray(ev.except_dates) ? ev.except_dates.join(",") : "";
 const endDay = (ev.date_start && ev.date_end && ev.date_end !== ev.date_start && ev.date_end.slice(0, 7) === ev.date_start.slice(0, 7))
   ? new Date(ev.date_end + "T12:00:00").getDate() : null;
 const dayText     = dateObj ? (endDay ? dateObj.day + ".–" + endDay + "." : String(dateObj.day)) : "";
@@ -55,6 +56,7 @@ const locShort    = ev.location ? ev.location.replace("Residenzschloss Ludwigsbu
   data-age-max={ev.age_max ?? ""}
   data-date={ev.date_start ?? ""}
   data-weekdays={weekdayAttr}
+  data-except-dates={exceptAttr}
   data-location={ev.location ?? ""}
 >
   <a

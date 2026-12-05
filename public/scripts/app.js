@@ -146,11 +146,13 @@
       if (isStanding && cardWeekdays.length > 0 && fromVal && toVal) {
         const day = new Date(fromVal + "T12:00:00Z");
         const end = new Date(toVal + "T12:00:00Z");
+        const exceptList = (card.dataset.exceptDates || "").split(",").filter(Boolean);
         let hit = false;
-        for (let i = 0; i < 7 && day <= end && !hit; i++) {
-          hit = cardWeekdays.includes(String(day.getUTCDay()));
+        for (let i = 0; i < 60 && day <= end && !hit; i++) {
+          hit = cardWeekdays.includes(String(day.getUTCDay())) && !exceptList.includes(day.toISOString().slice(0, 10));
           day.setUTCDate(day.getUTCDate() + 1);
         }
+        if (!hit && day <= end) hit = true;   // range longer than 60 days: keep visible
         if (!hit) { card.style.display = "none"; return; }
       }
 
