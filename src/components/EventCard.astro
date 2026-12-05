@@ -5,6 +5,7 @@
 // data-attrs tags/source/age-min/age-max/date/weekdays/location. Client twin: src/scripts/event-card-render.js
 import tagGroups from '../data/tag-groups.json';
 import '../styles/event-row.css';
+import { standingLabel } from '../scripts/standing-label.js';
 
 const { event: ev } = Astro.props;
 const city = ev.city || "ludwigsburg";
@@ -27,6 +28,7 @@ const tagsArr     = Array.isArray(ev.tags) ? ev.tags : [];
 const chips       = tagsArr.slice(0, 3).map(t => ({ label: TAG_LABELS[t] || t, cls: GROUP_OF[t] || "outline" }));
 const dateObj     = formatDate(ev.date_start);
 const isStanding  = !ev.date_start;
+const standingText = isStanding ? standingLabel(ev.weekdays) : null;
 const isSponsored = ev.sponsored === true;
 const showNew     = ev.is_new && !isSponsored;
 const showAge     = ev.age_min != null;
@@ -83,10 +85,10 @@ const locShort    = ev.location ? ev.location.replace("Residenzschloss Ludwigsbu
             {ev.time}
           </span>
         )}
-        {isStanding && !ev.time && (
+        {isStanding && (standingText || !ev.time) && (
           <span class="meta-item">
             <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-            Regelmäßig
+            {standingText || "Regelmäßig"}
           </span>
         )}
         {locShort && (

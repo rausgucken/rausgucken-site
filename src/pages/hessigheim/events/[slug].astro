@@ -1,4 +1,5 @@
 ---
+import { standingLabel, exceptLabel } from '../../../scripts/standing-label.js';
 // ============================================================
 // CITY EVENT DETAIL PAGE TEMPLATE — rausgucken.de
 // Copy to: src/pages/{hessigheim}/events/[slug].astro
@@ -68,6 +69,8 @@ const scrapedFormatted = ev.scraped_at
 
 // ── SEO ───────────────────────────────────────────────────────────────────────
 const dateLabel = ev.date_start ? formatDateShort(ev.date_start) : "Dauerveranstaltung";
+const standingText = ev.date_start ? null : standingLabel(ev.weekdays);
+const exceptText = ev.date_start ? null : exceptLabel(ev.except_dates, today);
 const MAX       = 45;
 const truncated = ev.title.length > MAX ? ev.title.slice(0, MAX).trimEnd() + "…" : ev.title;
 const seoTitle  = `${truncated} ${cityDisplay} ${dateLabel} | rausgucken.de`;
@@ -382,7 +385,7 @@ const relatedEvents: any[] = isExpired
     <dl class="meta-grid" data-pagefind-ignore>
       <div class="meta-item">
         <dt class="meta-label">Datum</dt>
-        <dd class="meta-value" content={ev.date_start ?? ""}>{formatDateDE(ev.date_start)}</dd>
+        <dd class="meta-value" content={ev.date_start ?? ""}>{standingText ?? formatDateDE(ev.date_start)}{exceptText && <span class="meta-except">Entfällt am {exceptText}</span>}</dd>
       </div>
       {ev.date_end && ev.date_end !== ev.date_start && (
         <div class="meta-item">

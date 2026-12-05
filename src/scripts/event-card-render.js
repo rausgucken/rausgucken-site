@@ -1,6 +1,7 @@
 // event-card-render.js: client twin of EventCard.astro markup (used by "Weitere laden").
 // Keep in sync with EventCard.astro. Known gap: no FreshnessStamp line on client-built cards.
 import tagGroups from '../data/tag-groups.json';
+import { standingLabel } from './standing-label.js';
 
 const GROUP_OF = {};
 for (const g of Object.values(tagGroups.groups)) for (const t of g.tags) GROUP_OF[t] = g.chip;
@@ -33,7 +34,8 @@ export function renderCard(ev) {
   const loc = ev.location ? String(ev.location).replace('Residenzschloss Ludwigsburg', 'Residenzschloss LB') : '';
   let meta = '';
   if (ev.time) meta += '<span class="meta-item">' + I_CLOCK + esc(ev.time) + '</span>';
-  if (standing && !ev.time) meta += '<span class="meta-item">' + I_CAL + 'Regelmäßig</span>';
+  const lbl = standing ? standingLabel(ev.weekdays) : null;
+  if (standing && (lbl || !ev.time)) meta += '<span class="meta-item">' + I_CAL + esc(lbl || 'Regelmäßig') + '</span>';
   if (loc) meta += '<span class="meta-item">' + I_PIN + esc(loc) + '</span>';
   if (ev.price) meta += '<span class="meta-item">' + I_EUR + esc(String(ev.price).split(' ').slice(0, 3).join(' ')) + '</span>';
   const desc = ev.description ? esc(ev.description.length > 110 ? ev.description.slice(0, 110) + '…' : ev.description) : '';
