@@ -131,6 +131,18 @@ const schema = [
             Teilnahme immer noch einmal auf der verlinkten Originalseite zu überprüfen.
           </div>
         </li>
+        <li>
+          <span class="trust-icon" aria-hidden="true">🤖</span>
+          <div>
+            <strong>Einsatz von KI</strong> — Die Beschreibungen der Veranstaltungen
+            werden mithilfe eines KI-Sprachmodells (Claude von Anthropic) neu formuliert,
+            damit keine Texte der Veranstalter kopiert werden. Bei manchen Quellen hilft
+            das Modell außerdem, Datum, Uhrzeit, Altersangaben und Kategorien aus den
+            Veranstaltungsseiten zu erkennen. Verarbeitet werden ausschließlich öffentlich
+            zugängliche Veranstaltungsdaten, keine Daten von Besucherinnen und Besuchern.
+            KI kann Fehler machen — bitte prüfen Sie die Angaben auf der Originalseite.
+          </div>
+        </li>
       </ul>
     </section>
 
@@ -268,7 +280,7 @@ const schema = [
 
     <!-- ── Dot doctrine watermark — Tier 2 atmospheric, opacity-5 max ────── -->
     <!-- Design spec Part I.5: EmptyState / About page only. No pattern repetition. -->
-    <div class="dot-watermark" aria-hidden="true">● ·</div>
+    <div class="dot-watermark" aria-hidden="true"></div>
 
   </div>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
@@ -477,11 +489,11 @@ const schema = [
     font-size: 0.78rem;
   }
   .impressum-link-line a {
-    color: var(--text-30);
-    text-decoration: none;
+    color: var(--text-60);
+    text-decoration: underline;
     letter-spacing: 0.04em;
   }
-  .impressum-link-line a:hover { color: var(--text-60); }
+  .impressum-link-line a:hover { color: var(--text); }
 
   /* ── Dot watermark — design spec Part I.5 Tier 2 atmospheric ────────────── */
   /* max opacity-5 to opacity-8, not behind text, not repeating */
@@ -497,4 +509,5 @@ const schema = [
     line-height: 1;
     z-index: 0;             /* z-0 base layer — never above content */
   }
+  .dot-watermark::before { content: "● ·"; }  /* generated content: decorative, not a text node */
 </style>
