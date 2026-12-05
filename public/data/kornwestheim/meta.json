@@ -1,50 +1,49 @@
 {
-  "scraped_at": "2026-12-04T05:22:11.773667+01:00",
+  "scraped_at": "2026-12-05T05:25:41.971675+01:00",
   "city": "kornwestheim",
-  "event_count": 200,
+  "event_count": 199,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
-    "das_k_buecherei",
     "das_k_spielplan",
     "kornwestheim"
   ],
   "source_counts": {
-    "kornwestheim": 188,
-    "das_k_spielplan": 10,
-    "das_k_buecherei": 2
+    "kornwestheim": 198,
+    "das_k_spielplan": 1
   },
   "sources_failed": [],
-  "data_hash": "b3ea28968fe8b944",
+  "data_hash": "a7fed438ef4f9218",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 04.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 05.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "kornwestheim": 1.0,
-    "das_k_spielplan": 1.0,
-    "das_k_buecherei": 1.0
+    "das_k_spielplan": 0.73
   },
   "source_event_counts": {
-    "kornwestheim": 188,
-    "das_k_spielplan": 10,
-    "das_k_buecherei": 2
+    "kornwestheim": 198,
+    "das_k_spielplan": 1
   },
-  "count_drift_warnings": {},
+  "count_drift_warnings": {
+    "das_k_spielplan": "Count drift: 1 vs historical avg 12"
+  },
   "quality_report": {
     "regression_pass_rate": 1.0,
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 208.3,
-    "runtime_delta_vs_baseline": 0.164,
+    "runtime_minutes": 219.5,
+    "runtime_delta_vs_baseline": 0.226,
     "source_health": {
       "kornwestheim": 1.0,
-      "das_k_spielplan": 1.0,
-      "das_k_buecherei": 1.0
+      "das_k_spielplan": 0.73
     },
-    "count_drift_warnings": {},
+    "count_drift_warnings": {
+      "das_k_spielplan": "Count drift: 1 vs historical avg 12"
+    },
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-04T05:29:18.056865+01:00"
+    "generated_at": "2026-12-05T05:40:33.843608+01:00"
   }
 }

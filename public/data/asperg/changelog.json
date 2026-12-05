@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-04T05:13:57.464771+01:00",
+  "generated_at": "2026-12-05T05:23:23.987409+01:00",
   "city": "asperg",
   "sources": [
-    "asperg_fuehrungen",
     "asperg_veranstaltungen",
-    "glasperlenspiel"
+    "glasperlenspiel",
+    "asperg_fuehrungen"
   ],
-  "previous_run": "2026-12-03T02:14:00.105479+01:00",
+  "previous_run": "2026-12-04T05:13:58.163047+01:00",
   "count_added": 27,
-  "count_removed": 3,
+  "count_removed": 2,
   "added": [
     {
       "id": "fd2706ada4fe62ad",
@@ -161,35 +161,29 @@
       "source": "asperg_fuehrungen"
     },
     {
-      "id": "98a83a31be0aa13c",
-      "title": "Mobiles Kino",
-      "date_start": "2027-01-16",
+      "id": "d011ad44b67aae96",
+      "title": "Wochenmarkt",
+      "date_start": "2026-12-31",
       "source": "asperg_veranstaltungen"
     },
     {
-      "id": "4741647a21a4acd3",
-      "title": "Festlicher Klavierabend",
-      "date_start": "2026-12-20",
+      "id": "c36665d273aaab1e",
+      "title": "Glasperlenspieler",
+      "date_start": "2027-12-04",
       "source": "glasperlenspiel"
     }
   ],
   "removed": [
     {
-      "id": "f826515e91ff7d94",
-      "title": "Treffpunkt Miki - Treffpunkt für Alle",
-      "date_start": "2026-12-03",
+      "id": "a9925f3124816b72",
+      "title": "Jam Session - Die Glasperlenspieler",
+      "date_start": "2026-12-04",
       "source": "asperg_veranstaltungen"
     },
     {
-      "id": "b0941a11353b75cf",
-      "title": "Liederabend - Nils Wanderer und Doriana Tchakarova: Wanderer between the Worlds",
-      "date_start": "2026-12-03",
-      "source": "asperg_veranstaltungen"
-    },
-    {
-      "id": "43f3b16d745a4ce1",
-      "title": "Klavierabend am 4. Advent",
-      "date_start": "2026-12-17",
+      "id": "a34d49fd94566031",
+      "title": "Jazz-Abende",
+      "date_start": "2026-12-04",
       "source": "glasperlenspiel"
     }
   ]

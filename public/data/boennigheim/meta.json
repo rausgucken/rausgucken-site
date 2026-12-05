@@ -1,25 +1,25 @@
 {
-  "scraped_at": "2026-12-04T05:14:59.386905+01:00",
+  "scraped_at": "2026-12-05T05:23:59.971144+01:00",
   "city": "boennigheim",
-  "event_count": 58,
+  "event_count": 57,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
     "boennigheim_stadtkalender"
   ],
   "source_counts": {
-    "boennigheim_stadtkalender": 58
+    "boennigheim_stadtkalender": 57
   },
   "sources_failed": [],
-  "data_hash": "9b99129f43b582fa",
+  "data_hash": "19a3057340f9d61f",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 04.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 05.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "boennigheim_stadtkalender": 1.0
   },
   "source_event_counts": {
-    "boennigheim_stadtkalender": 58
+    "boennigheim_stadtkalender": 57
   },
   "count_drift_warnings": {},
   "quality_report": {
@@ -27,14 +27,14 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 208.3,
-    "runtime_delta_vs_baseline": 0.164,
+    "runtime_minutes": 219.5,
+    "runtime_delta_vs_baseline": 0.226,
     "source_health": {
       "boennigheim_stadtkalender": 1.0
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-04T05:29:07.497726+01:00"
+    "generated_at": "2026-12-05T05:40:23.310766+01:00"
   }
 }

@@ -1,25 +1,25 @@
 {
-  "scraped_at": "2026-12-04T05:14:46.482543+01:00",
+  "scraped_at": "2026-12-05T05:25:05.220952+01:00",
   "city": "gerlingen",
-  "event_count": 90,
+  "event_count": 89,
   "flagged_count": 0,
-  "expired_count": 0,
+  "expired_count": 1,
   "sources_scraped": [
     "gerlingen_stadt"
   ],
   "source_counts": {
-    "gerlingen_stadt": 90
+    "gerlingen_stadt": 89
   },
   "sources_failed": [],
-  "data_hash": "fa079c0d7100b706",
+  "data_hash": "d3edd4f1c939bd64",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 04.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 05.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "gerlingen_stadt": 0.96
   },
   "source_event_counts": {
-    "gerlingen_stadt": 90
+    "gerlingen_stadt": 89
   },
   "count_drift_warnings": {},
   "quality_report": {
@@ -27,14 +27,14 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 208.3,
-    "runtime_delta_vs_baseline": 0.164,
+    "runtime_minutes": 219.5,
+    "runtime_delta_vs_baseline": 0.226,
     "source_health": {
       "gerlingen_stadt": 0.96
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-04T05:29:13.093822+01:00"
+    "generated_at": "2026-12-05T05:40:28.918847+01:00"
   }
 }
