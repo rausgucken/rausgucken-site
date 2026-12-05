@@ -51,7 +51,7 @@ export function renderCard(ev) {
     : '';
   return '<article class="event-card' + (standing ? ' event-card--standing' : '') + (ev.is_new ? ' event-card--new' : '') + (sponsored ? ' event-card--sponsored' : '') +
     '" data-tags="' + esc(tags.join(',')) + '" data-source="' + esc(ev.source) + '" data-age-min="' + esc(ev.age_min ?? '') + '" data-age-max="' + esc(ev.age_max ?? '') +
-    '" data-date="' + esc(ev.date_start ?? '') + '" data-weekdays="' + esc(ev.weekdays ? ev.weekdays.join(',') : '') + '" data-location="' + esc(ev.location ?? '') + '">' +
+    '" data-date="' + esc(ev.date_start ?? '') + '" data-weekdays="' + esc(ev.weekdays ? ev.weekdays.join(',') : '') + '" data-except-dates="' + esc(Array.isArray(ev.except_dates) ? ev.except_dates.join(',') : '') + '" data-location="' + esc(ev.location ?? '') + '">' +
     '<a href="/' + esc(city) + '/events/' + esc(ev.slug) + '" class="card-link">' + (full ? '<span class="rg-sr-only">' + esc(full) + '. </span>' : '') + badge +
     '<div class="card-body"><h3 class="card-title">' + esc(ev.title) + '</h3><div class="card-meta">' + meta + '</div>' +
     (desc ? '<p class="card-desc">' + desc + '</p>' : '') + (chips ? '<div class="card-tags">' + chips + '</div>' : '') + '</div></a>' +
