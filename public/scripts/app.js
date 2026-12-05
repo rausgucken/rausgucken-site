@@ -12,7 +12,7 @@
   const countEl        = document.getElementById("filter-count");
   const emptyState     = document.getElementById("empty-state");
   const activeBadge    = document.getElementById("filter-active-badge");
-  const cards          = Array.from(document.querySelectorAll(".event-card"));
+  let cards            = Array.from(document.querySelectorAll(".event-card"));
 
   // ── Populate location dropdown dynamically from card data ─────────────────
   if (locationFilter) {
@@ -141,6 +141,19 @@
         }
       }
 
+      // RG-FILTER-FIX: standing events show only if the date range contains one of their weekdays.
+      // An open range, a range of 7+ days, or unknown weekdays keeps them visible.
+      if (isStanding && cardWeekdays.length > 0 && fromVal && toVal) {
+        const day = new Date(fromVal + "T12:00:00Z");
+        const end = new Date(toVal + "T12:00:00Z");
+        let hit = false;
+        for (let i = 0; i < 7 && day <= end && !hit; i++) {
+          hit = cardWeekdays.includes(String(day.getUTCDay()));
+          day.setUTCDate(day.getUTCDate() + 1);
+        }
+        if (!hit) { card.style.display = "none"; return; }
+      }
+
       // 2. Location filter
       if (location) {
         const cardLoc = (card.dataset.location || "").trim();
@@ -177,6 +190,14 @@
     }
 
     updateBadge();
+
+    // RG-FILTER-FIX: a filter must search all events, not only the first batch.
+    const more = document.getElementById("load-more-btn");
+    if (more && !more.disabled && countActiveFilters() > 0) {
+      if (emptyState) emptyState.setAttribute("hidden", "");
+      more.click();          // the page's own handler fetches and appends
+      more.disabled = true;  // avoid a second fetch while the first is running
+    }
   }
 
   // ── Reset ─────────────────────────────────────────────────────────────────
@@ -203,6 +224,21 @@
   });
   if (resetBtn)      resetBtn.addEventListener("click", function() { resetFilters(false); });
   if (emptyResetBtn) emptyResetBtn.addEventListener("click", function() { resetFilters(false); });
+
+  // RG-FILTER-FIX: include cards appended by "Weitere laden" (also hides past ones).
+  const grid = document.getElementById("event-grid");
+  if (grid) {
+    new MutationObserver(() => {
+      cards = Array.from(document.querySelectorAll(".event-card"));
+      if (locationFilter) {
+        const known = new Set(Array.from(locationFilter.options).map(o => o.value));
+        [...new Set(cards.map(c => (c.dataset.location || "").trim()).filter(Boolean))]
+          .filter(loc => !known.has(loc)).sort()
+          .forEach(loc => locationFilter.add(new Option(loc, loc)));
+      }
+      applyFilters();
+    }).observe(grid, { childList: true });
+  }
 
   // Restore saved preferences before first filter run
   restorePrefs();
