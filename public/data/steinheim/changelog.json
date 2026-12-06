@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-05T05:27:41.249184+01:00",
+  "generated_at": "2026-12-06T02:30:52.880211+01:00",
   "city": "steinheim",
   "sources": [
     "steinheim_stadt"
   ],
-  "previous_run": "2026-12-04T05:23:26.602257+01:00",
-  "count_added": 5,
-  "count_removed": 0,
+  "previous_run": "2026-12-05T05:27:41.962920+01:00",
+  "count_added": 6,
+  "count_removed": 1,
   "added": [
     {
       "id": "67aca717ff87e23b",
@@ -37,7 +37,20 @@
       "title": "GSV Schneckenfest",
       "date_start": "2026-10-07",
       "source": "steinheim_stadt"
+    },
+    {
+      "id": "475ecc6f67450c97",
+      "title": "Hallen-Bezirksmeisterschaft Jugendfußball",
+      "date_start": "2026-12-06",
+      "source": "steinheim_stadt"
     }
   ],
-  "removed": []
+  "removed": [
+    {
+      "id": "20d7afae0f6c96ec",
+      "title": "Hallen-Bezirksmeisterschaft Jugendfußball",
+      "date_start": "2026-12-05",
+      "source": "steinheim_stadt"
+    }
+  ]
 }

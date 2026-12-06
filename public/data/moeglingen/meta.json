@@ -1,44 +1,40 @@
 {
-  "scraped_at": "2026-12-05T05:23:29.757502+01:00",
+  "scraped_at": "2026-12-06T02:22:59.691854+01:00",
   "city": "moeglingen",
-  "event_count": 3,
+  "event_count": 4,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
     "moeglingen"
   ],
   "source_counts": {
-    "moeglingen": 3
+    "moeglingen": 4
   },
   "sources_failed": [],
-  "data_hash": "03cc8cd8dd52679d",
+  "data_hash": "3b98d203ac467ca7",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 05.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 06.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
-    "moeglingen": 0.82
+    "moeglingen": 0.89
   },
   "source_event_counts": {
-    "moeglingen": 3
+    "moeglingen": 4
   },
-  "count_drift_warnings": {
-    "moeglingen": "Count drift: 3 vs historical avg 6"
-  },
+  "count_drift_warnings": {},
   "quality_report": {
     "regression_pass_rate": 1.0,
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 219.5,
-    "runtime_delta_vs_baseline": 0.226,
+    "runtime_minutes": 35.0,
+    "runtime_delta_vs_baseline": -0.804,
     "source_health": {
-      "moeglingen": 0.82
+      "moeglingen": 0.89
     },
-    "count_drift_warnings": {
-      "moeglingen": "Count drift: 3 vs historical avg 6"
-    },
+    "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-05T05:40:37.360019+01:00"
+    "generated_at": "2026-12-06T02:36:10.107131+01:00"
   }
 }
