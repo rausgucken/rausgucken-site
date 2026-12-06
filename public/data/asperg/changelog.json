@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-05T05:23:23.987409+01:00",
+  "generated_at": "2026-12-06T02:22:34.827714+01:00",
   "city": "asperg",
   "sources": [
-    "asperg_veranstaltungen",
     "glasperlenspiel",
-    "asperg_fuehrungen"
+    "asperg_fuehrungen",
+    "asperg_veranstaltungen"
   ],
-  "previous_run": "2026-12-04T05:13:58.163047+01:00",
-  "count_added": 27,
-  "count_removed": 2,
+  "previous_run": "2026-12-05T05:23:24.691960+01:00",
+  "count_added": 26,
+  "count_removed": 5,
   "added": [
     {
       "id": "fd2706ada4fe62ad",
@@ -161,29 +161,41 @@
       "source": "asperg_fuehrungen"
     },
     {
-      "id": "d011ad44b67aae96",
-      "title": "Wochenmarkt",
-      "date_start": "2026-12-31",
-      "source": "asperg_veranstaltungen"
-    },
-    {
-      "id": "c36665d273aaab1e",
-      "title": "Glasperlenspieler",
-      "date_start": "2027-12-04",
+      "id": "d8583e339621ff3d",
+      "title": "Turbulentes Weihnachtsprogramm mit Thomas Weber und James Geier",
+      "date_start": "2026-12-05",
       "source": "glasperlenspiel"
     }
   ],
   "removed": [
     {
-      "id": "a9925f3124816b72",
-      "title": "Jam Session - Die Glasperlenspieler",
-      "date_start": "2026-12-04",
+      "id": "d70c72f8d8c337cd",
+      "title": "Wochenmarkt",
+      "date_start": "2026-12-05",
       "source": "asperg_veranstaltungen"
     },
     {
-      "id": "a34d49fd94566031",
-      "title": "Jazz-Abende",
-      "date_start": "2026-12-04",
+      "id": "cb4385a8faff5bb4",
+      "title": "Bilderbuchkino",
+      "date_start": "2026-12-05",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "2f348724708736eb",
+      "title": "RepairCafe & UpcyclingWerkstatt",
+      "date_start": "2026-12-05",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "3a63e43f4942dc05",
+      "title": "Comedy & Musik - Thomas Weber und James Geier: Pfefferkuchenmänner. Speeddating mit Weihnachten",
+      "date_start": "2026-12-05",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "ceb6fb84c54a63b7",
+      "title": "Ein Hauch von Weihnachten",
+      "date_start": "2026-12-05",
       "source": "glasperlenspiel"
     }
   ]

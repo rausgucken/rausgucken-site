@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-05T05:25:46.381201+01:00",
+  "generated_at": "2026-12-06T02:30:04.655440+01:00",
   "city": "oberstenfeld",
   "sources": [
     "oberstenfeld_veranstaltungen"
   ],
-  "previous_run": "2026-12-04T05:22:16.877504+01:00",
-  "count_added": 39,
-  "count_removed": 0,
+  "previous_run": "2026-12-05T05:25:47.081336+01:00",
+  "count_added": 35,
+  "count_removed": 2,
   "added": [
     {
       "id": "f79bb266e130d2a0",
@@ -159,18 +159,6 @@
       "source": "oberstenfeld_veranstaltungen"
     },
     {
-      "id": "302192de0658c987",
-      "title": "Magnetangler Museum geöffnet",
-      "date_start": "2026-06-27",
-      "source": "oberstenfeld_veranstaltungen"
-    },
-    {
-      "id": "9ef585f3b5099587",
-      "title": "Magnetangler Museum geöffnet",
-      "date_start": "2026-06-28",
-      "source": "oberstenfeld_veranstaltungen"
-    },
-    {
       "id": "afbd85e356fc30ca",
       "title": "Frauentreff",
       "date_start": "2026-06-30",
@@ -180,12 +168,6 @@
       "id": "2d62021cb037b1f8",
       "title": "Suppentöpfle",
       "date_start": "2026-07-14",
-      "source": "oberstenfeld_veranstaltungen"
-    },
-    {
-      "id": "99122ed17ce6dca8",
-      "title": "Magnetangler Museum geöffnet",
-      "date_start": "2026-07-26",
       "source": "oberstenfeld_veranstaltungen"
     },
     {
@@ -204,12 +186,6 @@
       "id": "3886927287810142",
       "title": "Suppentöpfle",
       "date_start": "2026-09-08",
-      "source": "oberstenfeld_veranstaltungen"
-    },
-    {
-      "id": "263dcdd9048e57a1",
-      "title": "Magnetangler Museum geöffnet",
-      "date_start": "2026-09-20",
       "source": "oberstenfeld_veranstaltungen"
     },
     {
@@ -243,5 +219,18 @@
       "source": "oberstenfeld_veranstaltungen"
     }
   ],
-  "removed": []
+  "removed": [
+    {
+      "id": "7dba6cadcea5cd09",
+      "title": "Magnetangler Museum geöffnet",
+      "date_start": "2026-12-05",
+      "source": "oberstenfeld_veranstaltungen"
+    },
+    {
+      "id": "a76e1b3a20a19293",
+      "title": "34. Oberstenfelder Weihnachtsmarkt",
+      "date_start": "2026-12-05",
+      "source": "oberstenfeld_veranstaltungen"
+    }
+  ]
 }

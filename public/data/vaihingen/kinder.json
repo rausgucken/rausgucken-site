@@ -1,11 +1,74 @@
 {
   "subset": "kinder",
-  "generated_at": "2026-12-05T06:00:02.598435+01:00",
-  "event_count": 2,
+  "generated_at": "2026-12-06T02:29:47.900196+01:00",
+  "event_count": 7,
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
   "events": [
     {
-      "id": "bbad32d7d821a58c",
+      "id": "b92855ff5e6b474e",
+      "title": "Vorlesen ab 4",
+      "date_start": "2026-12-08",
+      "date_end": null,
+      "time": "16:30",
+      "description": "Bei diesem Vorlesenachmittag der Stadtbücherei werden Geschichten traditionell oder im Kamishibai-Erzähltheater vorgetragen. Im Anschluss besteht die Möglichkeit, kleine Bastel- oder Malarbeiten anzufertigen, wobei die Plätze begrenzt sind.",
+      "location": "Stadtbücherei, Vaihingen an der Enz",
+      "price": null,
+      "age_min": 4,
+      "age_max": 6,
+      "tags": [
+        "Lesung",
+        "Familie"
+      ],
+      "link": "https://www.vaihingen.events/23771-vorlesen-ab-4-5",
+      "original_url": "https://www.vaihingen.events/23771-vorlesen-ab-4-5",
+      "source": "vaihingen_stadt",
+      "city": "vaihingen",
+      "slug": "vorlesen-ab-4-2026-12-08-vaih",
+      "weekdays": [
+        2
+      ],
+      "scraped_at": "2026-12-06T02:03:21.468777+01:00",
+      "extraction_confidence": 0.8,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Stadt Vaihingen an der Enz",
+      "canonical_url": "https://www.rausgucken.de/vaihingen/events/vorlesen-ab-4-2026-12-08-vaih"
+    },
+    {
+      "id": "7dd71cb44128c50f",
+      "title": "Glühwein Alpakawanderung",
+      "date_start": "2026-12-11",
+      "date_end": null,
+      "time": "16:00",
+      "description": "Bei dieser geführten Wanderung begleiten Alpakas die Teilnehmenden durch die winterliche Landschaft rund um Ensingen. Glühwein und Kinderpunsch gehören zum Angebot, sodass sich der Spaziergang mit einer gemütlichen Pause verbindet.",
+      "location": "Ensingen bei Vaihingen an der Enz, Startpunkt der Alpaka-Wanderung",
+      "price": "59,00 Euro pro Alpaka inklusive Glühwein und Kinderpunsch",
+      "age_min": 6,
+      "age_max": null,
+      "tags": [
+        "Familie"
+      ],
+      "link": "https://www.vaihingen.events/23989-gluehwein-alpakawanderung-2026-12-11-1600",
+      "original_url": "https://www.vaihingen.events/23989-gluehwein-alpakawanderung-2026-12-11-1600",
+      "source": "vaihingen_stadt",
+      "city": "vaihingen",
+      "slug": "gluehwein-alpakawanderung-2026-12-11-vaih",
+      "weekdays": [
+        5
+      ],
+      "scraped_at": "2026-12-06T02:03:24.472480+01:00",
+      "extraction_confidence": 0.85,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Stadt Vaihingen an der Enz",
+      "canonical_url": "https://www.rausgucken.de/vaihingen/events/gluehwein-alpakawanderung-2026-12-11-vaih"
+    },
+    {
+      "id": "fd6ab41b51496fd5",
       "title": "Weihnachtsfeier",
       "date_start": "2026-12-11",
       "date_end": null,
@@ -18,17 +81,17 @@
       "tags": [
         "Familie"
       ],
-      "link": "https://www.vaihingen.de/freizeit-erlebnis/veranstaltungen/kalender/1952/weihnachtsfeier",
-      "original_url": "https://www.vaihingen.de/freizeit-erlebnis/veranstaltungen/kalender/1952/weihnachtsfeier",
+      "link": "https://www.vaihingen.events/22964-weihnachtsfeier-2",
+      "original_url": "https://www.vaihingen.events/22964-weihnachtsfeier-2",
       "source": "vaihingen_stadt",
       "city": "vaihingen",
       "slug": "weihnachtsfeier-2026-12-11-vaih",
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-08-13T02:06:54.540978+02:00",
+      "scraped_at": "2026-12-06T02:03:23.711916+01:00",
       "extraction_confidence": 0.85,
-      "is_new": false,
+      "is_new": true,
       "is_booked_out": false,
       "sponsored": false,
       "editorial_tip": null,
@@ -36,38 +99,134 @@
       "canonical_url": "https://www.rausgucken.de/vaihingen/events/weihnachtsfeier-2026-12-11-vaih"
     },
     {
-      "id": "4a91b524cb950119",
-      "title": "Kinderweihnachts-zauber",
-      "date_start": "2026-12-12",
+      "id": "08cf23239f3e2504",
+      "title": "Spielenachmittag",
+      "date_start": "2026-12-17",
       "date_end": null,
-      "time": "10:00 - 17:00",
-      "description": "In der Innenstadt bietet sich eine Vielzahl an Aktivitäten für die ganze Familie: Mit der Pferdekutsche durch die Weihnachtsdekorationen, Bastelstationen und Malmöglichkeiten. Vergnügt euch am Kinderkarussell und teilt euren selbst gebastelten Baumschmuck mit den Feuerwehrleuten. Musik und Tanz runden das Programm ab.",
-      "location": "Innenstadt",
+      "time": "15:30",
+      "description": "In der Kinderbücherei der Stadtbücherei Vaihingen an der Enz werden verschiedene Spielstationen aufgebaut, an denen Groß und Klein gemeinsam spielen können. Der Nachmittag richtet sich an Familien, wobei jüngere Kinder in Begleitung Erwachsener teilnehmen.",
+      "location": "Stadtbücherei, Vaihingen an der Enz",
+      "price": null,
+      "age_min": 4,
+      "age_max": null,
+      "tags": [
+        "Kinder",
+        "Familie"
+      ],
+      "link": "https://www.vaihingen.events/23798-spielenachmittag-6",
+      "original_url": "https://www.vaihingen.events/23798-spielenachmittag-6",
+      "source": "vaihingen_stadt",
+      "city": "vaihingen",
+      "slug": "spielenachmittag-2026-12-17-vaih",
+      "weekdays": [
+        4
+      ],
+      "scraped_at": "2026-12-06T02:03:29.739100+01:00",
+      "extraction_confidence": 0.75,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Stadt Vaihingen an der Enz",
+      "canonical_url": "https://www.rausgucken.de/vaihingen/events/spielenachmittag-2026-12-17-vaih"
+    },
+    {
+      "id": "cc82fa3fc477a14f",
+      "title": "Feuerzangenbowle",
+      "date_start": "2026-12-26",
+      "date_end": null,
+      "time": "16:00",
+      "description": "Auf dem Marktplatz in Vaihingen an der Enz wird traditionell Feuerzangenbowle ausgeschenkt, ein wärmender Klassiker für kalte Wintertage. Das Fest richtet sich ausdrücklich auch an Familien und bietet Gelegenheit, die Feiertage gemeinsam im Freien zu verbringen.",
+      "location": "Marktplatz, Vaihingen an der Enz",
       "price": null,
       "age_min": 4,
       "age_max": null,
       "tags": [
         "Familie",
-        "Musik",
-        "Tanz",
-        "Entertainment"
+        "Fest"
       ],
-      "link": "https://www.vaihingen.de/freizeit-erlebnis/veranstaltungen/kalender/1766/kinderweihnachts-zauber",
-      "original_url": "https://www.vaihingen.de/freizeit-erlebnis/veranstaltungen/kalender/1766/kinderweihnachts-zauber",
+      "link": "https://www.vaihingen.events/23899-feuerzangenbowle",
+      "original_url": "https://www.vaihingen.events/23899-feuerzangenbowle",
       "source": "vaihingen_stadt",
       "city": "vaihingen",
-      "slug": "kinderweihnachts-zauber-2026-12-12-vaih",
+      "slug": "feuerzangenbowle-2026-12-26-vaih",
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-08-13T02:06:58.862174+02:00",
-      "extraction_confidence": 0.85,
-      "is_new": false,
+      "scraped_at": "2026-12-06T02:03:34.981617+01:00",
+      "extraction_confidence": 0.7,
+      "is_new": true,
       "is_booked_out": false,
       "sponsored": false,
       "editorial_tip": null,
       "source_label": "Stadt Vaihingen an der Enz",
-      "canonical_url": "https://www.rausgucken.de/vaihingen/events/kinderweihnachts-zauber-2026-12-12-vaih"
+      "canonical_url": "https://www.rausgucken.de/vaihingen/events/feuerzangenbowle-2026-12-26-vaih"
+    },
+    {
+      "id": "c0007385cc734f8c",
+      "title": "Wie können wir unsere Kinder stärken u. vor Gewalt schützen?",
+      "date_start": "2027-01-21",
+      "date_end": null,
+      "time": "19:30",
+      "description": "Die Selbstbehauptungstrainerin Uschi Daub spricht darüber, wie Eltern ihre Kinder stärken und vor Gewalt schützen können. Im Mittelpunkt stehen die Grundlagen der Gewaltprävention, die Formen von Gewalt, mit denen Kinder im Alltag konfrontiert sind, sowie die Konflikte unter Kindern und ihre Lösungsstrategien.",
+      "location": "Peterskirche, Vaihingen an der Enz",
+      "price": null,
+      "age_min": 4,
+      "age_max": 12,
+      "tags": [
+        "Kinder",
+        "Familie"
+      ],
+      "link": "https://www.vaihingen.events/23928-wie-koennen-wir-unsere-kinder-staerken-u-vor-gewalt-schuetzen",
+      "original_url": "https://www.vaihingen.events/23928-wie-koennen-wir-unsere-kinder-staerken-u-vor-gewalt-schuetzen",
+      "source": "vaihingen_stadt",
+      "city": "vaihingen",
+      "slug": "wie-koennen-wir-unsere-kinder-staerken-u-vor-gewalt-schuetzen-2027-01-21-vaih",
+      "weekdays": [
+        4
+      ],
+      "scraped_at": "2026-12-06T02:03:38.742597+01:00",
+      "extraction_confidence": 0.75,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Stadt Vaihingen an der Enz",
+      "canonical_url": "https://www.rausgucken.de/vaihingen/events/wie-koennen-wir-unsere-kinder-staerken-u-vor-gewalt-schuetzen-2027-01-21-vaih"
+    },
+    {
+      "id": "1abcf01051b3fe69",
+      "title": "Vaihinger Bläserquintett & Silke Karl: „Die Bremer Stadtmusikanten“",
+      "date_start": "2027-04-22",
+      "date_end": null,
+      "time": "16:00",
+      "description": "Im Kinderkonzert in der Peterskirche begleitet das Vaihinger Bläserquintett gemeinsam mit Silke Karl vom Theater vis-à-vis die Bremer Stadtmusikanten Esel, Hund, Katze und Hahn auf ihrem Weg. Das Programm verbindet Musik und Theater und lädt Kinder wie Familien zum Mitgehen, Mitsingen und Mittönen ein.",
+      "location": "Peterskirche, Vaihingen an der Enz",
+      "price": null,
+      "age_min": 5,
+      "age_max": null,
+      "tags": [
+        "Kinder",
+        "Familie",
+        "Musik",
+        "Theater"
+      ],
+      "link": "https://www.vaihingen.events/23583-vaihinger-blaeserquintett-silke-karl-die-bremer-stadtmusikanten",
+      "original_url": "https://www.vaihingen.events/23583-vaihinger-blaeserquintett-silke-karl-die-bremer-stadtmusikanten",
+      "source": "vaihingen_stadt",
+      "city": "vaihingen",
+      "slug": "vaihinger-blaeserquintett-silke-karl-die-bremer-stadtmusikanten-2027-04-22-vaih",
+      "weekdays": [
+        4
+      ],
+      "scraped_at": "2026-12-06T02:03:59.983674+01:00",
+      "extraction_confidence": 0.8,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Stadt Vaihingen an der Enz",
+      "canonical_url": "https://www.rausgucken.de/vaihingen/events/vaihinger-blaeserquintett-silke-karl-die-bremer-stadtmusikanten-2027-04-22-vaih"
     }
   ]
 }

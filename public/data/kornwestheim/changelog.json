@@ -1,164 +1,18 @@
 {
-  "generated_at": "2026-12-05T05:25:41.270451+01:00",
+  "generated_at": "2026-12-06T02:24:34.399366+01:00",
   "city": "kornwestheim",
   "sources": [
-    "das_k_spielplan",
-    "kornwestheim"
+    "kornwestheim",
+    "das_k_spielplan"
   ],
-  "previous_run": "2026-12-04T05:22:11.773667+01:00",
-  "count_added": 14,
-  "count_removed": 15,
+  "previous_run": "2026-12-05T05:25:41.971675+01:00",
+  "count_added": 8,
+  "count_removed": 26,
   "added": [
     {
-      "id": "fa3439a4917dae43",
-      "title": "Eine Weihnachtsgeschichte",
-      "date_start": "2026-12-10",
-      "source": "kornwestheim"
-    },
-    {
-      "id": "cf8170a58c0fd3b1",
-      "title": "Das Eseslöhrchen",
-      "date_start": "2026-12-22",
-      "source": "kornwestheim"
-    },
-    {
-      "id": "3a3d0924e13261bb",
-      "title": "Galeriekonzert",
-      "date_start": "2027-01-10",
-      "source": "kornwestheim"
-    },
-    {
-      "id": "bca002fc84ed3a9d",
-      "title": "Theatersport",
-      "date_start": "2027-01-15",
-      "source": "kornwestheim"
-    },
-    {
-      "id": "ef12d7c7fdc9914e",
-      "title": "Linie 1",
-      "date_start": "2027-01-30",
-      "source": "kornwestheim"
-    },
-    {
-      "id": "e5576e351308755b",
-      "title": "Motte will Meer!",
-      "date_start": "2027-02-02",
-      "source": "kornwestheim"
-    },
-    {
-      "id": "0fc437002771df1f",
-      "title": "Hans Christian Andersen",
-      "date_start": "2027-02-06",
-      "source": "kornwestheim"
-    },
-    {
-      "id": "c30e6c5d8ac07974",
-      "title": "Galeriekonzert",
-      "date_start": "2027-02-28",
-      "source": "kornwestheim"
-    },
-    {
-      "id": "cee29561d7d20c08",
-      "title": "Galeriekonzert",
+      "id": "cf0d8c29ed36f128",
+      "title": "Das schrillste Blau",
       "date_start": "2027-03-14",
-      "source": "kornwestheim"
-    },
-    {
-      "id": "3de218150953bd1c",
-      "title": "Moby Dick",
-      "date_start": "2027-04-10",
-      "source": "kornwestheim"
-    },
-    {
-      "id": "8f3351d8f1551b4c",
-      "title": "Mantel & Koczwara",
-      "date_start": "2027-04-30",
-      "source": "kornwestheim"
-    },
-    {
-      "id": "38bc280da1335b76",
-      "title": "Der Dachs hat heute schlechte Laune",
-      "date_start": "2027-05-02",
-      "source": "kornwestheim"
-    },
-    {
-      "id": "306d79accef5e4e2",
-      "title": "Ausstellung \"Stadt – Land – Sehnsucht. Idyllische Ansichten in Kunst und Alltagskultur aus dem Südwesten\"",
-      "date_start": "2027-04-30",
-      "source": "kornwestheim"
-    },
-    {
-      "id": "9521d30f1c35d452",
-      "title": "Ausstellung \"Stadt – Land – Sehnsucht. Idyllische Ansichten in Kunst und Alltagskultur aus dem Südwesten\"",
-      "date_start": "2027-05-01",
-      "source": "kornwestheim"
-    }
-  ],
-  "removed": [
-    {
-      "id": "c0cd710e475ab7a3",
-      "title": "Ausstellung \"Reiner Michelfelder – ars dynografia\"",
-      "date_start": "2026-12-04",
-      "source": "kornwestheim"
-    },
-    {
-      "id": "38e11f8966d14594",
-      "title": "VERSCHOBEN: Ehrenamts-Kongress",
-      "date_start": "2026-12-04",
-      "source": "kornwestheim"
-    },
-    {
-      "id": "6112be269b9c287c",
-      "title": "SchwabenNacht Kornwestheim",
-      "date_start": "2026-12-04",
-      "source": "kornwestheim"
-    },
-    {
-      "id": "4d9eda5d50e5bef5",
-      "title": "Eine Weihnachtsgeschichte",
-      "date_start": "2026-12-10",
-      "source": "das_k_spielplan"
-    },
-    {
-      "id": "8c97f08b59844c4f",
-      "title": "Das Eseslöhrchen",
-      "date_start": "2026-12-22",
-      "source": "das_k_buecherei"
-    },
-    {
-      "id": "268f92793bad2dd4",
-      "title": "Galeriekonzert",
-      "date_start": "2027-01-10",
-      "source": "das_k_spielplan"
-    },
-    {
-      "id": "d02c442bcc3e7a2e",
-      "title": "Theatersport",
-      "date_start": "2027-01-15",
-      "source": "das_k_spielplan"
-    },
-    {
-      "id": "e3ecbef5b839f089",
-      "title": "Ausstellung \"Reiner Michelfelder – ars dynografia\"",
-      "date_start": "2027-01-22",
-      "source": "kornwestheim"
-    },
-    {
-      "id": "8a89aedbe46e4c11",
-      "title": "Linie 1",
-      "date_start": "2027-01-30",
-      "source": "das_k_spielplan"
-    },
-    {
-      "id": "5ef96fe2f7a76506",
-      "title": "Hans Christian Andersen",
-      "date_start": "2027-02-06",
-      "source": "das_k_buecherei"
-    },
-    {
-      "id": "2bef14f082dcebf6",
-      "title": "Galeriekonzert",
-      "date_start": "2027-02-28",
       "source": "das_k_spielplan"
     },
     {
@@ -168,22 +22,198 @@
       "source": "das_k_spielplan"
     },
     {
-      "id": "e703e43e78fdef10",
-      "title": "Moby Dick",
-      "date_start": "2027-04-10",
+      "id": "7460e9f85d849202",
+      "title": "Frl. Wommy Wonder",
+      "date_start": "2027-03-19",
       "source": "das_k_spielplan"
     },
     {
-      "id": "ad438898dcf6835e",
-      "title": "Mantel & Koczwara",
-      "date_start": "2027-04-30",
+      "id": "5a628583cc41ab47",
+      "title": "Das tapfere Schneiderlein",
+      "date_start": "2027-03-21",
       "source": "das_k_spielplan"
     },
     {
-      "id": "684ead9a26ff42e3",
-      "title": "Der Dachs hat heute schlechte Laune",
+      "id": "e3ecbef5b839f089",
+      "title": "Ausstellung \"Reiner Michelfelder – ars dynografia\"",
+      "date_start": "2027-01-22",
+      "source": "kornwestheim"
+    },
+    {
+      "id": "0df0f3d3821c2aed",
+      "title": "Ausstellung \"Stadt – Land – Sehnsucht. Idyllische Ansichten in Kunst und Alltagskultur aus dem Südwesten\"",
       "date_start": "2027-05-02",
-      "source": "das_k_spielplan"
+      "source": "kornwestheim"
+    },
+    {
+      "id": "c709e118b8fe125b",
+      "title": "Gottesvorstellungen von Kindern – Phänomene kindlicher Spiritualität",
+      "date_start": "2027-05-03",
+      "source": "kornwestheim"
+    },
+    {
+      "id": "77f0d57b09d54c04",
+      "title": "Ausstellung \"Stadt – Land – Sehnsucht. Idyllische Ansichten in Kunst und Alltagskultur aus dem Südwesten\"",
+      "date_start": "2027-05-07",
+      "source": "kornwestheim"
+    }
+  ],
+  "removed": [
+    {
+      "id": "edc91d5abb74c32b",
+      "title": "Ausstellung \"Reiner Michelfelder – ars dynografia\"",
+      "date_start": "2026-12-05",
+      "source": "kornwestheim"
+    },
+    {
+      "id": "8a371bafb428aa01",
+      "title": "Spaziergang am Alten Friedhof mit der Zukunftswerkstatt Kornwestheim",
+      "date_start": "2026-12-05",
+      "source": "kornwestheim"
+    },
+    {
+      "id": "a672c6b136ef1f54",
+      "title": "Begegnungscafé auf dem Friedhof",
+      "date_start": "2026-12-05",
+      "source": "kornwestheim"
+    },
+    {
+      "id": "4fd59cf27551fcdb",
+      "title": "QUK-rein entfällt heute",
+      "date_start": "2026-12-07",
+      "source": "kornwestheim"
+    },
+    {
+      "id": "46d697c8f21437bf",
+      "title": "QUK-rein entfällt heute",
+      "date_start": "2026-12-14",
+      "source": "kornwestheim"
+    },
+    {
+      "id": "8dac7943fbfcc39e",
+      "title": "QUK-rein entfällt heute",
+      "date_start": "2026-12-21",
+      "source": "kornwestheim"
+    },
+    {
+      "id": "995f1d111a37ebad",
+      "title": "Übungen zur Aktivierung von Körper und Geist",
+      "date_start": "2027-03-09",
+      "source": "kornwestheim"
+    },
+    {
+      "id": "1c4d525020092f52",
+      "title": "Kornwestheim tanzt!",
+      "date_start": "2027-03-11",
+      "source": "kornwestheim"
+    },
+    {
+      "id": "aaaa983055877df0",
+      "title": "Ausstellung \"Stadt – Land – Sehnsucht. Idyllische Ansichten in Kunst und Alltagskultur aus dem Südwesten\"",
+      "date_start": "2027-03-12",
+      "source": "kornwestheim"
+    },
+    {
+      "id": "ecfff72d787d5c50",
+      "title": "Ausstellung \"Reiner Michelfelder – ars dynografia\"",
+      "date_start": "2027-03-12",
+      "source": "kornwestheim"
+    },
+    {
+      "id": "735773b7dca27573",
+      "title": "Ausstellung \"Stadt – Land – Sehnsucht. Idyllische Ansichten in Kunst und Alltagskultur aus dem Südwesten\"",
+      "date_start": "2027-03-13",
+      "source": "kornwestheim"
+    },
+    {
+      "id": "ac1daa63cbbbe19c",
+      "title": "Ausstellung \"Reiner Michelfelder – ars dynografia\"",
+      "date_start": "2027-03-13",
+      "source": "kornwestheim"
+    },
+    {
+      "id": "23f51ccc840ed0d9",
+      "title": "Ausstellung \"Stadt – Land – Sehnsucht. Idyllische Ansichten in Kunst und Alltagskultur aus dem Südwesten\"",
+      "date_start": "2027-03-14",
+      "source": "kornwestheim"
+    },
+    {
+      "id": "b078b48dd5f69235",
+      "title": "Ausstellung \"Reiner Michelfelder – ars dynografia\"",
+      "date_start": "2027-03-14",
+      "source": "kornwestheim"
+    },
+    {
+      "id": "baa725dc0cdda786",
+      "title": "Das schrillste Blau",
+      "date_start": "2027-03-14",
+      "source": "kornwestheim"
+    },
+    {
+      "id": "cee29561d7d20c08",
+      "title": "Galeriekonzert",
+      "date_start": "2027-03-14",
+      "source": "kornwestheim"
+    },
+    {
+      "id": "5bac8f6536ce2153",
+      "title": "Droben stehet die Kapelle - Ausflüge in die Geschichte Schwabens",
+      "date_start": "2027-03-16",
+      "source": "kornwestheim"
+    },
+    {
+      "id": "974c33e088dbb773",
+      "title": "Ausstellung \"Stadt – Land – Sehnsucht. Idyllische Ansichten in Kunst und Alltagskultur aus dem Südwesten\"",
+      "date_start": "2027-03-19",
+      "source": "kornwestheim"
+    },
+    {
+      "id": "94fb5790e9a2473e",
+      "title": "Ausstellung \"Reiner Michelfelder – ars dynografia\"",
+      "date_start": "2027-03-19",
+      "source": "kornwestheim"
+    },
+    {
+      "id": "a64ffdb877a5cc32",
+      "title": "Frl. Wommy Wonder",
+      "date_start": "2027-03-19",
+      "source": "kornwestheim"
+    },
+    {
+      "id": "095e67dc57760853",
+      "title": "Ausstellung \"Stadt – Land – Sehnsucht. Idyllische Ansichten in Kunst und Alltagskultur aus dem Südwesten\"",
+      "date_start": "2027-03-20",
+      "source": "kornwestheim"
+    },
+    {
+      "id": "c89eb1fe5ae0af80",
+      "title": "Ausstellung \"Reiner Michelfelder – ars dynografia\"",
+      "date_start": "2027-03-20",
+      "source": "kornwestheim"
+    },
+    {
+      "id": "2cf0c6ec1993fa02",
+      "title": "Ausstellung \"Stadt – Land – Sehnsucht. Idyllische Ansichten in Kunst und Alltagskultur aus dem Südwesten\"",
+      "date_start": "2027-03-21",
+      "source": "kornwestheim"
+    },
+    {
+      "id": "bae0161bf097c9cb",
+      "title": "Ausstellung \"Reiner Michelfelder – ars dynografia\"",
+      "date_start": "2027-03-21",
+      "source": "kornwestheim"
+    },
+    {
+      "id": "dc500be8dc4dab7b",
+      "title": "Das tapfere Schneiderlein",
+      "date_start": "2027-03-21",
+      "source": "kornwestheim"
+    },
+    {
+      "id": "6471d160f4abcec1",
+      "title": "Kornwestheim tanzt!",
+      "date_start": "2027-03-24",
+      "source": "kornwestheim"
     }
   ]
 }

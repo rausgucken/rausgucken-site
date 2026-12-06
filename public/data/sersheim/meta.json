@@ -1,40 +1,44 @@
 {
-  "scraped_at": "2026-12-05T05:27:11.629389+01:00",
+  "scraped_at": "2026-12-06T02:31:29.300631+01:00",
   "city": "sersheim",
-  "event_count": 11,
+  "event_count": 8,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
     "sersheim_gemeinde"
   ],
   "source_counts": {
-    "sersheim_gemeinde": 11
+    "sersheim_gemeinde": 8
   },
   "sources_failed": [],
-  "data_hash": "d2339e54df3f85f0",
+  "data_hash": "2ac01d2049283d46",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 05.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 06.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
-    "sersheim_gemeinde": 0.67
+    "sersheim_gemeinde": 0.64
   },
   "source_event_counts": {
-    "sersheim_gemeinde": 11
+    "sersheim_gemeinde": 8
   },
-  "count_drift_warnings": {},
+  "count_drift_warnings": {
+    "sersheim_gemeinde": "Count drift: 8 vs historical avg 12"
+  },
   "quality_report": {
     "regression_pass_rate": 1.0,
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 219.5,
-    "runtime_delta_vs_baseline": 0.226,
+    "runtime_minutes": 35.0,
+    "runtime_delta_vs_baseline": -0.804,
     "source_health": {
-      "sersheim_gemeinde": 0.67
+      "sersheim_gemeinde": 0.64
     },
-    "count_drift_warnings": {},
+    "count_drift_warnings": {
+      "sersheim_gemeinde": "Count drift: 8 vs historical avg 12"
+    },
     "quarantined_sources": [],
-    "status": "warning",
-    "generated_at": "2026-12-05T05:40:43.702105+01:00"
+    "status": "critical",
+    "generated_at": "2026-12-06T02:36:16.456937+01:00"
   }
 }

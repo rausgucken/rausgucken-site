@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-05T05:23:39.929468+01:00",
+  "scraped_at": "2026-12-06T02:22:49.830783+01:00",
   "city": "remseck",
-  "event_count": 27,
+  "event_count": 26,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
@@ -9,21 +9,21 @@
     "remseck_stadt"
   ],
   "source_counts": {
-    "remseck_stadt": 7,
-    "remseck_mediathek": 20
+    "remseck_mediathek": 20,
+    "remseck_stadt": 6
   },
   "sources_failed": [],
-  "data_hash": "7b45a32e9a930c62",
+  "data_hash": "334922a6b4bed6e9",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 05.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 06.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
-    "remseck_stadt": 1.0,
-    "remseck_mediathek": 1.0
+    "remseck_mediathek": 1.0,
+    "remseck_stadt": 1.0
   },
   "source_event_counts": {
-    "remseck_stadt": 7,
-    "remseck_mediathek": 20
+    "remseck_mediathek": 20,
+    "remseck_stadt": 6
   },
   "count_drift_warnings": {},
   "quality_report": {
@@ -31,15 +31,15 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 219.5,
-    "runtime_delta_vs_baseline": 0.226,
+    "runtime_minutes": 35.0,
+    "runtime_delta_vs_baseline": -0.804,
     "source_health": {
-      "remseck_stadt": 1.0,
-      "remseck_mediathek": 1.0
+      "remseck_mediathek": 1.0,
+      "remseck_stadt": 1.0
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-05T05:40:41.587338+01:00"
+    "generated_at": "2026-12-06T02:36:14.340870+01:00"
   }
 }

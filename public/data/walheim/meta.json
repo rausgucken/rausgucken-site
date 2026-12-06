@@ -1,25 +1,25 @@
 {
-  "scraped_at": "2026-12-05T05:27:21.986017+01:00",
+  "scraped_at": "2026-12-06T02:31:39.474382+01:00",
   "city": "walheim",
-  "event_count": 16,
+  "event_count": 15,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
     "walheim_gemeinde"
   ],
   "source_counts": {
-    "walheim_gemeinde": 16
+    "walheim_gemeinde": 15
   },
   "sources_failed": [],
-  "data_hash": "42f2358b8ce9ccfa",
+  "data_hash": "eca3a6fbfc78b9c0",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 05.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 06.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "walheim_gemeinde": 0.95
   },
   "source_event_counts": {
-    "walheim_gemeinde": 16
+    "walheim_gemeinde": 15
   },
   "count_drift_warnings": {},
   "quality_report": {
@@ -27,14 +27,14 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 219.5,
-    "runtime_delta_vs_baseline": 0.226,
+    "runtime_minutes": 35.0,
+    "runtime_delta_vs_baseline": -0.804,
     "source_health": {
       "walheim_gemeinde": 0.95
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-05T05:40:47.253571+01:00"
+    "generated_at": "2026-12-06T02:36:20.002793+01:00"
   }
 }
