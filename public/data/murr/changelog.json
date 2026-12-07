@@ -1,18 +1,31 @@
 {
-  "generated_at": "2026-12-06T02:30:09.744692+01:00",
+  "generated_at": "2026-12-07T02:29:43.647925+01:00",
   "city": "murr",
   "sources": [
     "murr_gemeinde"
   ],
-  "previous_run": "2026-12-05T05:26:07.250675+01:00",
-  "count_added": 0,
-  "count_removed": 1,
-  "added": [],
+  "previous_run": "2026-12-06T02:30:10.443997+01:00",
+  "count_added": 1,
+  "count_removed": 2,
+  "added": [
+    {
+      "id": "77f54c5df8e89b3a",
+      "title": "Lebendiger Adventskalender",
+      "date_start": "2026-12-13",
+      "source": "murr_gemeinde"
+    }
+  ],
   "removed": [
     {
-      "id": "ee71342f73434079",
-      "title": "Jahreskonzert \"Bella Italia\"",
-      "date_start": "2026-12-05",
+      "id": "3acbc0eedd9cb5c1",
+      "title": "Nikolausfeier",
+      "date_start": "2026-12-06",
+      "source": "murr_gemeinde"
+    },
+    {
+      "id": "77621691812300b4",
+      "title": "Lebendiger Adventskalender",
+      "date_start": "2026-12-06",
       "source": "murr_gemeinde"
     }
   ]

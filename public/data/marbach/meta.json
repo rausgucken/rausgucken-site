@@ -1,44 +1,44 @@
 {
-  "scraped_at": "2026-12-06T02:24:23.002196+01:00",
+  "scraped_at": "2026-12-07T02:27:33.775137+01:00",
   "city": "marbach",
-  "event_count": 28,
+  "event_count": 25,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
     "marbach_stadt"
   ],
   "source_counts": {
-    "marbach_stadt": 28
+    "marbach_stadt": 25
   },
   "sources_failed": [],
-  "data_hash": "75823477cf160027",
+  "data_hash": "aa2bbc79772f5c24",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 06.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 07.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "marbach_stadt": 1.0
   },
   "source_event_counts": {
-    "marbach_stadt": 28
+    "marbach_stadt": 25
   },
   "count_drift_warnings": {
-    "marbach_stadt": "Count drift: 28 vs historical avg 42"
+    "marbach_stadt": "Count drift: 25 vs historical avg 37"
   },
   "quality_report": {
     "regression_pass_rate": 1.0,
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 23.5,
-    "runtime_delta_vs_baseline": -0.869,
+    "runtime_minutes": 33.5,
+    "runtime_delta_vs_baseline": -0.069,
     "source_health": {
       "marbach_stadt": 1.0
     },
     "count_drift_warnings": {
-      "marbach_stadt": "Count drift: 28 vs historical avg 42"
+      "marbach_stadt": "Count drift: 25 vs historical avg 37"
     },
     "quarantined_sources": [],
-    "status": "warning",
-    "generated_at": "2026-12-06T05:24:30.719553+01:00"
+    "status": "healthy",
+    "generated_at": "2026-12-07T02:34:33.563998+01:00"
   }
 }
