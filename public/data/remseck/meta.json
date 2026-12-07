@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-06T02:22:49.830783+01:00",
+  "scraped_at": "2026-12-07T02:26:35.465242+01:00",
   "city": "remseck",
   "event_count": 26,
   "flagged_count": 0,
@@ -13,9 +13,9 @@
     "remseck_stadt": 6
   },
   "sources_failed": [],
-  "data_hash": "334922a6b4bed6e9",
+  "data_hash": "d80ca9d09e5f1f9f",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 06.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 07.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "remseck_mediathek": 1.0,
@@ -31,15 +31,15 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 23.5,
-    "runtime_delta_vs_baseline": -0.869,
+    "runtime_minutes": 33.5,
+    "runtime_delta_vs_baseline": -0.069,
     "source_health": {
       "remseck_mediathek": 1.0,
       "remseck_stadt": 1.0
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
-    "status": "warning",
-    "generated_at": "2026-12-06T05:24:36.377648+01:00"
+    "status": "healthy",
+    "generated_at": "2026-12-07T02:34:39.203992+01:00"
   }
 }

@@ -1,40 +1,40 @@
 {
-  "scraped_at": "2026-12-06T02:30:00.189042+01:00",
+  "scraped_at": "2026-12-07T02:29:32.857005+01:00",
   "city": "schwieberdingen",
-  "event_count": 61,
+  "event_count": 63,
   "flagged_count": 0,
   "expired_count": 1,
   "sources_scraped": [
     "schwieberdingen_gemeinde"
   ],
   "source_counts": {
-    "schwieberdingen_gemeinde": 61
+    "schwieberdingen_gemeinde": 63
   },
   "sources_failed": [],
-  "data_hash": "c26a31875a271173",
+  "data_hash": "10b94ed08774cd1a",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 06.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 07.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "schwieberdingen_gemeinde": 0.92
   },
   "source_event_counts": {
-    "schwieberdingen_gemeinde": 61
+    "schwieberdingen_gemeinde": 63
   },
   "count_drift_warnings": {},
   "quality_report": {
     "regression_pass_rate": 1.0,
-    "flagged_rate_current": 0.0,
+    "flagged_rate_current": 0.222,
     "flagged_rate_4week_avg": 0.0,
-    "trend": "stable",
-    "runtime_minutes": 23.5,
-    "runtime_delta_vs_baseline": -0.869,
+    "trend": "spike",
+    "runtime_minutes": 33.5,
+    "runtime_delta_vs_baseline": -0.069,
     "source_health": {
       "schwieberdingen_gemeinde": 0.92
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-06T05:24:37.782442+01:00"
+    "generated_at": "2026-12-07T02:34:40.625235+01:00"
   }
 }

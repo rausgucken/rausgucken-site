@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-06T02:30:39.337928+01:00",
+  "scraped_at": "2026-12-07T02:29:59.662007+01:00",
   "city": "eberdingen",
   "event_count": 38,
   "flagged_count": 0,
@@ -11,9 +11,9 @@
     "eberdingen_veranstaltungen": 38
   },
   "sources_failed": [],
-  "data_hash": "0f5da1435b8c5b04",
+  "data_hash": "574e8ebb0acb6641",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 06.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 07.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "eberdingen_veranstaltungen": 0.96
@@ -27,14 +27,14 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 23.5,
-    "runtime_delta_vs_baseline": -0.869,
+    "runtime_minutes": 33.5,
+    "runtime_delta_vs_baseline": -0.069,
     "source_health": {
       "eberdingen_veranstaltungen": 0.96
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
-    "status": "warning",
-    "generated_at": "2026-12-06T05:24:19.435859+01:00"
+    "status": "healthy",
+    "generated_at": "2026-12-07T02:34:22.260927+01:00"
   }
 }
