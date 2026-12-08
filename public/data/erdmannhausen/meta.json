@@ -1,25 +1,25 @@
 {
-  "scraped_at": "2026-12-07T02:29:54.524683+01:00",
+  "scraped_at": "2026-12-08T02:27:57.863757+01:00",
   "city": "erdmannhausen",
-  "event_count": 20,
+  "event_count": 19,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
     "erdmannhausen_stadt"
   ],
   "source_counts": {
-    "erdmannhausen_stadt": 20
+    "erdmannhausen_stadt": 19
   },
   "sources_failed": [],
-  "data_hash": "6c5cdfce7a55f3a2",
+  "data_hash": "dd0cc720597e3d9e",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 07.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 08.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "erdmannhausen_stadt": 0.97
   },
   "source_event_counts": {
-    "erdmannhausen_stadt": 20
+    "erdmannhausen_stadt": 19
   },
   "count_drift_warnings": {},
   "quality_report": {
@@ -27,14 +27,14 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 0.8,
-    "runtime_delta_vs_baseline": -0.978,
+    "runtime_minutes": 34.6,
+    "runtime_delta_vs_baseline": -0.039,
     "source_health": {
       "erdmannhausen_stadt": 0.97
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
-    "status": "warning",
-    "generated_at": "2026-12-07T05:01:43.436781+01:00"
+    "status": "healthy",
+    "generated_at": "2026-12-08T02:35:24.930898+01:00"
   }
 }
