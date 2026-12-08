@@ -25,16 +25,16 @@
   "quality_report": {
     "regression_pass_rate": 1.0,
     "flagged_rate_current": 0.006,
-    "flagged_rate_4week_avg": 0.002,
-    "trend": "rising",
-    "runtime_minutes": 34.6,
-    "runtime_delta_vs_baseline": -0.039,
+    "flagged_rate_4week_avg": 0.003,
+    "trend": "stable",
+    "runtime_minutes": 0.7,
+    "runtime_delta_vs_baseline": -0.981,
     "source_health": {
       "freiberg_veranstaltungen": 0.98
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
-    "status": "healthy",
-    "generated_at": "2026-12-08T02:35:26.336143+01:00"
+    "status": "warning",
+    "generated_at": "2026-12-08T05:01:30.496311+01:00"
   }
 }

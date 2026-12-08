@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-08T02:22:56.511740+01:00",
+  "scraped_at": "2026-12-08T05:00:40.506471+01:00",
   "city": "asperg",
   "event_count": 174,
   "flagged_count": 0,
@@ -13,7 +13,7 @@
     "glasperlenspiel": 82
   },
   "sources_failed": [],
-  "data_hash": "bd05ca8c59f7d15c",
+  "data_hash": "aaea91a647cdec3b",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
   "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 08.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
@@ -31,15 +31,15 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.007,
     "trend": "stable",
-    "runtime_minutes": 34.6,
-    "runtime_delta_vs_baseline": -0.039,
+    "runtime_minutes": 0.7,
+    "runtime_delta_vs_baseline": -0.981,
     "source_health": {
       "asperg_veranstaltungen": 1.0,
       "glasperlenspiel": 0.93
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
-    "status": "healthy",
-    "generated_at": "2026-12-08T02:35:20.004535+01:00"
+    "status": "warning",
+    "generated_at": "2026-12-08T05:01:24.138500+01:00"
   }
 }

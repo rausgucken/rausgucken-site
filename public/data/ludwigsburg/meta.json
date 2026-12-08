@@ -74,9 +74,9 @@
     "regression_pass_rate": 1.0,
     "flagged_rate_current": 0.002,
     "flagged_rate_4week_avg": 0.001,
-    "trend": "rising",
-    "runtime_minutes": 34.6,
-    "runtime_delta_vs_baseline": -0.039,
+    "trend": "stable",
+    "runtime_minutes": 0.7,
+    "runtime_delta_vs_baseline": -0.981,
     "source_health": {
       "ludwigsburg_stadt": 1.0,
       "museum": 1.0,
@@ -94,7 +94,7 @@
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
-    "status": "healthy",
-    "generated_at": "2026-12-08T02:35:34.751039+01:00"
+    "status": "warning",
+    "generated_at": "2026-12-08T05:01:38.924952+01:00"
   }
 }
