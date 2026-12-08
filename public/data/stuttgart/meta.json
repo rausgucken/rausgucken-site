@@ -41,10 +41,10 @@
   "quality_report": {
     "regression_pass_rate": 1.0,
     "flagged_rate_current": 0.001,
-    "flagged_rate_4week_avg": 0.0,
-    "trend": "rising",
-    "runtime_minutes": 34.6,
-    "runtime_delta_vs_baseline": -0.039,
+    "flagged_rate_4week_avg": 0.001,
+    "trend": "stable",
+    "runtime_minutes": 0.7,
+    "runtime_delta_vs_baseline": -0.981,
     "source_health": {
       "stuttgart_master_feed_index": 0.99,
       "stadtbibliothek_stuttgart": 1.0,
@@ -54,7 +54,7 @@
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
-    "status": "healthy",
-    "generated_at": "2026-12-08T02:35:44.598106+01:00"
+    "status": "warning",
+    "generated_at": "2026-12-08T05:01:48.764854+01:00"
   }
 }
