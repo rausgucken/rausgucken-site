@@ -1,25 +1,25 @@
 {
-  "scraped_at": "2026-12-07T02:28:44.930306+01:00",
+  "scraped_at": "2026-12-08T02:27:36.507343+01:00",
   "city": "vaihingen",
-  "event_count": 59,
+  "event_count": 82,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
     "vaihingen_stadt"
   ],
   "source_counts": {
-    "vaihingen_stadt": 59
+    "vaihingen_stadt": 82
   },
   "sources_failed": [],
-  "data_hash": "4fec3d3070a2512a",
+  "data_hash": "4989257b653548a7",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 07.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 08.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "vaihingen_stadt": 0.95
   },
   "source_event_counts": {
-    "vaihingen_stadt": 59
+    "vaihingen_stadt": 82
   },
   "count_drift_warnings": {},
   "quality_report": {
@@ -27,14 +27,14 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 0.8,
-    "runtime_delta_vs_baseline": -0.978,
+    "runtime_minutes": 34.6,
+    "runtime_delta_vs_baseline": -0.039,
     "source_health": {
       "vaihingen_stadt": 0.95
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
-    "status": "warning",
-    "generated_at": "2026-12-07T05:02:04.719641+01:00"
+    "status": "healthy",
+    "generated_at": "2026-12-08T02:35:45.997844+01:00"
   }
 }
