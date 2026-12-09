@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-07T02:28:39.828621+01:00",
+  "scraped_at": "2026-12-09T02:26:42.756875+01:00",
   "city": "kornwestheim",
-  "event_count": 197,
+  "event_count": 198,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
@@ -9,41 +9,41 @@
     "kornwestheim"
   ],
   "source_counts": {
-    "kornwestheim": 195,
-    "das_k_spielplan": 2
+    "kornwestheim": 197,
+    "das_k_spielplan": 1
   },
   "sources_failed": [],
-  "data_hash": "bb07390aa967af3a",
+  "data_hash": "df23a66765edc146",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 07.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 09.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "kornwestheim": 1.0,
-    "das_k_spielplan": 0.87
+    "das_k_spielplan": 0.73
   },
   "source_event_counts": {
-    "kornwestheim": 195,
-    "das_k_spielplan": 2
+    "kornwestheim": 197,
+    "das_k_spielplan": 1
   },
   "count_drift_warnings": {
-    "das_k_spielplan": "Count drift: 2 vs historical avg 11"
+    "das_k_spielplan": "Count drift: 1 vs historical avg 2"
   },
   "quality_report": {
     "regression_pass_rate": 1.0,
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 0.7,
-    "runtime_delta_vs_baseline": -0.981,
+    "runtime_minutes": 31.8,
+    "runtime_delta_vs_baseline": -0.117,
     "source_health": {
       "kornwestheim": 1.0,
-      "das_k_spielplan": 0.87
+      "das_k_spielplan": 0.73
     },
     "count_drift_warnings": {
-      "das_k_spielplan": "Count drift: 2 vs historical avg 11"
+      "das_k_spielplan": "Count drift: 1 vs historical avg 2"
     },
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-08T05:01:37.511490+01:00"
+    "generated_at": "2026-12-09T02:32:49.244887+01:00"
   }
 }

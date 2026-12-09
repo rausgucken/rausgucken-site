@@ -1,25 +1,25 @@
 {
-  "scraped_at": "2026-12-08T02:22:16.431890+01:00",
+  "scraped_at": "2026-12-09T02:21:45.812800+01:00",
   "city": "tamm",
-  "event_count": 9,
+  "event_count": 8,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
     "tamm"
   ],
   "source_counts": {
-    "tamm": 9
+    "tamm": 8
   },
   "sources_failed": [],
-  "data_hash": "846574bd0bef2faa",
+  "data_hash": "9bd470554a20f052",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 08.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 09.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "tamm": 1.0
   },
   "source_event_counts": {
-    "tamm": 9
+    "tamm": 8
   },
   "count_drift_warnings": {},
   "quality_report": {
@@ -27,14 +27,14 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 0.7,
-    "runtime_delta_vs_baseline": -0.981,
+    "runtime_minutes": 31.8,
+    "runtime_delta_vs_baseline": -0.117,
     "source_health": {
       "tamm": 1.0
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
-    "status": "warning",
-    "generated_at": "2026-12-08T05:01:49.471801+01:00"
+    "status": "healthy",
+    "generated_at": "2026-12-09T02:33:01.174772+01:00"
   }
 }

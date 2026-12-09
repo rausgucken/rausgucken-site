@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-08T02:34:35.064065+01:00",
+  "scraped_at": "2026-12-09T02:31:46.419773+01:00",
   "city": "ludwigsburg",
   "event_count": 1016,
   "flagged_count": 0,
@@ -20,24 +20,24 @@
     "stabi"
   ],
   "source_counts": {
-    "ludwigsburg_stadt": 44,
+    "ludwigsburg_stadt": 46,
     "museum": 50,
     "blueba": 10,
-    "karlskaserne_veranstaltungen": 115,
-    "stabi": 192,
+    "karlskaserne_veranstaltungen": 113,
+    "stabi": 191,
     "garnisonmuseum": 3,
     "kunstverein_veranstaltungen": 1,
     "schloss": 448,
     "demokratisches_zentrum": 6,
     "musikhalle_lb": 49,
     "kunstverein_ausstellungen": 1,
-    "labyrinth": 56,
+    "labyrinth": 57,
     "forum_schlosspark": 41
   },
   "sources_failed": [],
-  "data_hash": "fa497eefdfcc2816",
+  "data_hash": "0820353e7dd03ddf",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 08.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 09.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "ludwigsburg_stadt": 1.0,
@@ -55,18 +55,18 @@
     "forum_schlosspark": 1.0
   },
   "source_event_counts": {
-    "ludwigsburg_stadt": 44,
+    "ludwigsburg_stadt": 46,
     "museum": 50,
     "blueba": 10,
-    "karlskaserne_veranstaltungen": 115,
-    "stabi": 192,
+    "karlskaserne_veranstaltungen": 113,
+    "stabi": 191,
     "garnisonmuseum": 3,
     "kunstverein_veranstaltungen": 1,
     "schloss": 448,
     "demokratisches_zentrum": 6,
     "musikhalle_lb": 49,
     "kunstverein_ausstellungen": 1,
-    "labyrinth": 56,
+    "labyrinth": 57,
     "forum_schlosspark": 41
   },
   "count_drift_warnings": {},
@@ -75,8 +75,8 @@
     "flagged_rate_current": 0.002,
     "flagged_rate_4week_avg": 0.001,
     "trend": "stable",
-    "runtime_minutes": 0.7,
-    "runtime_delta_vs_baseline": -0.981,
+    "runtime_minutes": 31.8,
+    "runtime_delta_vs_baseline": -0.117,
     "source_health": {
       "ludwigsburg_stadt": 1.0,
       "museum": 1.0,
@@ -94,7 +94,7 @@
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
-    "status": "warning",
-    "generated_at": "2026-12-08T05:01:38.924952+01:00"
+    "status": "healthy",
+    "generated_at": "2026-12-09T02:32:50.657814+01:00"
   }
 }
