@@ -43,8 +43,8 @@
     "flagged_rate_current": 0.001,
     "flagged_rate_4week_avg": 0.001,
     "trend": "stable",
-    "runtime_minutes": 31.8,
-    "runtime_delta_vs_baseline": -0.117,
+    "runtime_minutes": 0.9,
+    "runtime_delta_vs_baseline": -0.975,
     "source_health": {
       "stuttgart_master_feed_index": 0.99,
       "stadtbibliothek_stuttgart": 1.0,
@@ -54,7 +54,7 @@
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
-    "status": "healthy",
-    "generated_at": "2026-12-09T02:33:00.470008+01:00"
+    "status": "warning",
+    "generated_at": "2026-12-09T05:02:07.831530+01:00"
   }
 }
