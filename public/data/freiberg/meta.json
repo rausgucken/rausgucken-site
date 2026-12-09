@@ -1,40 +1,40 @@
 {
-  "scraped_at": "2026-12-08T02:22:51.374905+01:00",
+  "scraped_at": "2026-12-09T02:22:56.208033+01:00",
   "city": "freiberg",
-  "event_count": 173,
+  "event_count": 184,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
     "freiberg_veranstaltungen"
   ],
   "source_counts": {
-    "freiberg_veranstaltungen": 173
+    "freiberg_veranstaltungen": 184
   },
   "sources_failed": [],
-  "data_hash": "564a825b70e98bf5",
+  "data_hash": "d3ba52a9b886a7d2",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 08.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 09.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
-    "freiberg_veranstaltungen": 0.98
+    "freiberg_veranstaltungen": 0.97
   },
   "source_event_counts": {
-    "freiberg_veranstaltungen": 173
+    "freiberg_veranstaltungen": 184
   },
   "count_drift_warnings": {},
   "quality_report": {
     "regression_pass_rate": 1.0,
-    "flagged_rate_current": 0.006,
+    "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.003,
     "trend": "stable",
-    "runtime_minutes": 0.7,
-    "runtime_delta_vs_baseline": -0.981,
+    "runtime_minutes": 31.8,
+    "runtime_delta_vs_baseline": -0.117,
     "source_health": {
-      "freiberg_veranstaltungen": 0.98
+      "freiberg_veranstaltungen": 0.97
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
-    "status": "warning",
-    "generated_at": "2026-12-08T05:01:30.496311+01:00"
+    "status": "healthy",
+    "generated_at": "2026-12-09T02:32:42.248736+01:00"
   }
 }

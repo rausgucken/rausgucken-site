@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-08T02:33:57.100400+01:00",
+  "scraped_at": "2026-12-09T02:30:22.173673+01:00",
   "city": "stuttgart",
-  "event_count": 1654,
+  "event_count": 1667,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
@@ -12,28 +12,28 @@
     "werkstatthaus"
   ],
   "source_counts": {
-    "stuttgart_master_feed_index": 1250,
+    "stuttgart_master_feed_index": 1265,
     "stadtbibliothek_stuttgart": 359,
-    "werkstatthaus": 11,
+    "werkstatthaus": 9,
     "schwarzer_keiler": 18,
     "linkes_zentrum_lilo_hermann": 16
   },
   "sources_failed": [],
-  "data_hash": "ed7323861b92de2f",
+  "data_hash": "76b7ce183283441d",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 08.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 09.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "stuttgart_master_feed_index": 0.99,
     "stadtbibliothek_stuttgart": 1.0,
-    "werkstatthaus": 0.92,
+    "werkstatthaus": 0.87,
     "schwarzer_keiler": 1.0,
     "linkes_zentrum_lilo_hermann": 0.92
   },
   "source_event_counts": {
-    "stuttgart_master_feed_index": 1250,
+    "stuttgart_master_feed_index": 1265,
     "stadtbibliothek_stuttgart": 359,
-    "werkstatthaus": 11,
+    "werkstatthaus": 9,
     "schwarzer_keiler": 18,
     "linkes_zentrum_lilo_hermann": 16
   },
@@ -43,18 +43,18 @@
     "flagged_rate_current": 0.001,
     "flagged_rate_4week_avg": 0.001,
     "trend": "stable",
-    "runtime_minutes": 0.7,
-    "runtime_delta_vs_baseline": -0.981,
+    "runtime_minutes": 31.8,
+    "runtime_delta_vs_baseline": -0.117,
     "source_health": {
       "stuttgart_master_feed_index": 0.99,
       "stadtbibliothek_stuttgart": 1.0,
-      "werkstatthaus": 0.92,
+      "werkstatthaus": 0.87,
       "schwarzer_keiler": 1.0,
       "linkes_zentrum_lilo_hermann": 0.92
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
-    "status": "warning",
-    "generated_at": "2026-12-08T05:01:48.764854+01:00"
+    "status": "healthy",
+    "generated_at": "2026-12-09T02:33:00.470008+01:00"
   }
 }
