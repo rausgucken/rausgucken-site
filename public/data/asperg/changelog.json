@@ -1,20 +1,531 @@
 {
-  "generated_at": "2026-12-09T05:00:53.476571+01:00",
+  "generated_at": "2026-12-10T02:24:56.878474+01:00",
   "city": "asperg",
   "sources": [
-    "asperg_veranstaltungen",
-    "glasperlenspiel"
+    "glasperlenspiel",
+    "asperg_veranstaltungen"
   ],
-  "previous_run": "2026-12-09T02:24:06.937712+01:00",
-  "count_added": 1,
-  "count_removed": 0,
+  "previous_run": "2026-12-09T05:00:54.177962+01:00",
+  "count_added": 81,
+  "count_removed": 5,
   "added": [
     {
       "id": "d8583e339621ff3d",
       "title": "Turbulentes Weihnachtsprogramm mit Thomas Weber und James Geier",
       "date_start": "2026-12-05",
       "source": "glasperlenspiel"
+    },
+    {
+      "id": "8ccccd76383d0df1",
+      "title": "CVJM-Christbaumaktion",
+      "date_start": "2027-01-09",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "6a4a70870a5ae2e1",
+      "title": "Seniorennachmittag",
+      "date_start": "2027-01-14",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "5ad7538599bfa07c",
+      "title": "Bilderbuchkino",
+      "date_start": "2027-01-16",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "bc5618eed961855b",
+      "title": "Trauertreff im Distrikt",
+      "date_start": "2027-01-22",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "547a3477e513faad",
+      "title": "Bilderbuchkino",
+      "date_start": "2027-01-23",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "c0aacc9101b47ac7",
+      "title": "Bilderbuchkino",
+      "date_start": "2027-01-30",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "db7cbacce80b8766",
+      "title": "Bilderbuchkino",
+      "date_start": "2027-02-06",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "a502c6192182c919",
+      "title": "Bilderbuchkino",
+      "date_start": "2027-02-13",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "f7cab852964270af",
+      "title": "Seniorennachmittag",
+      "date_start": "2027-02-18",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "5c47cbe28c80249e",
+      "title": "Bilderbuchkino",
+      "date_start": "2027-02-20",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "c90dd0cb88cdd121",
+      "title": "Bilderbuchkino",
+      "date_start": "2027-02-27",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "83f556d324b32cb8",
+      "title": "Quizabend - Cleverle Contest",
+      "date_start": "2027-03-03",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "2b9c23ee1ca88eb6",
+      "title": "Jam Session - Die Glasperlenspieler",
+      "date_start": "2027-03-05",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "fdf3390eca103906",
+      "title": "Bilderbuchkino",
+      "date_start": "2027-03-06",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "3ad3b820a3373e1b",
+      "title": "Kleidermarkt für Erwachsene",
+      "date_start": "2027-03-06",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "0b0ae9bd5cb974e5",
+      "title": "Kabarett - Reisegruppe Ehrenfeld",
+      "date_start": "2027-03-06",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "b4d81f32ee3573b8",
+      "title": "Theater - Alte Liebe",
+      "date_start": "2027-03-07",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "c71be072f66e88c9",
+      "title": "Kleinkunst - Open Stage",
+      "date_start": "2027-03-10",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "b46a99d266b976d9",
+      "title": "Zauberkunst & Comedy - Maurice Grange",
+      "date_start": "2027-03-12",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "0b470279bf2c2ad9",
+      "title": "Bilderbuchkino",
+      "date_start": "2027-03-13",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "9771a2e37df6c91c",
+      "title": "Kabarett - Werner Koczwara",
+      "date_start": "2027-03-13",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "c2de36867a687c3c",
+      "title": "Jazz Matinee - Villa Jazz",
+      "date_start": "2027-03-14",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "ef31f8946ccba218",
+      "title": "Theater - Omelette Surprise",
+      "date_start": "2027-03-14",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "53d22ce76ea83497",
+      "title": "Eventreportage - Gerhard Müller: Roadtour",
+      "date_start": "2027-03-17",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "337e76fc469be943",
+      "title": "Musik - Hübner Brothers",
+      "date_start": "2027-03-19",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "0b536ded12b05bef",
+      "title": "Bilderbuchkino",
+      "date_start": "2027-03-20",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "d61f65c6c7ebc64e",
+      "title": "Theater - Alte Liebe",
+      "date_start": "2027-03-20",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "d9775be4ce2cf44d",
+      "title": "Für Familien - Galli Theater: Rapunzel",
+      "date_start": "2027-03-21",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "540d742f220db73c",
+      "title": "Theater - Dein Theater: Auf Achse",
+      "date_start": "2027-03-21",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "5d7b990c350e215e",
+      "title": "Lesung - Lisa Federle: Gut gegen Angst",
+      "date_start": "2027-03-25",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "186e98b57a2415d0",
+      "title": "Klassik - Johannes Gaechter",
+      "date_start": "2027-03-27",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "2721ad47a13b6b95",
+      "title": "Jam Session - Die Glasperlenspieler",
+      "date_start": "2027-04-02",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "cf5271692af5f525",
+      "title": "Bilderbuchkino",
+      "date_start": "2027-04-03",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "4c4fbdd44afd7317",
+      "title": "Magie - Lars Ruth: Die Reise des Sehers",
+      "date_start": "2027-04-03",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "d24d4764242452ac",
+      "title": "Klassik - Hohenzollern Trio: Ludwig van Beethoven",
+      "date_start": "2027-04-04",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "648784a2886cfd30",
+      "title": "Filmperle - Die Maiinsel",
+      "date_start": "2027-04-07",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "faf51596f0373437",
+      "title": "Asperg lecker - Stadtführung mit kulturellen und kulinarischen Häppchen",
+      "date_start": "2027-04-09",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "d285f397b2914d76",
+      "title": "Musik - Spätlese: Wunschkonzert",
+      "date_start": "2027-04-09",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "b2c543586856abe0",
+      "title": "Bilderbuchkino",
+      "date_start": "2027-04-10",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "12610715db4586f8",
+      "title": "Musikcomedy - Thomas Weber und James Geier",
+      "date_start": "2027-04-10",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "7ddf6cd3174f6d08",
+      "title": "DRK-Café",
+      "date_start": "2027-04-11",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "7503d97495511366",
+      "title": "Für Familien - Auf der Wiese ist was los",
+      "date_start": "2027-04-11",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "22edf3f36b32cd15",
+      "title": "Theater - Omelette Surprise",
+      "date_start": "2027-04-11",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "9a93aff95f10f440",
+      "title": "Jazz - Piano Cocktailnight",
+      "date_start": "2027-04-16",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "47b507155516d3c2",
+      "title": "Bilderbuchkino",
+      "date_start": "2027-04-17",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "e64c5390b9a927c4",
+      "title": "Kabarett - Philipp Weber: Abmarsch!",
+      "date_start": "2027-04-17",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "a0e9a17aec319a44",
+      "title": "Stadtführung Asperg",
+      "date_start": "2027-04-18",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "3978c07ca8a9dcdf",
+      "title": "Theater - Alte Liebe",
+      "date_start": "2027-04-18",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "1d9b5236f992a7ad",
+      "title": "Buchvorstellung - Angelika Junge",
+      "date_start": "2027-04-21",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "c2b6262bc32db1e2",
+      "title": "Musik - emisa: Echos zweier Welten",
+      "date_start": "2027-04-23",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "fb8ce3511a69479b",
+      "title": "Bilderbuchkino",
+      "date_start": "2027-04-24",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "642cb9c23234d24a",
+      "title": "Musik - Petticoat Pomades: 50er Jahre Show",
+      "date_start": "2027-04-24",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "ffec27749dc39c88",
+      "title": "Jazz Matinee - Winni Elflein Bluesband",
+      "date_start": "2027-04-25",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "f53ec42c31527808",
+      "title": "Theater - Omelette Surprise",
+      "date_start": "2027-04-25",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "55821bf8ac65959c",
+      "title": "Kommunikation - Speed Friending",
+      "date_start": "2027-04-28",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "2fe192f2e5b95ab5",
+      "title": "Gruselige Kinderführung - mit dem Henker auf dem Hohenasperg",
+      "date_start": "2027-04-30",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "6384fc126acad5f2",
+      "title": "Gruselige Kinderführung - mit dem Henker auf dem Hohenasperg",
+      "date_start": "2027-04-30",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "cd29390b805adb98",
+      "title": "Walpurgisnacht - Zackebuh 2.0",
+      "date_start": "2027-04-30",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "378e0e6497a4c86e",
+      "title": "Bilderbuchkino",
+      "date_start": "2027-05-01",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "6bffd511e22bc710",
+      "title": "Bilderbuchkino",
+      "date_start": "2027-05-08",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "e4c20023cf87c88d",
+      "title": "Bilderbuchkino",
+      "date_start": "2027-05-15",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "769eb9d920aa61c4",
+      "title": "Bilderbuchkino",
+      "date_start": "2027-05-22",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "e884eac79da2f03c",
+      "title": "Bilderbuchkino",
+      "date_start": "2027-05-29",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "7450357e163825f0",
+      "title": "Asperg lecker - Stadtführung mit kulturellen und kulinarischen Häppchen",
+      "date_start": "2027-06-04",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "f2c03af42cc7a731",
+      "title": "Bilderbuchkino",
+      "date_start": "2027-06-05",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "5d1b684695b9edae",
+      "title": "Stadtführung Asperg",
+      "date_start": "2027-06-06",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "efa72fd57d15cf79",
+      "title": "Bilderbuchkino",
+      "date_start": "2027-06-12",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "426c7b0a306aeb07",
+      "title": "Bilderbuchkino",
+      "date_start": "2027-06-19",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "a45187477c02ff79",
+      "title": "Bilderbuchkino",
+      "date_start": "2027-06-26",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "8bcaaeaa36b4c665",
+      "title": "Stadtführung Asperg",
+      "date_start": "2027-06-27",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "04664655b018cd12",
+      "title": "Auf der Flucht - Asperger Fluchtgeschichten",
+      "date_start": "2027-07-16",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "7b387e4285624563",
+      "title": "Abendliche Stadtführung",
+      "date_start": "2027-08-20",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "3b4cf157ca3bc997",
+      "title": "Asperg lecker - Stadtführung mit kulturellen und kulinarischen Häppchen",
+      "date_start": "2027-09-19",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "4896d6e77b77a2c2",
+      "title": "Hohenasperg - \"Black stories\" - Aspergs dunkle Seite",
+      "date_start": "2027-09-19",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "f25c3626469415e9",
+      "title": "Gefängnis-Geschichten vom Hohenasperg mit anschließendem Knast-Menü in der Schubartstube",
+      "date_start": "2027-09-26",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "64e6505679621006",
+      "title": "Stadtführung Asperg",
+      "date_start": "2027-10-24",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "c97752a85e88469c",
+      "title": "Gruselige Halloweenführung für Kinder - mit dem Henker auf dem Hohenasperg",
+      "date_start": "2027-10-31",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "43889199881fb324",
+      "title": "Gruselige Halloweenführung für Kinder - mit dem Henker auf dem Hohenasperg",
+      "date_start": "2027-10-31",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "8a82733bd4abc875",
+      "title": "Black stories 2.0 - Tatort vor der Haustür",
+      "date_start": "2027-11-07",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "f70c8fdf3cd103e8",
+      "title": "A great Place to call Home",
+      "date_start": "2027-12-09",
+      "source": "glasperlenspiel"
     }
   ],
-  "removed": []
+  "removed": [
+    {
+      "id": "dc2177c527750e57",
+      "title": "Erziehungsberatung der Caritas",
+      "date_start": "2026-12-09",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "634b2bbe4de84cc1",
+      "title": "Seniorennachmittag",
+      "date_start": "2026-12-09",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "00df9d9fb52d0162",
+      "title": "Filmperle - A great Place to call Home",
+      "date_start": "2026-12-09",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "a12d2f1aadc4779b",
+      "title": "Jules",
+      "date_start": "2026-12-09",
+      "source": "glasperlenspiel"
+    },
+    {
+      "id": "85f7d5b4aedecaa0",
+      "title": "DRK Café",
+      "date_start": "2027-04-11",
+      "source": "asperg_veranstaltungen"
+    }
+  ]
 }
