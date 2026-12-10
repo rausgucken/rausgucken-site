@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-09T02:24:46.972058+01:00",
+  "scraped_at": "2026-12-10T02:25:59.803048+01:00",
   "city": "bietigheim",
-  "event_count": 157,
+  "event_count": 173,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
@@ -9,30 +9,30 @@
     "bietigheim_galerie"
   ],
   "source_counts": {
-    "bietigheim": 144,
-    "bietigheim_galerie": 13
+    "bietigheim": 159,
+    "bietigheim_galerie": 14
   },
   "sources_failed": [],
-  "data_hash": "39ea7b8418e2a774",
+  "data_hash": "0a590cbb20e59c16",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 09.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 10.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "bietigheim": 1.0,
     "bietigheim_galerie": 0.8
   },
   "source_event_counts": {
-    "bietigheim": 144,
-    "bietigheim_galerie": 13
+    "bietigheim": 159,
+    "bietigheim_galerie": 14
   },
   "count_drift_warnings": {},
   "quality_report": {
     "regression_pass_rate": 1.0,
-    "flagged_rate_current": 0.013,
+    "flagged_rate_current": 0.011,
     "flagged_rate_4week_avg": 0.009,
     "trend": "stable",
-    "runtime_minutes": 0.9,
-    "runtime_delta_vs_baseline": -0.975,
+    "runtime_minutes": 37.1,
+    "runtime_delta_vs_baseline": 0.031,
     "source_health": {
       "bietigheim": 1.0,
       "bietigheim_galerie": 0.8
@@ -40,6 +40,6 @@
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-09T05:01:45.422930+01:00"
+    "generated_at": "2026-12-10T02:37:57.406366+01:00"
   }
 }

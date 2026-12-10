@@ -1,277 +1,41 @@
 {
-  "generated_at": "2026-12-09T02:31:45.698046+01:00",
+  "generated_at": "2026-12-10T02:37:04.460249+01:00",
   "city": "ludwigsburg",
   "sources": [
+    "blueba",
+    "museum",
+    "demokratisches_zentrum",
     "musikhalle_lb",
     "garnisonmuseum",
-    "blueba",
-    "stabi",
-    "forum_schlosspark",
-    "ludwigsburg_stadt",
-    "museum",
-    "schloss",
-    "kunstverein_ausstellungen",
     "karlskaserne_veranstaltungen",
-    "demokratisches_zentrum",
+    "forum_schlosspark",
+    "stabi",
     "labyrinth",
-    "kunstverein_veranstaltungen"
+    "ludwigsburg_stadt",
+    "schloss",
+    "kunstverein_veranstaltungen",
+    "kunstverein_ausstellungen"
   ],
-  "previous_run": "2026-12-08T02:34:35.064065+01:00",
-  "count_added": 23,
-  "count_removed": 23,
+  "previous_run": "2026-12-09T02:31:46.419773+01:00",
+  "count_added": 14,
+  "count_removed": 19,
   "added": [
     {
-      "id": "2338a7700a78f26b",
-      "title": "Workshop: Zirkus- und Stelzenlaufwerkstatt für Kinder von 5-7 Jahren",
-      "date_start": "2027-04-17",
+      "id": "302ea16aadac318f",
+      "title": "Pettersson kriegt Weihnachtsbesuch [ausgebucht]",
+      "date_start": "2026-12-14",
       "source": "karlskaserne_veranstaltungen"
     },
     {
-      "id": "37aa86467accc579",
-      "title": "Workshop: Luftakrobatik-Werkstatt für Anfänger von 9-16 Jahren in Ludwigsburg",
-      "date_start": "2027-04-20",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "b9201331b5f7fcf4",
-      "title": "Pfingstferienworkshop: Luftakrobatik-Ferienwerkstatt für Fortgeschrittene von 9-16 Jahren in Ludwigsburg",
-      "date_start": "2027-05-18",
+      "id": "81b2d78d27883971",
+      "title": "Workshop: Zirkus- und Stelzenlaufwerkstatt für Kinder von 5-7 Jahren in Ludwigsburg",
+      "date_start": "2027-01-23",
       "source": "labyrinth"
     },
     {
-      "id": "5340b2416ed56847",
-      "title": "Pfingstferienworkshop: Malen ohne Pinsel für Kinder von 8-11 Jahren in Bietigheim-Bissingen",
-      "date_start": "2027-05-18",
-      "source": "labyrinth"
-    },
-    {
-      "id": "f3cfba5e68e67486",
-      "title": "Osterferienworkshop: Contemporary Dance für Kinder und Jugendliche von 10-14 Jahren in Ludwigsburg",
-      "date_start": "2027-03-24",
-      "source": "labyrinth"
-    },
-    {
-      "id": "235cdf88bb58087d",
-      "title": "Osterferienworkshop: Kreativ in der Linoldruckwerkstatt für Jugendliche von 10-14 Jahren in Ludwigsburg",
-      "date_start": "2027-03-30",
-      "source": "labyrinth"
-    },
-    {
-      "id": "969753dd0c1748a5",
-      "title": "Workshop: Luftakrobatik-Werkstatt für Anfänger von 9-16 Jahren in Ludwigsburg",
-      "date_start": "2027-06-22",
-      "source": "labyrinth"
-    },
-    {
-      "id": "f15335a9052ab4b6",
-      "title": "Rundgang Jüdischer Friedhof und Alter Friedhof",
-      "date_start": "2027-06-17",
-      "source": "museum"
-    },
-    {
-      "id": "dd96a7781b1b0ddf",
-      "title": "Osterferienworkshop: Kikeriki - Verrückte Hähne für Kinder von 8-10 Jahren in Bietigheim-Bissingen",
-      "date_start": "2027-03-24",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "1059a3e755466cbe",
-      "title": "Osterferienworkshop: Die Sonnenkäferwiese für Kinder ab 4 Jahren in Bietigheim-Bissingen",
-      "date_start": "2027-03-30",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "f034bebd6275f6e6",
-      "title": "Dornröschen",
-      "date_start": "2027-04-18",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "a4f9736e728f0246",
-      "title": "Dornröschen",
-      "date_start": "2027-04-19",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "92b51d48b6b2e4de",
-      "title": "Dornröschen",
-      "date_start": "2027-04-19",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "c21266763bf8061e",
-      "title": "Wichtelstunde",
-      "date_start": "2026-12-22",
-      "source": "stabi"
-    },
-    {
-      "id": "38cdb08ca1f26648",
-      "title": "Seminar- und Hausarbeiten leicht gemacht",
-      "date_start": "2026-12-15",
-      "source": "stabi"
-    },
-    {
-      "id": "2ed9d8b2293028c3",
-      "title": "Workshop: Luftakrobatik-Werkstatt für Fortgeschrittene von 9-16 Jahren in Ludwigsburg",
-      "date_start": "2027-06-01",
-      "source": "labyrinth"
-    },
-    {
-      "id": "8ab3dc79f4872f43",
-      "title": "KreativWerkstatt - Weihnachtswerkstatt",
-      "date_start": "2026-12-11",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "9587911ef4fbed84",
-      "title": "Ich bin online und du?",
-      "date_start": "2026-12-11",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "5383f1dc1d28c2b5",
-      "title": "Kostümführung: Gouvernante Caterina",
-      "date_start": "2026-12-11",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "a091e5e3d9a0cc54",
-      "title": "Silent Reading: Nachts in der Bibliothek",
-      "date_start": "2026-12-11",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "9205d06febcac4b2",
-      "title": "Bilderbuchsamstag in der Stadtbibliothek",
-      "date_start": "2026-12-12",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "06c2327d51f4b201",
-      "title": "Bilderbuchsamstag auf Achse",
-      "date_start": "2026-12-12",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "450f4b12bc1bdd76",
-      "title": "Geschichtsführung: Ludwigsburg auf einen Blick",
-      "date_start": "2026-12-12",
-      "source": "ludwigsburg_stadt"
-    }
-  ],
-  "removed": [
-    {
-      "id": "faca99905a09c539",
-      "title": "Psychologische Beratung – mit Herz und Erfahrung für Sie da!",
-      "date_start": "2026-12-08",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "e1db3359c6d6ee56",
-      "title": "Lichtgestöber - Schneegefunkel [ausgebucht]",
-      "date_start": "2026-12-08",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "0c00e3a65b1b692e",
-      "title": "Lichtgestöber - Schneegefunkel [ausgebucht]",
-      "date_start": "2026-12-08",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "96d641150faa0d12",
-      "title": "Märchen und Malen",
-      "date_start": "2026-12-08",
-      "source": "stabi"
-    },
-    {
-      "id": "3f5e5d2fda154a79",
-      "title": "Wichtelstunde",
-      "date_start": "2026-12-08",
-      "source": "stabi"
-    },
-    {
-      "id": "7a39b029458eaa7a",
-      "title": "Kinderuni - Vorlesung: Was macht Menschen glücklich? Was brauchen Kinder, um glücklich zu sein?",
-      "date_start": "2026-12-08",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "526dc5979181cbf1",
-      "title": "Seminar- und Hausarbeiten leicht gemacht",
-      "date_start": "2026-12-08",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "0ef543dd61578fe3",
-      "title": "Seminar- und Hausarbeiten leicht gemacht",
-      "date_start": "2026-12-08",
-      "source": "stabi"
-    },
-    {
-      "id": "ec37e0c60afbc807",
-      "title": "Portugiesischsprachige Spielgruppe / Grupo de Brincadeiras em Português",
-      "date_start": "2026-12-08",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "e41bfbbd31fd341c",
-      "title": "Workshop: Luftakrobatik-Werkstatt für Anfänger von 9-16 Jahren in Ludwigsburg",
-      "date_start": "2026-12-08",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "a6439166304ac087",
-      "title": "Aktiv im MIK: Qigong im Museumsfoyer",
-      "date_start": "2026-12-08",
-      "source": "museum"
-    },
-    {
-      "id": "a88d05278d2f277a",
-      "title": "Aktiv im MIK: Qigong im Museumsfoyer",
-      "date_start": "2026-12-08",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "14df28313ce0f15d",
-      "title": "Workshop: Luftakrobatik-Werkstatt für Fortgeschrittene von 9-16 Jahren in Ludwigsburg",
-      "date_start": "2026-12-08",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "3e5712625fac2740",
-      "title": "Workshop: Zirkus- und Stelzenlaufwerkstatt für Kinder von 8-12 Jahren in Ludwigsburg",
-      "date_start": "2026-12-19",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "ebd5fddf5e06bd11",
-      "title": "Osterferienworkshop: Endlich Frühling! Malen und Gestalten für Kinder ab 6 Jahren in Bietigheim-Bissingen",
-      "date_start": "2027-03-24",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "b740ec7b121c99cd",
-      "title": "Osterferienworkshop: Contemporary Dance für Kinder und Jugendliche von 10-14 Jahren in Ludwigsburg",
-      "date_start": "2027-03-24",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "4c259732c1d42f73",
-      "title": "Osterferienworkshop: Dampflokomotive für Kinder ab 6 Jahren in Bietigheim-Bissingen",
-      "date_start": "2027-03-30",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "ecfe11cfad6e2610",
-      "title": "Osterferienworkshop: Kreativ in der Linoldruckwerkstatt für Jugendliche von 10-14 Jahren in Ludwigsburg",
-      "date_start": "2027-03-30",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "709f8484f2b86a23",
-      "title": "Workshop: Zirkus- und Stelzenlaufwerkstatt für Kinder von 5-7 Jahren",
-      "date_start": "2027-04-17",
+      "id": "0d6f7bb949f22086",
+      "title": "Faschingsferienworkshop: Tierisch groß! - Köpfe mit Charakter für Kinder von 7-10 Jahren in Ludwigsburg",
+      "date_start": "2027-02-08",
       "source": "labyrinth"
     },
     {
@@ -281,22 +45,180 @@
       "source": "labyrinth"
     },
     {
-      "id": "b18c1a47c846aa06",
-      "title": "Pfingstferienworkshop: Luftakrobatik-Ferienwerkstatt für Fortgeschrittene von 9-16 Jahren in Ludwigsburg",
-      "date_start": "2027-05-18",
-      "source": "labyrinth"
+      "id": "0380a1b0ab43f1da",
+      "title": "Ull Möck Electrio",
+      "date_start": "2026-12-11",
+      "source": "ludwigsburg_stadt"
     },
     {
-      "id": "11a603285ace59ca",
-      "title": "Pfingstferienworkshop: Malen ohne Pinsel für Kinder von 8-11 Jahren in Bietigheim-Bissingen",
-      "date_start": "2027-05-18",
-      "source": "labyrinth"
+      "id": "29bd49f59e770d51",
+      "title": "Gastrosophie-Abend",
+      "date_start": "2027-06-24",
+      "source": "museum"
     },
     {
-      "id": "6953e19458f1683b",
+      "id": "d7a0a960c0b2eaf2",
+      "title": "Schnuppertag",
+      "date_start": "2027-01-30",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "e2f071f09b1c71eb",
+      "title": "Irischer Kulturaustausch - Munnix",
+      "date_start": "2027-02-02",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "a650b45fdbac50b3",
+      "title": "Irischer Kulturaustausch - Céili",
+      "date_start": "2027-02-02",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "94d80ba0e2f4ad76",
+      "title": "ART & FINEST",
+      "date_start": "2026-12-12",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "f1f9a43ae096736b",
+      "title": "Kasper und die Weihnachtsgans Auguste",
+      "date_start": "2026-12-12",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "5b445337895181c2",
+      "title": "Geschichtsführung: Ludwigsburg zur Weihnachtszeit",
+      "date_start": "2026-12-12",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "d42c21d1926a676f",
+      "title": "FilmStop - ImproGo!",
+      "date_start": "2026-12-12",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "0bd069a485257648",
+      "title": "Christmas Jam 2026",
+      "date_start": "2026-12-12",
+      "source": "ludwigsburg_stadt"
+    }
+  ],
+  "removed": [
+    {
+      "id": "dfa8ac1ceb14e5a3",
+      "title": "Herausforderungen der Erinnerungskultur",
+      "date_start": "2026-12-09",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "04e8e57f248604b6",
+      "title": "Spielzeit FamilienLeben - Mittwochs",
+      "date_start": "2026-12-09",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "53cd08693e4467dd",
+      "title": "Lichtgestöber - Schneegefunkel [ausgebucht]",
+      "date_start": "2026-12-09",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "4c84505647266300",
+      "title": "Literatur am Vormittag",
+      "date_start": "2026-12-09",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "321ae5618cc71113",
+      "title": "Literatur am Vormittag",
+      "date_start": "2026-12-09",
+      "source": "stabi"
+    },
+    {
+      "id": "c1422bed136e80bc",
+      "title": "Lichtgestöber - Schneegefunkel [ausgebucht]",
+      "date_start": "2026-12-09",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "a3c1096f0d64d0bd",
+      "title": "Wichtelstunde",
+      "date_start": "2026-12-09",
+      "source": "stabi"
+    },
+    {
+      "id": "8b364a8a5b829dd5",
+      "title": "Sprechtreff Deutsch",
+      "date_start": "2026-12-09",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "f2fba36a5cd2943c",
+      "title": "Sprechtreff Deutsch - ONLINE",
+      "date_start": "2026-12-09",
+      "source": "stabi"
+    },
+    {
+      "id": "8f26a9833f537a9e",
+      "title": "Sprechtreff Deutsch",
+      "date_start": "2026-12-09",
+      "source": "stabi"
+    },
+    {
+      "id": "176337bc18de3606",
+      "title": "Kostümführung: Gouvernante Caterina",
+      "date_start": "2026-12-09",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "d3a73fb64cac0f86",
+      "title": "Stadtgeschichten",
+      "date_start": "2026-12-09",
+      "source": "museum"
+    },
+    {
+      "id": "3358f10fae450001",
+      "title": "Stadtgeschichten",
+      "date_start": "2026-12-09",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "d58cc39c6144dcb8",
+      "title": "Lauf!",
+      "date_start": "2026-12-09",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "1c6fd5d869975d7d",
+      "title": "Ull Möck Electrio",
+      "date_start": "2026-12-11",
+      "source": "musikhalle_lb"
+    },
+    {
+      "id": "a2d07200a49b8900",
+      "title": "Pettersson kriegt Weihnachtsbesuch [ausgebucht]",
+      "date_start": "2026-12-14",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "8bbb8069af62df5e",
+      "title": "Workshop: Zirkus- und Stelzenlaufwerkstatt für Kinder von 5-7 Jahren in Ludwigsburg",
+      "date_start": "2027-01-23",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "7e34793e820792dc",
+      "title": "Faschingsferienworkshop: Tierisch groß! - Köpfe mit Charakter für Kinder von 7-10 Jahren in Ludwigsburg",
+      "date_start": "2027-02-08",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "37aa86467accc579",
       "title": "Workshop: Luftakrobatik-Werkstatt für Anfänger von 9-16 Jahren in Ludwigsburg",
-      "date_start": "2027-06-22",
-      "source": "labyrinth"
+      "date_start": "2027-04-20",
+      "source": "karlskaserne_veranstaltungen"
     }
   ]
 }
