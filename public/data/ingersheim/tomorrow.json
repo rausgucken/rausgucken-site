@@ -1,37 +1,70 @@
 {
   "subset": "tomorrow",
-  "generated_at": "2026-12-10T06:00:02.855683+01:00",
-  "event_count": 1,
+  "generated_at": "2026-12-11T02:17:59.142962+01:00",
+  "event_count": 2,
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
   "events": [
     {
-      "id": "72bb65b33774c0ca",
-      "title": "Glühweinausschank + Grillen",
-      "date_start": "2026-12-11",
-      "date_end": "2026-12-11",
-      "time": "17:00 - 22:00",
-      "description": "Am Glühweinausschank und Grillen-Abend auf der Aussichtsplattform Kleiningersheim bietet das Weingut Franck Bento ein gemütliches Wintererlebnis mit warmem Glühwein und leckerem Grilled food.",
-      "location": "Aussichtsplattform Kleiningersheim",
+      "id": "df8dcbaf76b72043",
+      "title": "Kinderjahresfeier",
+      "date_start": "2026-12-12",
+      "date_end": null,
+      "time": "11:00 - 16:00",
+      "description": "Der TV Ingersheim e.V. lädt Kinder und ihre Familien zu seiner Jahresfeier ein. Das Fest bietet ein buntes Programm für die jüngsten Besucher und einen geselligen Rahmen zum Ausklang des Vereinsjahres.",
+      "location": "Fischerwörthhalle, Ingersheim",
+      "price": null,
+      "age_min": 4,
+      "age_max": 12,
+      "tags": [
+        "Kinder",
+        "Familie",
+        "Fest"
+      ],
+      "link": "https://www.ingersheim.de/eventcalendar?action=view_event&event_id=2114",
+      "original_url": "https://www.ingersheim.de/eventcalendar?action=view_event&event_id=2114",
+      "source": "ingersheim_gemeinde",
+      "city": "ingersheim",
+      "slug": "kinderjahresfeier-2026-12-12-inge",
+      "weekdays": [
+        6
+      ],
+      "scraped_at": "2026-12-11T02:05:12.688502+01:00",
+      "extraction_confidence": 0.7,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Gemeinde Ingersheim",
+      "canonical_url": "https://www.rausgucken.de/ingersheim/events/kinderjahresfeier-2026-12-12-inge"
+    },
+    {
+      "id": "b203734ce4f98cd9",
+      "title": "Erzählcafe",
+      "date_start": "2026-12-12",
+      "date_end": null,
+      "time": "15:00 - 16:30",
+      "description": "In diesem Erzählcafe teilen Claudia Scheller, Traudl Peters und Anna Lilly Eckert ihre Geschichten mit. Ein einzigartiges Treffen für Liebhaber von guter Erzählkunst.",
+      "location": "Begegnungsstätte, Wilhelmstrasse 2",
       "price": null,
       "age_min": null,
       "age_max": null,
       "tags": [],
-      "link": "https://www.ingersheim.de/eventcalendar?action=view_event&event_id=2297",
-      "original_url": "https://www.ingersheim.de/eventcalendar?action=view_event&event_id=2297",
+      "link": "https://www.ingersheim.de/eventcalendar?action=view_event&event_id=2132",
+      "original_url": "https://www.ingersheim.de/eventcalendar?action=view_event&event_id=2132",
       "source": "ingersheim_gemeinde",
       "city": "ingersheim",
-      "slug": "gluehweinausschank-grillen-2026-12-11-inge",
+      "slug": "erzaehlcafe-2026-12-12-inge",
       "weekdays": [
-        5
+        6
       ],
-      "scraped_at": "2026-12-10T02:05:08.963684+01:00",
+      "scraped_at": "2026-12-11T02:05:12.688550+01:00",
       "extraction_confidence": 0.85,
       "is_new": false,
       "is_booked_out": false,
       "sponsored": false,
       "editorial_tip": null,
       "source_label": "Gemeinde Ingersheim",
-      "canonical_url": "https://www.rausgucken.de/ingersheim/events/gluehweinausschank-grillen-2026-12-11-inge"
+      "canonical_url": "https://www.rausgucken.de/ingersheim/events/erzaehlcafe-2026-12-12-inge"
     }
   ]
 }

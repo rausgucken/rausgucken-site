@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-10T02:31:47.499402+01:00",
+  "scraped_at": "2026-12-11T02:17:13.657713+01:00",
   "city": "kornwestheim",
   "event_count": 200,
   "flagged_count": 0,
@@ -13,9 +13,9 @@
     "das_k_spielplan": 3
   },
   "sources_failed": [],
-  "data_hash": "e722f3bcdf76f471",
+  "data_hash": "9d4961fb26c9a05c",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 10.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 11.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "kornwestheim": 1.0,
@@ -31,15 +31,15 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 37.1,
-    "runtime_delta_vs_baseline": 0.031,
+    "runtime_minutes": 24.0,
+    "runtime_delta_vs_baseline": -0.333,
     "source_health": {
       "kornwestheim": 1.0,
       "das_k_spielplan": 1.0
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
-    "status": "healthy",
-    "generated_at": "2026-12-10T02:38:08.677198+01:00"
+    "status": "warning",
+    "generated_at": "2026-12-11T02:25:00.372484+01:00"
   }
 }
