@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-12T02:22:13.191214+01:00",
+  "scraped_at": "2026-12-12T12:40:36.151031+01:00",
   "city": "stuttgart",
   "event_count": 1651,
   "flagged_count": 0,
@@ -19,7 +19,7 @@
     "werkstatthaus": 9
   },
   "sources_failed": [],
-  "data_hash": "cae1fe70b202bfb2",
+  "data_hash": "9994e71b2b0092d2",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
   "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 12.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
@@ -43,8 +43,8 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.001,
     "trend": "improving",
-    "runtime_minutes": 13.9,
-    "runtime_delta_vs_baseline": -0.614,
+    "runtime_minutes": 80.9,
+    "runtime_delta_vs_baseline": 1.247,
     "source_health": {
       "stuttgart_master_feed_index": 0.99,
       "stadtbibliothek_stuttgart": 1.0,
@@ -55,6 +55,6 @@
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-12T05:15:04.640487+01:00"
+    "generated_at": "2026-12-12T12:42:29.301960+01:00"
   }
 }
