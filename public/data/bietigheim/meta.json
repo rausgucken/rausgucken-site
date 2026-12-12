@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-11T02:14:42.167842+01:00",
+  "scraped_at": "2026-12-12T02:14:00.648726+01:00",
   "city": "bietigheim",
-  "event_count": 174,
+  "event_count": 170,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
@@ -9,30 +9,30 @@
     "bietigheim_galerie"
   ],
   "source_counts": {
-    "bietigheim": 160,
+    "bietigheim": 156,
     "bietigheim_galerie": 14
   },
   "sources_failed": [],
-  "data_hash": "36e7a5db7466c47c",
+  "data_hash": "bbe73d824d40f3c5",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 11.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 12.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "bietigheim": 1.0,
     "bietigheim_galerie": 0.8
   },
   "source_event_counts": {
-    "bietigheim": 160,
+    "bietigheim": 156,
     "bietigheim_galerie": 14
   },
   "count_drift_warnings": {},
   "quality_report": {
     "regression_pass_rate": 1.0,
-    "flagged_rate_current": 0.011,
+    "flagged_rate_current": 0.006,
     "flagged_rate_4week_avg": 0.012,
-    "trend": "stable",
-    "runtime_minutes": 24.0,
-    "runtime_delta_vs_baseline": -0.333,
+    "trend": "improving",
+    "runtime_minutes": 26.6,
+    "runtime_delta_vs_baseline": -0.261,
     "source_health": {
       "bietigheim": 1.0,
       "bietigheim_galerie": 0.8
@@ -40,6 +40,6 @@
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-11T02:24:49.162631+01:00"
+    "generated_at": "2026-12-12T02:27:20.759612+01:00"
   }
 }

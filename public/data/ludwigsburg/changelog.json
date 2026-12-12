@@ -1,54 +1,402 @@
 {
-  "generated_at": "2026-12-11T02:24:00.574298+01:00",
+  "generated_at": "2026-12-12T02:26:32.037442+01:00",
   "city": "ludwigsburg",
   "sources": [
-    "garnisonmuseum",
-    "kunstverein_ausstellungen",
-    "labyrinth",
     "stabi",
-    "karlskaserne_veranstaltungen",
-    "ludwigsburg_stadt",
-    "museum",
-    "schloss",
+    "kunstverein_ausstellungen",
+    "blueba",
     "musikhalle_lb",
-    "kunstverein_veranstaltungen",
-    "forum_schlosspark",
+    "museum",
+    "labyrinth",
     "demokratisches_zentrum",
-    "blueba"
+    "ludwigsburg_stadt",
+    "karlskaserne_veranstaltungen",
+    "schloss",
+    "forum_schlosspark"
   ],
-  "previous_run": "2026-12-10T02:37:05.187159+01:00",
-  "count_added": 35,
-  "count_removed": 40,
+  "previous_run": "2026-12-11T02:24:01.296749+01:00",
+  "count_added": 42,
+  "count_removed": 35,
   "added": [
     {
-      "id": "1a72d913b096d7f3",
-      "title": "Workshop: Vater und Kind in Ludwigsburg",
-      "date_start": "2027-01-23",
+      "id": "c34ea72ae84c24dc",
+      "title": "Workshop: Luftakrobatik-Werkstatt für Anfänger von 9-16 Jahren in Ludwigsburg",
+      "date_start": "2027-03-16",
       "source": "karlskaserne_veranstaltungen"
     },
     {
-      "id": "b740ec7b121c99cd",
+      "id": "cab5e2fdb1599e2a",
+      "title": "Workshop: Luftakrobatik-Werkstatt für Fortgeschrittene von 9-16 Jahren",
+      "date_start": "2027-03-16",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "70ebaa57335d9636",
+      "title": "Osterferienworkshop: Zauberhafte Wundertiere für Kinder ab 8 Jahren in Ludwigsburg",
+      "date_start": "2027-03-24",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "58683210ce8fd230",
+      "title": "Osterferienworkshop: Hinein in die für Kinder ab 8 Jahren",
+      "date_start": "2027-03-24",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "37aa86467accc579",
+      "title": "Workshop: Luftakrobatik-Werkstatt für Anfänger von 9-16 Jahren in Ludwigsburg",
+      "date_start": "2027-04-20",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "a4ebefae29e32b20",
+      "title": "Osterferienworkshop: Ich habe Recht! für Kinder ab 10 Jahren in Ludwigsburg",
+      "date_start": "2027-03-24",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "f3cfba5e68e67486",
       "title": "Osterferienworkshop: Contemporary Dance für Kinder und Jugendliche von 10-14 Jahren in Ludwigsburg",
       "date_start": "2027-03-24",
-      "source": "karlskaserne_veranstaltungen"
+      "source": "labyrinth"
     },
     {
-      "id": "ecfe11cfad6e2610",
+      "id": "235cdf88bb58087d",
       "title": "Osterferienworkshop: Kreativ in der Linoldruckwerkstatt für Jugendliche von 10-14 Jahren in Ludwigsburg",
       "date_start": "2027-03-30",
+      "source": "labyrinth"
+    },
+    {
+      "id": "de58f4082e238eb7",
+      "title": "Festliche Schlossweihnacht in der Schlosskirche Ludwigsburg",
+      "date_start": "2026-12-26",
+      "source": "schloss"
+    },
+    {
+      "id": "f7d9c45df2ad36c1",
+      "title": "Die Diebin",
+      "date_start": "2027-01-09",
+      "source": "schloss"
+    },
+    {
+      "id": "32cefebea15fce4d",
+      "title": "Die Diebin",
+      "date_start": "2027-02-07",
+      "source": "schloss"
+    },
+    {
+      "id": "5d0739ecec25e8f8",
+      "title": "Revolution im Kleiderschrank",
+      "date_start": "2027-02-27",
+      "source": "schloss"
+    },
+    {
+      "id": "d48c41050dbe61db",
+      "title": "Zwischen List und Lust",
+      "date_start": "2027-02-27",
+      "source": "schloss"
+    },
+    {
+      "id": "031d905428ce653c",
+      "title": "Die Diebin",
+      "date_start": "2027-03-26",
+      "source": "schloss"
+    },
+    {
+      "id": "8f70f9f3bd6e8b07",
+      "title": "Zwischen List und Lust",
+      "date_start": "2027-05-23",
+      "source": "schloss"
+    },
+    {
+      "id": "7d93de9443abeea6",
+      "title": "Zwischen List und Lust",
+      "date_start": "2027-05-23",
+      "source": "schloss"
+    },
+    {
+      "id": "f08f289f42de8068",
+      "title": "Von weißer Wäsche und bunten Geschichten",
+      "date_start": "2027-08-22",
+      "source": "schloss"
+    },
+    {
+      "id": "1dcffe35910d9d15",
+      "title": "Von weißer Wäsche und bunten Geschichten",
+      "date_start": "2027-09-26",
+      "source": "schloss"
+    },
+    {
+      "id": "2b9367d789df59df",
+      "title": "Revolution im Kleiderschrank",
+      "date_start": "2027-10-10",
+      "source": "schloss"
+    },
+    {
+      "id": "084e8a1891b22f13",
+      "title": "Revolution im Kleiderschrank",
+      "date_start": "2027-11-21",
+      "source": "schloss"
+    },
+    {
+      "id": "e2964a2e8289baa8",
+      "title": "Die Diebin",
+      "date_start": "2027-12-19",
+      "source": "schloss"
+    },
+    {
+      "id": "27ad689d05a9d5e1",
+      "title": "Alle seine Entlein",
+      "date_start": "2027-03-15",
       "source": "karlskaserne_veranstaltungen"
     },
     {
-      "id": "cc242e04da71f5ea",
-      "title": "Workshop: Ein Feldhase aus Ton Keramikworkshop für Kinder ab 7 Jahren in Ludwigsburg",
-      "date_start": "2027-03-20",
-      "source": "labyrinth"
+      "id": "a206230887f1c216",
+      "title": "Alle seine Entlein",
+      "date_start": "2027-03-15",
+      "source": "karlskaserne_veranstaltungen"
     },
     {
-      "id": "59ed9be05b83c245",
-      "title": "Osterferienworkshop: Kunst ist Spiel und Spiel ist Kunst! für Kinder von 6-10 Jahren in Ludwigsburg",
+      "id": "e795d2583af00b7e",
+      "title": "Workshop: Ein Feldhase aus Ton Keramikworkshop für Kinder ab 7 Jahren in Ludwigsburg",
+      "date_start": "2027-03-20",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "dd96a7781b1b0ddf",
+      "title": "Osterferienworkshop: Kikeriki - Verrückte Hähne für Kinder von 8-10 Jahren in Bietigheim-Bissingen",
       "date_start": "2027-03-24",
-      "source": "labyrinth"
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "de6b0194ff595c0d",
+      "title": "Silent Reading",
+      "date_start": "2027-01-19",
+      "source": "stabi"
+    },
+    {
+      "id": "d7c690079d7b2a2d",
+      "title": "EN PASSANT",
+      "date_start": "2027-01-23",
+      "source": "stabi"
+    },
+    {
+      "id": "38bb617fff35b869",
+      "title": "EN PASSANT",
+      "date_start": "2027-02-27",
+      "source": "stabi"
+    },
+    {
+      "id": "8da798b29ccf2e61",
+      "title": "Silent Reading",
+      "date_start": "2027-04-09",
+      "source": "stabi"
+    },
+    {
+      "id": "a4c9f5ad04d636f3",
+      "title": "EN PASSANT",
+      "date_start": "2027-04-17",
+      "source": "stabi"
+    },
+    {
+      "id": "4b6de1a663d8c8fa",
+      "title": "EN PASSANT",
+      "date_start": "2027-05-29",
+      "source": "stabi"
+    },
+    {
+      "id": "045e71a0b9c4943d",
+      "title": "EN PASSANT",
+      "date_start": "2027-06-12",
+      "source": "stabi"
+    },
+    {
+      "id": "2c6c042275c410bb",
+      "title": "EN PASSANT",
+      "date_start": "2027-07-10",
+      "source": "stabi"
+    },
+    {
+      "id": "0bf1e6f3d1cba08c",
+      "title": "Kostümführung: Gouvernante Caterina",
+      "date_start": "2026-12-14",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "53720f2ccf1befdc",
+      "title": "Weihnachtsspezial \"Der Stern\"",
+      "date_start": "2026-12-15",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "f566458cd9653d26",
+      "title": "Digitale Hilfe im Mehrgenerationenhaus",
+      "date_start": "2026-12-15",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "27f6519dff8368d9",
+      "title": "Portugiesischsprachige Spielgruppe / Grupo de Brincadeiras em Português",
+      "date_start": "2026-12-15",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "521320204c321029",
+      "title": "Aktiv im MIK: Qigong im Museumsfoyer",
+      "date_start": "2026-12-15",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "ddb6f4cd87d2a999",
+      "title": "Jahresthema \"Licht\" beim Ludwigsburger Filmclub",
+      "date_start": "2026-12-15",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "0a8a9105248f55ec",
+      "title": "\"Sanduhrschritt\" - Rose Ausländer für die Wortbühne",
+      "date_start": "2026-12-15",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "ab2ca29721856f65",
+      "title": "LUDWIGSBURGER VÄTERGRUPPE",
+      "date_start": "2026-12-15",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "f1b97c31830bfb45",
+      "title": "3. Ludwigsburger Rudelsingen",
+      "date_start": "2027-10-19",
+      "source": "musikhalle_lb"
+    }
+  ],
+  "removed": [
+    {
+      "id": "895bbddb4e135953",
+      "title": "Zwillingstreff",
+      "date_start": "2026-12-11",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "43a1a34011b67b79",
+      "title": "11.12.2026 - 18:30 Uhr Vernissage in Whitespace und Salon Studierende der AbK Stuttgart – DYSTOPIA AS UTOPIA",
+      "date_start": "2026-12-11",
+      "source": "kunstverein_veranstaltungen"
+    },
+    {
+      "id": "ff728964a05f1ccb",
+      "title": "Internationale Geschichteninsel - Albanisch",
+      "date_start": "2026-12-11",
+      "source": "stabi"
+    },
+    {
+      "id": "5bd838ce3f05195e",
+      "title": "Internationale Geschichteninsel auf Albanisch",
+      "date_start": "2026-12-11",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "29faefe77f0f499f",
+      "title": "Backnachmittag: Weihnachtsspecial",
+      "date_start": "2026-12-11",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "1e34079d3d4c49be",
+      "title": "Treffpunkt Kino: Alte Liebe",
+      "date_start": "2026-12-11",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "c0779442fb69a1fd",
+      "title": "KreativWerkstatt - WeihnachtsWerkstatt",
+      "date_start": "2026-12-11",
+      "source": "stabi"
+    },
+    {
+      "id": "8ab3dc79f4872f43",
+      "title": "KreativWerkstatt - Weihnachtswerkstatt",
+      "date_start": "2026-12-11",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "0ba6b99eeac35cd0",
+      "title": "Wichtelstunde",
+      "date_start": "2026-12-11",
+      "source": "stabi"
+    },
+    {
+      "id": "1f773612867682e6",
+      "title": "Ich bin online und du?",
+      "date_start": "2026-12-11",
+      "source": "stabi"
+    },
+    {
+      "id": "9587911ef4fbed84",
+      "title": "Ich bin online und du?",
+      "date_start": "2026-12-11",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "c55b700d08081e4e",
+      "title": "Storytelling!",
+      "date_start": "2026-12-11",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "5383f1dc1d28c2b5",
+      "title": "Kostümführung: Gouvernante Caterina",
+      "date_start": "2026-12-11",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "f1008c4eba1109ce",
+      "title": "Nachts im Schloss",
+      "date_start": "2026-12-11",
+      "source": "schloss"
+    },
+    {
+      "id": "fdf06394a446c617",
+      "title": "Silent Reading",
+      "date_start": "2026-12-11",
+      "source": "stabi"
+    },
+    {
+      "id": "a091e5e3d9a0cc54",
+      "title": "Silent Reading: Nachts in der Bibliothek",
+      "date_start": "2026-12-11",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "46d0d67c95fb8415",
+      "title": "Lieder gegen Krieg, Ausbeutung und Ungerechtigkeit",
+      "date_start": "2026-12-11",
+      "source": "demokratisches_zentrum"
+    },
+    {
+      "id": "0380a1b0ab43f1da",
+      "title": "Ull Möck Electrio",
+      "date_start": "2026-12-11",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "2602f18622893705",
+      "title": "Adventkaffee der MGLB",
+      "date_start": "2026-12-12",
+      "source": "garnisonmuseum"
+    },
+    {
+      "id": "581987e3b9d4ba0f",
+      "title": "Die Diebin",
+      "date_start": "2026-12-19",
+      "source": "schloss"
+    },
+    {
+      "id": "a44114f370c0712a",
+      "title": "Freifrau von Schwarzenfels",
+      "date_start": "2027-01-03",
+      "source": "schloss"
     },
     {
       "id": "529b894ad5b1fed0",
@@ -63,20 +411,26 @@
       "source": "labyrinth"
     },
     {
-      "id": "b12ec192a99a0f83",
-      "title": "Workshop: Zirkus- und Stelzenlaufwerkstatt für Kinder von 8-12 Jahren in Ludwigsburg",
+      "id": "cc242e04da71f5ea",
+      "title": "Workshop: Ein Feldhase aus Ton Keramikworkshop für Kinder ab 7 Jahren in Ludwigsburg",
       "date_start": "2027-03-20",
-      "source": "labyrinth"
-    },
-    {
-      "id": "34b893ab28104e45",
-      "title": "Osterferienworkshop: Zauberhafte Wundertiere für Kinder ab 8 Jahren in Ludwigsburg",
-      "date_start": "2027-03-24",
       "source": "labyrinth"
     },
     {
       "id": "4d73d610c57dc677",
       "title": "Osterferienworkshop: Hinein in die für Kinder ab 8 Jahren",
+      "date_start": "2027-03-24",
+      "source": "labyrinth"
+    },
+    {
+      "id": "b740ec7b121c99cd",
+      "title": "Osterferienworkshop: Contemporary Dance für Kinder und Jugendliche von 10-14 Jahren in Ludwigsburg",
+      "date_start": "2027-03-24",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "34b893ab28104e45",
+      "title": "Osterferienworkshop: Zauberhafte Wundertiere für Kinder ab 8 Jahren in Ludwigsburg",
       "date_start": "2027-03-24",
       "source": "labyrinth"
     },
@@ -87,390 +441,46 @@
       "source": "labyrinth"
     },
     {
-      "id": "5aca90c6f4a87f78",
-      "title": "Annis wilde Tierabenteuer - 16 Uhr-Vorstellung",
-      "date_start": "2026-12-13",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "e2b72d85909b083f",
-      "title": "„Das Imperium schlägt zurück",
-      "date_start": "2026-12-09",
-      "source": "garnisonmuseum"
-    },
-    {
-      "id": "16aa4f770fdb3e2d",
-      "title": "Veranstaltung am 2026-12-09",
-      "date_start": "2026-12-09",
-      "source": "garnisonmuseum"
-    },
-    {
-      "id": "3a17fcc0667c0a22",
-      "title": "Candlelight: Coldplay & Ed Sheeran",
-      "date_start": "2026-12-12",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "ed5b0ec4086af4a9",
-      "title": "Maker Zone",
-      "date_start": "2027-02-18",
-      "source": "stabi"
-    },
-    {
-      "id": "070f6d5d1cc84412",
-      "title": "Maker Zone",
-      "date_start": "2027-03-18",
-      "source": "stabi"
-    },
-    {
-      "id": "964655f58f356b31",
-      "title": "Dein Sound, deine Story - Wie klingt deine Zukunft?",
-      "date_start": "2027-03-30",
-      "source": "stabi"
-    },
-    {
-      "id": "737d8a756eb02656",
-      "title": "Maker Zone",
-      "date_start": "2027-04-15",
-      "source": "stabi"
-    },
-    {
-      "id": "ec7cfcfa88f5f418",
-      "title": "Maker Zone",
-      "date_start": "2027-05-13",
-      "source": "stabi"
-    },
-    {
-      "id": "abc28fbe06c3aa8d",
-      "title": "Maker Zone",
-      "date_start": "2027-06-17",
-      "source": "stabi"
-    },
-    {
-      "id": "5f8887da72c060de",
-      "title": "Internationale Geschichteninsel - Chinesisch",
-      "date_start": "2027-01-22",
-      "source": "stabi"
-    },
-    {
-      "id": "1815af800c9e74d6",
-      "title": "Bilderbuchkino Spezial",
-      "date_start": "2027-02-19",
-      "source": "stabi"
-    },
-    {
-      "id": "7ebfe0ddecab1029",
-      "title": "Internationale Geschichteninsel - Chinesisch",
-      "date_start": "2027-02-19",
-      "source": "stabi"
-    },
-    {
-      "id": "dd43930bda278893",
-      "title": "Internationale Geschichteninsel - Chinesisch",
-      "date_start": "2027-03-19",
-      "source": "stabi"
-    },
-    {
-      "id": "f64e3eb1c4848dee",
-      "title": "Internationale Geschichteninsel - Chinesisch",
-      "date_start": "2027-04-16",
-      "source": "stabi"
-    },
-    {
-      "id": "fa42b42fafff9043",
-      "title": "Internationale Geschichteninsel - Chinesisch",
-      "date_start": "2027-06-18",
-      "source": "stabi"
-    },
-    {
-      "id": "257f863477ccd68b",
-      "title": "Internationale Geschichteninsel - Chinesisch",
-      "date_start": "2027-07-16",
-      "source": "stabi"
-    },
-    {
-      "id": "3752523ccee4e74f",
-      "title": "Prljavo Kazalište",
-      "date_start": "2026-12-12",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "2e370794cf9a80c1",
-      "title": "Workshop: Ein bunt gemalter Weihnachtsengel für Kinder ab 4 Jahren in Bietigheim-Bissingen",
-      "date_start": "2026-12-12",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "9c1861c024d2d329",
-      "title": "Adventssauna",
-      "date_start": "2026-12-13",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "8d00a0ab0dd5a027",
-      "title": "The Royal Opera: Carmen",
-      "date_start": "2026-12-13",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "7313c00fa3c738ce",
-      "title": "Vorweihnachtlicher Kinderbasar",
-      "date_start": "2026-12-13",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "868036b346c42793",
-      "title": "Geschichtsführung: Ludwigsburg zur Weihnachtszeit",
-      "date_start": "2026-12-13",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "ead0ffc462fcc2e7",
-      "title": "Wichtel-Stube",
-      "date_start": "2026-12-14",
-      "source": "ludwigsburg_stadt"
-    }
-  ],
-  "removed": [
-    {
-      "id": "24be9f2a0b8130d0",
-      "title": "Bühne frei! – Theaterspielen für Menschen ab 60",
-      "date_start": "2026-10-01",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "0a64b163e69d5bec",
-      "title": "Aktion Wunschbaum 2026",
-      "date_start": "2026-11-20",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "78f4d82d14e1951b",
-      "title": "Spielzeit FamilienLeben - Donnerstags",
-      "date_start": "2026-12-10",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "49d297462b1b91b7",
-      "title": "Zwergeninsel in Schlösslesfeld",
-      "date_start": "2026-12-10",
-      "source": "stabi"
-    },
-    {
-      "id": "68838378e5382df4",
-      "title": "Treffpunkt Kino: Alte Liebe",
-      "date_start": "2026-12-10",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "d59c8e550955afa8",
-      "title": "Storytime in Schlösslesfeld",
-      "date_start": "2026-12-10",
-      "source": "stabi"
-    },
-    {
-      "id": "8a1809d08666007d",
-      "title": "Storytime",
-      "date_start": "2026-12-10",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "707d81e29cdd418f",
-      "title": "Bilderbuchkino am Nachmittag",
-      "date_start": "2026-12-10",
-      "source": "stabi"
-    },
-    {
-      "id": "aafc8d5122104833",
-      "title": "Wichtelstunde",
-      "date_start": "2026-12-10",
-      "source": "stabi"
-    },
-    {
-      "id": "abfeb3519fdfcd04",
-      "title": "Roboter programmieren: Eltern-Kind-Workshop",
-      "date_start": "2026-12-10",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "d50c1eb62a007435",
-      "title": "Roboter programmieren: Eltern-Kind-Workshop",
-      "date_start": "2026-12-10",
-      "source": "stabi"
-    },
-    {
-      "id": "2deae398b70b27e7",
-      "title": "Bilderbuchkino am Nachmittag",
-      "date_start": "2026-12-10",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "f8655ae930f5fbab",
-      "title": "Wintermarkt",
-      "date_start": "2026-12-10",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "e8ec810da6f2ebc7",
-      "title": "Storytime in West",
-      "date_start": "2026-12-10",
-      "source": "stabi"
-    },
-    {
-      "id": "3ed582acf146687e",
-      "title": "Storytime",
-      "date_start": "2026-12-10",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "a0c8d2a9b0c6ba5a",
-      "title": "Internationale Geschichteninsel - Türkisch",
-      "date_start": "2026-12-10",
-      "source": "stabi"
-    },
-    {
-      "id": "4352ec426d782e6c",
-      "title": "Internationale Geschichteninsel auf Türkisch",
-      "date_start": "2026-12-10",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "f00f466d67fa5460",
-      "title": "Storytime in der Hauptstelle",
-      "date_start": "2026-12-10",
-      "source": "stabi"
-    },
-    {
-      "id": "1c216ff489d3a660",
-      "title": "Storytime",
-      "date_start": "2026-12-10",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "d4ac12f6ce225017",
-      "title": "Yoga mit Tiefenentspannung",
-      "date_start": "2026-12-10",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "17f20f34dc7bb13b",
-      "title": "Hannah Arendt – Denkerin in finsteren Zeiten",
-      "date_start": "2026-12-10",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "84df6ec8ba7db504",
-      "title": "Filmvorführung: Der Kreis Ludwigsburg baut auf (1946/47) - Der Landkreis Ludwigsburg vor 80 Jahren",
-      "date_start": "2026-12-10",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "d57df146d8120a2d",
-      "title": "4 Könige",
-      "date_start": "2026-12-10",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "00566566190a7970",
-      "title": "Weihnachtskonzert der pädagogischen Hochschule Ludwigsburg",
-      "date_start": "2026-12-10",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "68af9f5477fb6f16",
-      "title": "Candlelight: Coldplay & Ed Sheeran",
-      "date_start": "2026-12-12",
-      "source": "musikhalle_lb"
-    },
-    {
-      "id": "d5ebe3d8fd2e8fa3",
-      "title": "Annis wilde Tierabenteuer - 16 Uhr-Vorstellung",
-      "date_start": "2026-12-13",
-      "source": "forum_schlosspark"
-    },
-    {
-      "id": "a89dd2f05557767e",
-      "title": "Workshop: Vater und Kind in Ludwigsburg",
-      "date_start": "2027-01-23",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "a206230887f1c216",
-      "title": "Alle seine Entlein",
-      "date_start": "2027-03-15",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "27ad689d05a9d5e1",
-      "title": "Alle seine Entlein",
-      "date_start": "2027-03-15",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "c34ea72ae84c24dc",
-      "title": "Workshop: Luftakrobatik-Werkstatt für Anfänger von 9-16 Jahren in Ludwigsburg",
-      "date_start": "2027-03-16",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "cab5e2fdb1599e2a",
-      "title": "Workshop: Luftakrobatik-Werkstatt für Fortgeschrittene von 9-16 Jahren",
-      "date_start": "2027-03-16",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "26136330590e54ee",
-      "title": "Workshop: Zirkus- und Stelzenlaufwerkstatt für Kinder von 8-12 Jahren in Ludwigsburg",
-      "date_start": "2027-03-20",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "65945124a8e2360e",
-      "title": "Workshop: Ein Feldhase aus Ton Keramikworkshop für Kinder ab 7 Jahren in Ludwigsburg",
-      "date_start": "2027-03-20",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "58683210ce8fd230",
-      "title": "Osterferienworkshop: Hinein in die für Kinder ab 8 Jahren",
-      "date_start": "2027-03-24",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "f3cfba5e68e67486",
-      "title": "Osterferienworkshop: Contemporary Dance für Kinder und Jugendliche von 10-14 Jahren in Ludwigsburg",
-      "date_start": "2027-03-24",
-      "source": "labyrinth"
-    },
-    {
-      "id": "70ebaa57335d9636",
-      "title": "Osterferienworkshop: Zauberhafte Wundertiere für Kinder ab 8 Jahren in Ludwigsburg",
-      "date_start": "2027-03-24",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "dd96a7781b1b0ddf",
-      "title": "Osterferienworkshop: Kikeriki - Verrückte Hähne für Kinder von 8-10 Jahren in Bietigheim-Bissingen",
-      "date_start": "2027-03-24",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "bf1f67bf56a8fdf5",
-      "title": "Osterferienworkshop: Kunst ist Spiel und Spiel ist Kunst! für Kinder von 6-10 Jahren in Ludwigsburg",
-      "date_start": "2027-03-24",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "a4ebefae29e32b20",
-      "title": "Osterferienworkshop: Ich habe Recht! für Kinder ab 10 Jahren in Ludwigsburg",
-      "date_start": "2027-03-24",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "235cdf88bb58087d",
+      "id": "ecfe11cfad6e2610",
       "title": "Osterferienworkshop: Kreativ in der Linoldruckwerkstatt für Jugendliche von 10-14 Jahren in Ludwigsburg",
       "date_start": "2027-03-30",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "a177b5fa5b418c76",
+      "title": "Workshop: Luftakrobatik-Werkstatt für Anfänger von 9-16 Jahren in Ludwigsburg",
+      "date_start": "2027-04-20",
       "source": "labyrinth"
+    },
+    {
+      "id": "f56b7901f2fa1f57",
+      "title": "Schaurig schön",
+      "date_start": "2027-10-31",
+      "source": "schloss"
+    },
+    {
+      "id": "940e05c87f6d8c9c",
+      "title": "Schaurig schön",
+      "date_start": "2027-10-31",
+      "source": "schloss"
+    },
+    {
+      "id": "3dd7dacf2027b66f",
+      "title": "Schaurig schön",
+      "date_start": "2027-10-31",
+      "source": "schloss"
+    },
+    {
+      "id": "6ea58f990f21c6aa",
+      "title": "Schaurig schön",
+      "date_start": "2027-10-31",
+      "source": "schloss"
+    },
+    {
+      "id": "52643889d332c495",
+      "title": "Schaurig schön",
+      "date_start": "2027-10-31",
+      "source": "schloss"
     }
   ]
 }

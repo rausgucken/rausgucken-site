@@ -1,0 +1,72 @@
+<!DOCTYPE html><!--
+  lang="de-DE" — required for Bing, DuckDuckGo, Ecosia language signals (SEO §8)
+  All schema text in German. No x-default until non-German content exists.
+--><html lang="de-DE" id="html-root"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><!-- ── Prevent flash of wrong theme — runs before body paints ───────────── --><script>
+    (function() {
+      try {
+        const s = localStorage.getItem('rg-theme');
+        const d = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (s === 'dark' || (!s && d)) document.getElementById('html-root').classList.add('dark');
+      } catch(e) {}
+    })();
+  </script><!-- ── Core meta ────────────────────────────────────────────────────────── --><title>Meine Events – Gespeicherte Veranstaltungen | rausgucken.de</title><meta name="description" content="Deine gespeicherten Veranstaltungen auf rausgucken.de. Merke Events und erhalte Erinnerungen."><meta name="robots" content="noindex, follow"><!-- ── Canonical + hreflang (SEO §6, §8) ───────────────────────────────── --><link rel="canonical" href="https://www.rausgucken.de/meine-events/"><!-- hreflang: site is German-only. No x-default until non-German content exists. --><link rel="alternate" hreflang="de" href="https://www.rausgucken.de/meine-events/"><!-- ── Atom feed autodiscovery (SEO §21) ────────────────────────────────── --><!-- Feed readers and crawlers discover this automatically. City-scoped only. --><!-- ── Open Graph (SEO §20) ─────────────────────────────────────────────── --><meta property="og:title" content="Meine Events – Gespeicherte Veranstaltungen | rausgucken.de"><meta property="og:description" content="Deine gespeicherten Veranstaltungen auf rausgucken.de. Merke Events und erhalte Erinnerungen."><meta property="og:url" content="https://www.rausgucken.de/meine-events/"><meta property="og:type" content="website"><meta property="og:image" content="https://www.rausgucken.de/og/default.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="de_DE"><meta property="og:site_name" content="rausgucken.de"><!-- Twitter card --><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Meine Events – Gespeicherte Veranstaltungen | rausgucken.de"><meta name="twitter:description" content="Deine gespeicherten Veranstaltungen auf rausgucken.de. Merke Events und erhalte Erinnerungen."><meta name="twitter:image" content="https://www.rausgucken.de/og/default.jpg"><!-- ── Favicon ──────────────────────────────────────────────────────────── --><!-- SVG first: modern browsers (Chrome, Firefox, Edge) use this — scales perfectly --><link rel="icon" type="image/svg+xml" href="/logo.svg"><!-- ICO fallback for legacy browsers (IE, old Safari) --><link rel="icon" type="image/x-icon" href="/favicon.ico"><!-- PNG sizes: 48px+ required by Google Search; 96px for high-DPI --><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png"><link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png"><!-- Apple touch icon (iOS home screen) --><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><!-- PWA manifest (Android home screen + splash screens) --><link rel="manifest" href="/site.webmanifest"><!-- ── Font preload (SEO §23 Core Web Vitals) ───────────────────────────── --><!-- Preload only the two weights actually used above the fold --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><!-- font-display:swap is included in the Google Fonts URL via &display=swap --><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Inter:wght@400;500;600&display=swap"><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"><!-- ── Sitemap reference ────────────────────────────────────────────────── --><!-- Helps crawlers discover the sitemap index without relying only on robots.txt --><!-- ── Structured data ──────────────────────────────────────────────────── --><script defer data-domain="rausgucken.de" src="https://analytics.rausgucken.de/js/script.outbound-links.js"></script><link rel="stylesheet" href="/_assets/Base.BnZ-1H_l.css">
+<link rel="stylesheet" href="/_assets/index@_@astro.BiZj118F.css"></head> <body> <header class="site-header"> <div class="site-header-inner"> <a href="/" class="site-logo"> <img src="/logo.png" alt="rausgucken.de Logo" width="40" height="40"> <span class="site-logo-text">raus<span>gucken</span>.de</span> </a> <div class="site-nav"> <button class="theme-btn" id="theme-toggle" aria-label="Farbschema wechseln: Hell oder Dunkel" title="Hell / Dunkel"> <span id="theme-icon" aria-hidden="true">🌙</span> </button> </div> </div> </header> <main data-pagefind-body>  <nav class="breadcrumb" aria-label="Brotkrumennavigation" data-astro-cid-hfqm2xil> <a href="https://www.rausgucken.de" data-astro-cid-hfqm2xil>rausgucken.de</a> <span aria-hidden="true" data-astro-cid-hfqm2xil> › </span> <span aria-current="page" data-astro-cid-hfqm2xil>Meine Events</span> </nav> <div class="page-header" style="max-width:720px;margin-left:auto;margin-right:auto;" data-astro-cid-hfqm2xil> <h1 data-astro-cid-hfqm2xil>Meine Events</h1> <p class="page-subtitle" data-astro-cid-hfqm2xil> <span id="saved-count-badge" class="count-badge" data-astro-cid-hfqm2xil>0</span>
+gespeicherte Veranstaltungen
+</p> </div>  <div id="notif-banner" class="notif-banner" hidden role="region" aria-label="Erinnerungen aktivieren" data-astro-cid-hfqm2xil> <div class="notif-banner-inner" data-astro-cid-hfqm2xil> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" data-astro-cid-hfqm2xil> <path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9M13.73 21a2 2 0 01-3.46 0" data-astro-cid-hfqm2xil></path> </svg> <div class="notif-banner-text" data-astro-cid-hfqm2xil> <strong data-astro-cid-hfqm2xil>Erinnerungen aktivieren?</strong> <span data-astro-cid-hfqm2xil>Wir erinnern dich am Vorabend deiner gespeicherten Events.</span> </div> <button id="notif-allow-btn" class="empty-cta empty-cta--sm" data-astro-cid-hfqm2xil>Aktivieren</button> <button id="notif-dismiss-btn" class="empty-reset empty-reset--sm" aria-label="Schließen" data-astro-cid-hfqm2xil>Nein danke</button> </div> </div>  <div id="notif-status" class="notif-status" hidden data-astro-cid-hfqm2xil></div>  <div id="empty-state" class="empty-state" hidden data-astro-cid-hfqm2xil> <div class="empty-state-inner" data-astro-cid-hfqm2xil> <p class="empty-headline" data-astro-cid-hfqm2xil>Noch nichts gespeichert</p> <p class="empty-body" data-astro-cid-hfqm2xil>
+Tippe auf <strong data-astro-cid-hfqm2xil>Merken</strong> bei einer Veranstaltung, um sie hier zu speichern
+        und eine Erinnerung zu erhalten.
+</p> <div class="empty-ctas" data-astro-cid-hfqm2xil> <a href="/ludwigsburg/" class="empty-cta" data-astro-cid-hfqm2xil>Veranstaltungen entdecken →</a> </div> </div> </div>  <section id="saved-section" hidden data-astro-cid-hfqm2xil> <h2 class="section-heading" data-astro-cid-hfqm2xil>Gespeicherte Veranstaltungen</h2> <div class="event-list" id="saved-list" aria-live="polite" aria-label="Gespeicherte Veranstaltungen" data-astro-cid-hfqm2xil></div> <div class="clear-row" data-astro-cid-hfqm2xil> <button id="clear-all-btn" class="empty-reset" data-astro-cid-hfqm2xil>Alle löschen</button> </div> </section>  </main> <!-- Footer: SEO §22 internal linking mesh --> <footer class="site-footer"> <div class="footer-legal">
+Alle Angaben ohne Gewähr. Veranstaltungsdaten werden automatisch gesammelt.
+      Bitte prüfen Sie alle Infos auf der jeweiligen Originalseite.
+      &nbsp;·&nbsp;
+<a href="/about/">Über uns</a>
+&nbsp;·&nbsp;
+<a href="/impressum/">Impressum</a>
+&nbsp;·&nbsp;
+<a href="/datenschutz/">Datenschutz</a>
+&nbsp;·&nbsp;
+<a href="/bildnachweis/">Bildnachweis</a> </div> </footer> <script>
+    (function() {
+      const root = document.getElementById('html-root');
+      const btn  = document.getElementById('theme-toggle');
+      const icon = document.getElementById('theme-icon');
+      function isDark() { return root.classList.contains('dark'); }
+      function updateIcon() { icon.textContent = isDark() ? '☀️' : '🌙'; }
+      function toggleTheme() {
+        const dark = !isDark();
+        root.classList.toggle('dark', dark);
+        try { localStorage.setItem('rg-theme', dark ? 'dark' : 'light'); } catch(e) {}
+        updateIcon();
+      }
+      updateIcon();
+      btn.addEventListener('click', toggleTheme);
+      try {
+        window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', e => {
+          if (!localStorage.getItem('rg-theme')) {
+            root.classList.toggle('dark', e.matches);
+            updateIcon();
+          }
+        });
+      } catch(e) {}
+    })();
+  </script> <script>
+    // Register service worker for PWA / offline support
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/sw.js', { scope: '/' })
+          .then(reg => console.log('[SW] registered, scope:', reg.scope))
+          .catch(err => console.warn('[SW] registration failed:', err));
+      });
+    }
+  </script> </body> </html>  <script type="module">const m="rg-saved",l="rg-notif-dismissed";function c(){try{return JSON.parse(localStorage.getItem(m)||"[]")}catch{return[]}}function f(t){try{localStorage.setItem(m,JSON.stringify(t))}catch{}}function g(t){const n=new Date(t+"T12:00:00");return{day:n.getDate(),month:n.toLocaleDateString("de-DE",{month:"short"}),weekday:n.toLocaleDateString("de-DE",{weekday:"short"}),full:n.toLocaleDateString("de-DE",{day:"numeric",month:"long"}),isPast:n<new Date(new Date().setHours(0,0,0,0))}}function i(){const t=c(),n=document.getElementById("saved-list"),s=document.getElementById("saved-section"),h=document.getElementById("empty-state"),v=document.getElementById("saved-count-badge");if(v.textContent=String(t.length),s.hidden=t.length===0,h.hidden=t.length>0,t.length===0){n.innerHTML="";return}const y=[...t].sort((e,a)=>!e.date_start&&!a.date_start?0:e.date_start?a.date_start?e.date_start.localeCompare(a.date_start):-1:1);n.innerHTML=y.map(e=>{let a;if(e.date_start){const d=g(e.date_start);a=`<div class="saved-card-date${d.isPast?" is-past":""}">${d.day}<span class="date-month-label">${d.month}</span></div>`}else a='<div class="saved-card-date no-date">∞</div>';const r=e.date_start?(()=>{const d=g(e.date_start);return`${d.weekday}, ${d.full}`})():"Regelmäßig",E=e.title.replace(/"/g,"&quot;");return`<div class="saved-card" data-slug="${e.slug}">
+        ${a}
+        <div class="saved-card-body">
+          <a class="saved-card-title" href="${e.url||"#"}">${e.title}</a>
+          <div class="saved-card-meta">${r}</div>
+        </div>
+        <button class="saved-card-remove" data-slug="${e.slug}" aria-label="Merken aufheben: ${E}" title="Entfernen">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>`}).join(""),n.querySelectorAll(".saved-card-remove").forEach(e=>{e.addEventListener("click",()=>{const a=e.dataset.slug;f(c().filter(r=>r.slug!==a)),window.dispatchEvent(new CustomEvent("rg:saved-changed",{detail:{slug:a,saved:!1}})),i(),u()})})}function u(){const t=document.getElementById("notif-banner"),n=localStorage.getItem(l),s=typeof Notification<"u"&&Notification.permission==="granted";t.hidden=!!n||c().length===0||s}function o(t,n=!1){const s=document.getElementById("notif-status");s.textContent=t,s.className="notif-status"+(n?" notif-status--error":""),s.hidden=!1}i();u();document.getElementById("clear-all-btn").addEventListener("click",()=>{confirm("Alle gespeicherten Events löschen?")&&(f([]),i(),document.getElementById("notif-banner").hidden=!0)});document.getElementById("notif-allow-btn").addEventListener("click",async()=>{if(!("Notification"in window)){o("Dein Browser unterstützt keine Benachrichtigungen.",!0);return}const t=await Notification.requestPermission();document.getElementById("notif-banner").hidden=!0,localStorage.setItem(l,"1"),t==="granted"?o("✅ Erinnerungen aktiviert! Du wirst am Vorabend deiner gespeicherten Events benachrichtigt."):o("Benachrichtigungen nicht erlaubt. Du kannst sie jederzeit in den Browser-Einstellungen aktivieren.",!0)});document.getElementById("notif-dismiss-btn").addEventListener("click",()=>{document.getElementById("notif-banner").hidden=!0,localStorage.setItem(l,"1")});window.addEventListener("rg:saved-changed",()=>{i(),u()});</script>
