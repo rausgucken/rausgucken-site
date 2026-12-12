@@ -1,7 +1,7 @@
 {
   "subset": "next-week",
-  "generated_at": "2026-12-12T12:41:13.852733+01:00",
-  "event_count": 41,
+  "generated_at": "2026-12-12T22:07:41.278794+01:00",
+  "event_count": 56,
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
   "events": [
     {
@@ -32,7 +32,7 @@
         5,
         6
       ],
-      "scraped_at": "2026-12-12T11:21:29.260789+01:00",
+      "scraped_at": "2026-12-12T21:45:00.587413+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -42,33 +42,35 @@
       "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/studierende-der-abk-stuttgart-2026-12-12-kuns"
     },
     {
-      "id": "fbb771a3831880e5",
+      "id": "94131f5064f26a0e",
       "title": "Pettersson kriegt Weihnachtsbesuch [ausgebucht]",
       "date_start": "2026-12-14",
       "date_end": null,
       "time": "09:30",
-      "description": "Im Kunstzentrum Karlskaserne wird die bekannte Geschichte von Pettersson und Findus lebendig: Der Kater Findus bereitet sich auf den Weihnachtsbesuch vor, und Pettersson ist ganz in seinem Element. Die Veranstaltung ist bereits ausgebucht.",
+      "description": "Die Theaterproduktion erzählt die Geschichte von Pettersson und seinem Kater Findus, die an Weihnachten Besuch bekommen. Die Inszenierung richtet sich an Familien mit Kindern und verbindet Spiel mit liebevoll gestalteter Ausstattung im Kunstzentrum Karlskaserne.",
       "location": "Kunstzentrum Karlskaserne",
-      "price": null,
-      "age_min": null,
+      "price": "6€",
+      "age_min": 5,
       "age_max": null,
-      "tags": [],
-      "link": "http://www.jungebuehne.ludwigsburg.de",
-      "original_url": "http://www.jungebuehne.ludwigsburg.de",
-      "source": "ludwigsburg_stadt",
+      "tags": [
+        "Familie"
+      ],
+      "link": "https://karlskaserne.ludwigsburg.de/site/Ludwigsburg-Karlskaserne-2025/node/23666757/zmdetail_523255855184/PetterssonkriegtWeihnachtsbesuchausgebucht.html",
+      "original_url": "https://karlskaserne.ludwigsburg.de/site/Ludwigsburg-Karlskaserne-2025/node/23666757/zmdetail_523255855184/PetterssonkriegtWeihnachtsbesuchausgebucht.html",
+      "source": "karlskaserne_veranstaltungen",
       "city": "ludwigsburg",
-      "slug": "pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-14-ludw-0930",
+      "slug": "pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-14-karl-1",
       "weekdays": [
         1
       ],
-      "scraped_at": "2026-12-12T11:28:41.103973+01:00",
+      "scraped_at": "2026-12-12T21:41:51.544662+01:00",
       "extraction_confidence": 1.0,
-      "is_new": false,
+      "is_new": true,
       "is_booked_out": false,
       "sponsored": false,
       "editorial_tip": null,
-      "source_label": "Stadt Ludwigsburg",
-      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-14-ludw-0930"
+      "source_label": "Kunstzentrum Karlskaserne",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-14-karl-1"
     },
     {
       "id": "ead0ffc462fcc2e7",
@@ -93,7 +95,7 @@
       "weekdays": [
         1
       ],
-      "scraped_at": "2026-12-12T11:28:41.103485+01:00",
+      "scraped_at": "2026-12-12T21:51:32.112078+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -103,33 +105,36 @@
       "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/wichtel-stube-2026-12-14-ludw"
     },
     {
-      "id": "2765ff39de012b94",
+      "id": "302ea16aadac318f",
       "title": "Pettersson kriegt Weihnachtsbesuch [ausgebucht]",
       "date_start": "2026-12-14",
       "date_end": null,
       "time": "11:00",
-      "description": "Im Kunstzentrum Karlskaserne wird die bekannte Geschichte von Pettersson und Findus lebendig: Der Kater Findus bereitet sich auf den Weihnachtsbesuch vor, und Pettersson ist ganz in seinem Element. Die Veranstaltung ist bereits ausgebucht.",
+      "description": "Im Kunstzentrum Karlskaserne wird die bekannte Geschichte um Pettersson und seinen Kater Findus als Theaterstück für Familien umgesetzt. Die Handlung dreht sich um einen Weihnachtsbesuch und richtet sich an Kinder ab fünf Jahren sowie ihre Begleitung.",
       "location": "Kunstzentrum Karlskaserne",
-      "price": null,
-      "age_min": null,
+      "price": "6€",
+      "age_min": 5,
       "age_max": null,
-      "tags": [],
-      "link": "http://www.jungebuehne.ludwigsburg.de",
-      "original_url": "http://www.jungebuehne.ludwigsburg.de",
-      "source": "ludwigsburg_stadt",
+      "tags": [
+        "Kinder",
+        "Familie"
+      ],
+      "link": "https://karlskaserne.ludwigsburg.de/site/Ludwigsburg-Karlskaserne-2025/node/23666757/zmdetail_523257938552/PetterssonkriegtWeihnachtsbesuchausgebucht.html",
+      "original_url": "https://karlskaserne.ludwigsburg.de/site/Ludwigsburg-Karlskaserne-2025/node/23666757/zmdetail_523257938552/PetterssonkriegtWeihnachtsbesuchausgebucht.html",
+      "source": "karlskaserne_veranstaltungen",
       "city": "ludwigsburg",
-      "slug": "pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-14-ludw",
+      "slug": "pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-14-karl",
       "weekdays": [
         1
       ],
-      "scraped_at": "2026-12-12T11:28:41.103583+01:00",
+      "scraped_at": "2026-12-12T21:41:49.734245+01:00",
       "extraction_confidence": 1.0,
-      "is_new": false,
+      "is_new": true,
       "is_booked_out": false,
       "sponsored": false,
       "editorial_tip": null,
-      "source_label": "Stadt Ludwigsburg",
-      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-14-ludw"
+      "source_label": "Kunstzentrum Karlskaserne",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-14-karl"
     },
     {
       "id": "0bf1e6f3d1cba08c",
@@ -153,7 +158,7 @@
       "weekdays": [
         1
       ],
-      "scraped_at": "2026-12-12T11:28:41.103884+01:00",
+      "scraped_at": "2026-12-12T21:51:32.112456+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -163,33 +168,68 @@
       "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/kostuemfuehrung-gouvernante-caterina-2026-12-14-ludw"
     },
     {
-      "id": "e4401d9a56b1b922",
+      "id": "e6e4de34fc12038c",
+      "title": "Pettersson kriegt Weihnachtsbesuch [ausgebucht]",
+      "date_start": "2026-12-15",
+      "date_end": null,
+      "time": "09:30",
+      "description": "Im Theaterstück begleiten Kinder ab fünf Jahren den kauzigen Pettersson und seinen Kater Findus durch eine winterliche Vorweihnachtszeit. Die Geschichte rund um Besuch, Vorbereitungen und kleine Missgeschicke lädt zum gemeinsamen Mitfiebern ein.",
+      "location": "Kunstzentrum Karlskaserne",
+      "price": "6€",
+      "age_min": 5,
+      "age_max": null,
+      "tags": [
+        "Kinder",
+        "Familie"
+      ],
+      "link": "https://karlskaserne.ludwigsburg.de/site/Ludwigsburg-Karlskaserne-2025/node/23666757/zmdetail_523255855182/PetterssonkriegtWeihnachtsbesuchausgebucht.html",
+      "original_url": "https://karlskaserne.ludwigsburg.de/site/Ludwigsburg-Karlskaserne-2025/node/23666757/zmdetail_523255855182/PetterssonkriegtWeihnachtsbesuchausgebucht.html",
+      "source": "karlskaserne_veranstaltungen",
+      "city": "ludwigsburg",
+      "slug": "pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-15-karl-1",
+      "weekdays": [
+        2
+      ],
+      "scraped_at": "2026-12-12T21:41:54.246222+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Kunstzentrum Karlskaserne",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-15-karl-1"
+    },
+    {
+      "id": "ac6515abc43a8202",
       "title": "Pettersson kriegt Weihnachtsbesuch [ausgebucht]",
       "date_start": "2026-12-15",
       "date_end": null,
       "time": "11:00",
-      "description": "Im Kunstzentrum Karlskaserne wird die beliebte Geschichte von Pettersson und Findus als Bühnenerzählung nacherzählt, die den Weihnachtsbesuch des Katers und seines Freundes in den Mittelpunkt stellt. Die Veranstaltung ist derzeit ausgebucht.",
+      "description": "Die Theaterproduktion greift die bekannte Geschichte von Pettersson und Findus auf, bei der sich der alte Mann und sein Kater auf die Weihnachtszeit vorbereiten. Ein Theaterstück für Kinder, das vorweihnachtliche Stimmung mit einfallsreichen Szenen verbindet.",
       "location": "Kunstzentrum Karlskaserne",
-      "price": null,
-      "age_min": null,
+      "price": "6€",
+      "age_min": 5,
       "age_max": null,
-      "tags": [],
-      "link": "http://www.jungebuehne.ludwigsburg.de",
-      "original_url": "http://www.jungebuehne.ludwigsburg.de",
-      "source": "ludwigsburg_stadt",
+      "tags": [
+        "Kinder",
+        "Familie"
+      ],
+      "link": "https://karlskaserne.ludwigsburg.de/site/Ludwigsburg-Karlskaserne-2025/node/23666757/zmdetail_523255855181/PetterssonkriegtWeihnachtsbesuchausgebucht.html",
+      "original_url": "https://karlskaserne.ludwigsburg.de/site/Ludwigsburg-Karlskaserne-2025/node/23666757/zmdetail_523255855181/PetterssonkriegtWeihnachtsbesuchausgebucht.html",
+      "source": "karlskaserne_veranstaltungen",
       "city": "ludwigsburg",
-      "slug": "pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-15-ludw",
+      "slug": "pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-15-karl",
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:28:41.104065+01:00",
+      "scraped_at": "2026-12-12T21:41:52.923255+01:00",
       "extraction_confidence": 1.0,
-      "is_new": false,
+      "is_new": true,
       "is_booked_out": false,
       "sponsored": false,
       "editorial_tip": null,
-      "source_label": "Stadt Ludwigsburg",
-      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-15-ludw"
+      "source_label": "Kunstzentrum Karlskaserne",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-15-karl"
     },
     {
       "id": "53720f2ccf1befdc",
@@ -211,7 +251,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:28:41.104197+01:00",
+      "scraped_at": "2026-12-12T21:51:32.112941+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -242,7 +282,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:22:08.661826+01:00",
+      "scraped_at": "2026-12-12T21:45:39.861421+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -275,7 +315,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:22:17.867311+01:00",
+      "scraped_at": "2026-12-12T21:45:48.817860+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -306,7 +346,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:22:16.314383+01:00",
+      "scraped_at": "2026-12-12T21:45:47.288583+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -337,7 +377,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:28:41.104603+01:00",
+      "scraped_at": "2026-12-12T21:51:32.113358+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -366,7 +406,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:28:41.104707+01:00",
+      "scraped_at": "2026-12-12T21:51:32.113463+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -374,6 +414,35 @@
       "editorial_tip": null,
       "source_label": "Stadt Ludwigsburg",
       "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/aktiv-im-mik-qigong-im-museumsfoyer-2026-12-15-ludw"
+    },
+    {
+      "id": "712623bc24124a9c",
+      "title": "Aktiv im MIK: Qigong im Museumsfoyer",
+      "date_start": "2026-12-15",
+      "date_end": null,
+      "time": "17:00–18:00",
+      "description": "Bei diesem Qigong-Angebot im Foyer des Ludwigsburg Museums im MIK stehen langsame, fließende Bewegungsabläufe und bewusste Atmung im Mittelpunkt. Die Übungen eignen sich für Interessierte, die ohne Vorkenntnisse einsteigen möchten, und sind Teil der Reihe „Aktiv im MIK“.",
+      "location": "Museum im MIK",
+      "price": null,
+      "age_min": null,
+      "age_max": null,
+      "tags": [],
+      "link": "https://ludwigsburgmuseum.ludwigsburg.de/site/Ludwigsburg-Museum-2025/node/23792569/zmdetail/index.html?nodeID=523251806690",
+      "original_url": "https://ludwigsburgmuseum.ludwigsburg.de/site/Ludwigsburg-Museum-2025/node/23792569/zmdetail/index.html?nodeID=523251806690",
+      "source": "museum",
+      "city": "ludwigsburg",
+      "slug": "aktiv-im-mik-qigong-im-museumsfoyer-2026-12-15-muse",
+      "weekdays": [
+        2
+      ],
+      "scraped_at": "2026-12-12T21:39:55.136105+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Stadtmuseum im MIK",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/aktiv-im-mik-qigong-im-museumsfoyer-2026-12-15-muse"
     },
     {
       "id": "0a8a9105248f55ec",
@@ -395,7 +464,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:28:41.105030+01:00",
+      "scraped_at": "2026-12-12T21:51:32.113793+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -424,7 +493,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:28:41.104874+01:00",
+      "scraped_at": "2026-12-12T21:51:32.113628+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -453,7 +522,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:28:41.105290+01:00",
+      "scraped_at": "2026-12-12T21:51:32.114059+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -461,6 +530,33 @@
       "editorial_tip": null,
       "source_label": "Stadt Ludwigsburg",
       "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/ludwigsburger-vaetergruppe-2026-12-15-ludw"
+    },
+    {
+      "id": "b59b0292384ca755",
+      "title": "VIVALDI - Die vier Jahreszeiten",
+      "date_start": "2026-12-15",
+      "date_end": null,
+      "time": "20:00",
+      "description": "Das Ensemble interpretiert Antonio Vivaldis berühmten Zyklus „Die vier Jahreszeiten“, der Frühling, Sommer, Herbst und Winter in vier Violinkonzerten musikalisch darstellt. Der Konzertabend bietet einen Einblick in eines der bekanntesten Werke des Barock.",
+      "location": "Musikhalle Ludwigsburg",
+      "price": null,
+      "age_min": null,
+      "age_max": null,
+      "tags": [],
+      "link": "https://musikhalle.ludwigsburg.de/site/Ludwigsburg-Musikhalle/node/23250391/zmdetail_523253530364/index.html",
+      "original_url": "https://musikhalle.ludwigsburg.de/site/Ludwigsburg-Musikhalle/node/23250391/zmdetail_523253530364/index.html",
+      "source": "musikhalle_lb",
+      "city": "ludwigsburg",
+      "slug": "vivaldi---die-vier-jahreszeiten-15122026-musi",
+      "weekdays": [],
+      "scraped_at": "2026-12-12T21:51:33.791789+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Musikhalle Ludwigsburg",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/vivaldi---die-vier-jahreszeiten-15122026-musi"
     },
     {
       "id": "f566458cd9653d26",
@@ -482,7 +578,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:28:41.104332+01:00",
+      "scraped_at": "2026-12-12T21:51:32.113088+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -490,6 +586,38 @@
       "editorial_tip": null,
       "source_label": "Stadt Ludwigsburg",
       "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/digitale-hilfe-im-mehrgenerationenhaus-2026-12-15-ludw"
+    },
+    {
+      "id": "eb7460708f0a1857",
+      "title": "Pettersson kriegt Weihnachtsbesuch [ausgebucht]",
+      "date_start": "2026-12-16",
+      "date_end": null,
+      "time": "09:30",
+      "description": "Das Theaterstück begleitet den Bauern Pettersson und seinen Kater Findus, die sich auf einen unerwarteten Besuch zum Fest vorbereiten. Missgeschicke, Vorfreude und die gemeinsame Suche nach der richtigen Feierstimmung prägen die Handlung.",
+      "location": "Kunstzentrum Karlskaserne",
+      "price": "6€",
+      "age_min": 5,
+      "age_max": null,
+      "tags": [
+        "Fest",
+        "Familie"
+      ],
+      "link": "https://karlskaserne.ludwigsburg.de/site/Ludwigsburg-Karlskaserne-2025/node/23666757/zmdetail_523255855180/PetterssonkriegtWeihnachtsbesuchausgebucht.html",
+      "original_url": "https://karlskaserne.ludwigsburg.de/site/Ludwigsburg-Karlskaserne-2025/node/23666757/zmdetail_523255855180/PetterssonkriegtWeihnachtsbesuchausgebucht.html",
+      "source": "karlskaserne_veranstaltungen",
+      "city": "ludwigsburg",
+      "slug": "pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-16-karl-1",
+      "weekdays": [
+        3
+      ],
+      "scraped_at": "2026-12-12T21:41:57.134226+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Kunstzentrum Karlskaserne",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-16-karl-1"
     },
     {
       "id": "c19b02ed4f6465fa",
@@ -511,7 +639,7 @@
       "weekdays": [
         3
       ],
-      "scraped_at": "2026-12-12T11:22:08.661956+01:00",
+      "scraped_at": "2026-12-12T21:45:39.861547+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -519,6 +647,37 @@
       "editorial_tip": null,
       "source_label": "Stadtbibliothek Ludwigsburg",
       "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/internationale-geschichteninsel---japanisch-am-vormittag-2026-12-16-stab"
+    },
+    {
+      "id": "8d4ecd8ddf1098a9",
+      "title": "Pettersson kriegt Weihnachtsbesuch [ausgebucht]",
+      "date_start": "2026-12-16",
+      "date_end": null,
+      "time": "11:00",
+      "description": "Das Theaterstück begleitet den Kater Pettersson und seinen Freund Findus durch eine Weihnachtsgeschichte voller Besuch und Vorbereitungen. Die Figuren aus Sven Nordqvists bekannten Kinderbüchern werden auf der Bühne lebendig. Im Mittelpunkt stehen Freundschaft und die gemeinsame Adventszeit.",
+      "location": "Kunstzentrum Karlskaserne",
+      "price": "6€",
+      "age_min": 5,
+      "age_max": null,
+      "tags": [
+        "Familie"
+      ],
+      "link": "https://karlskaserne.ludwigsburg.de/site/Ludwigsburg-Karlskaserne-2025/node/23666757/zmdetail_523255855179/PetterssonkriegtWeihnachtsbesuchausgebucht.html",
+      "original_url": "https://karlskaserne.ludwigsburg.de/site/Ludwigsburg-Karlskaserne-2025/node/23666757/zmdetail_523255855179/PetterssonkriegtWeihnachtsbesuchausgebucht.html",
+      "source": "karlskaserne_veranstaltungen",
+      "city": "ludwigsburg",
+      "slug": "pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-16-karl",
+      "weekdays": [
+        3
+      ],
+      "scraped_at": "2026-12-12T21:41:55.693237+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Kunstzentrum Karlskaserne",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-16-karl"
     },
     {
       "id": "d5283db153f1e6a2",
@@ -542,7 +701,7 @@
       "weekdays": [
         3
       ],
-      "scraped_at": "2026-12-12T11:22:08.662085+01:00",
+      "scraped_at": "2026-12-12T21:45:39.861666+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -573,7 +732,7 @@
       "weekdays": [
         3
       ],
-      "scraped_at": "2026-12-12T11:22:13.235114+01:00",
+      "scraped_at": "2026-12-12T21:45:44.605523+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -604,7 +763,7 @@
       "weekdays": [
         3
       ],
-      "scraped_at": "2026-12-12T11:22:13.235252+01:00",
+      "scraped_at": "2026-12-12T21:45:44.605685+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -612,6 +771,35 @@
       "editorial_tip": null,
       "source_label": "Stadtbibliothek Ludwigsburg",
       "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/sprechtreff-deutsch-2026-12-16-stab"
+    },
+    {
+      "id": "34aab22fdd1669e2",
+      "title": "Der Nussknacker",
+      "date_start": "2026-12-16",
+      "date_end": null,
+      "time": "19:00- 21:00",
+      "description": "Der Nussknacker gehört zu den bekanntesten Märchenstoffen und geht auf eine Erzählung von E.T.A. Hoffmann zurück. Im Mittelpunkt stehen Clara und ihr verzauberter Nussknacker, der sie in eine Traumwelt aus Schnee und Süßigkeiten führt.",
+      "location": "Forum am Schlosspark, Theatersaal",
+      "price": null,
+      "age_min": null,
+      "age_max": null,
+      "tags": [],
+      "link": "https://forum.ludwigsburg.de/site/Ludwigsburg-Forum-2024/node/23055517/zmdetail_523256998150/index.html",
+      "original_url": "https://forum.ludwigsburg.de/site/Ludwigsburg-Forum-2024/node/23055517/zmdetail_523256998150/index.html",
+      "source": "forum_schlosspark",
+      "city": "ludwigsburg",
+      "slug": "der-nussknacker-2026-12-16-foru",
+      "weekdays": [
+        3
+      ],
+      "scraped_at": "2026-12-12T21:51:04.784330+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Forum am Schlosspark Ludwigsburg",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/der-nussknacker-2026-12-16-foru"
     },
     {
       "id": "14681535d81ddd82",
@@ -633,7 +821,7 @@
       "weekdays": [
         3
       ],
-      "scraped_at": "2026-12-12T11:28:28.799464+01:00",
+      "scraped_at": "2026-12-12T21:51:20.446423+01:00",
       "extraction_confidence": 0.65,
       "is_new": false,
       "is_booked_out": false,
@@ -662,7 +850,7 @@
       "weekdays": [
         3
       ],
-      "scraped_at": "2026-12-12T11:28:29.259495+01:00",
+      "scraped_at": "2026-12-12T21:51:22.197720+01:00",
       "extraction_confidence": 0.65,
       "is_new": false,
       "is_booked_out": false,
@@ -695,7 +883,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:22:06.799776+01:00",
+      "scraped_at": "2026-12-12T21:45:38.001764+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -726,7 +914,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:22:08.662327+01:00",
+      "scraped_at": "2026-12-12T21:45:39.861910+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -758,7 +946,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:22:08.662469+01:00",
+      "scraped_at": "2026-12-12T21:45:39.862037+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -789,7 +977,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:22:08.662587+01:00",
+      "scraped_at": "2026-12-12T21:45:39.862156+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -818,7 +1006,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:22:08.662710+01:00",
+      "scraped_at": "2026-12-12T21:45:39.862281+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -826,6 +1014,35 @@
       "editorial_tip": null,
       "source_label": "Stadtbibliothek Ludwigsburg",
       "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/internationale-geschichteninsel---franzoesisch-2026-12-18-stab"
+    },
+    {
+      "id": "212b0d12d88f3130",
+      "title": "Candlelight: Weihnachtsklassiker",
+      "date_start": "2026-12-18",
+      "date_end": null,
+      "time": "16:30 - 17:30",
+      "description": "Bei diesem Candlelight-Konzert erklingen bekannte Weihnachtsklassiker in der stimmungsvollen Atmosphäre einer Kerzenbeleuchtung. Das Programm lädt dazu ein, die festliche Zeit musikalisch ausklingen zu lassen.",
+      "location": "Musikhalle Ludwigsburg",
+      "price": null,
+      "age_min": null,
+      "age_max": null,
+      "tags": [
+        "Musik"
+      ],
+      "link": "https://musikhalle.ludwigsburg.de/site/Ludwigsburg-Musikhalle/node/23250391/zmdetail_523257347951/index.html",
+      "original_url": "https://musikhalle.ludwigsburg.de/site/Ludwigsburg-Musikhalle/node/23250391/zmdetail_523257347951/index.html",
+      "source": "musikhalle_lb",
+      "city": "ludwigsburg",
+      "slug": "candlelight-weihnachtsklassiker-18122026-musi",
+      "weekdays": [],
+      "scraped_at": "2026-12-12T21:51:33.792069+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Musikhalle Ludwigsburg",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/candlelight-weihnachtsklassiker-18122026-musi"
     },
     {
       "id": "b890cd4cc912d742",
@@ -850,7 +1067,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:22:08.662828+01:00",
+      "scraped_at": "2026-12-12T21:45:39.862415+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -879,7 +1096,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:20:56.091882+01:00",
+      "scraped_at": "2026-12-12T21:40:15.533288+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -912,7 +1129,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:20:57.435625+01:00",
+      "scraped_at": "2026-12-12T21:40:16.954128+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -920,6 +1137,35 @@
       "editorial_tip": null,
       "source_label": "Residenzschloss Ludwigsburg",
       "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/nachts-im-schloss-2026-12-18-schl"
+    },
+    {
+      "id": "70cb5f5b31e4b404",
+      "title": "Candlelight: Weihnachtsklassiker",
+      "date_start": "2026-12-18",
+      "date_end": null,
+      "time": "18:30 - 19:30",
+      "description": "Bei diesem Candlelight-Konzert erklingen bekannte Weihnachtsklassiker in der stimmungsvollen Atmosphäre von Kerzenlicht. Das Programm lädt dazu ein, die festliche Zeit musikalisch ausklingen zu lassen.",
+      "location": "Musikhalle Ludwigsburg",
+      "price": null,
+      "age_min": null,
+      "age_max": null,
+      "tags": [
+        "Musik"
+      ],
+      "link": "https://musikhalle.ludwigsburg.de/site/Ludwigsburg-Musikhalle/node/23250391/zmdetail_523256682107/index.html",
+      "original_url": "https://musikhalle.ludwigsburg.de/site/Ludwigsburg-Musikhalle/node/23250391/zmdetail_523256682107/index.html",
+      "source": "musikhalle_lb",
+      "city": "ludwigsburg",
+      "slug": "candlelight-weihnachtsklassiker-18122026-musi-1",
+      "weekdays": [],
+      "scraped_at": "2026-12-12T21:51:33.792333+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Musikhalle Ludwigsburg",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/candlelight-weihnachtsklassiker-18122026-musi-1"
     },
     {
       "id": "fc51076473883fb5",
@@ -945,7 +1191,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:20:59.210876+01:00",
+      "scraped_at": "2026-12-12T21:40:18.826969+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -953,6 +1199,62 @@
       "editorial_tip": null,
       "source_label": "Residenzschloss Ludwigsburg",
       "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/nachts-im-schloss-2026-12-18-schl-1"
+    },
+    {
+      "id": "d78f5f3afe81c887",
+      "title": "Lorenzo Petrocca Quartet",
+      "date_start": "2026-12-18",
+      "date_end": null,
+      "time": "20:30",
+      "description": "Das Lorenzo Petrocca Quartet tritt mit eigenen Kompositionen auf, die Jazz mit Einflüssen aus anderen Musikrichtungen verbinden. Die Besetzung um den Bandleader Lorenzo Petrocca steht für ein konzentriertes, dialogorientiertes Zusammenspiel.",
+      "location": "Podium, Musikhalle Ludwigsburg",
+      "price": null,
+      "age_min": null,
+      "age_max": null,
+      "tags": [],
+      "link": "https://musikhalle.ludwigsburg.de/site/Ludwigsburg-Musikhalle/node/23250391/zmdetail_523254404800/index.html",
+      "original_url": "https://musikhalle.ludwigsburg.de/site/Ludwigsburg-Musikhalle/node/23250391/zmdetail_523254404800/index.html",
+      "source": "musikhalle_lb",
+      "city": "ludwigsburg",
+      "slug": "lorenzo-petrocca-quartet-18122026-musi",
+      "weekdays": [],
+      "scraped_at": "2026-12-12T21:51:33.792705+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Musikhalle Ludwigsburg",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/lorenzo-petrocca-quartet-18122026-musi"
+    },
+    {
+      "id": "dbcbef071d630034",
+      "title": "Candlelight: Weihnachtsklassiker",
+      "date_start": "2026-12-18",
+      "date_end": null,
+      "time": "20:30 - 21:30",
+      "description": "Bei diesem Candlelight-Konzert erklingen bekannte Weihnachtslieder in der stimmungsvollen Atmosphäre von Kerzenlicht. Das Programm bietet festliche Klassiker zum Mitsingen und Genießen für die Vorweihnachtszeit.",
+      "location": "Musikhalle Ludwigsburg",
+      "price": null,
+      "age_min": null,
+      "age_max": null,
+      "tags": [
+        "Musik"
+      ],
+      "link": "https://musikhalle.ludwigsburg.de/site/Ludwigsburg-Musikhalle/node/23250391/zmdetail_523256682108/index.html",
+      "original_url": "https://musikhalle.ludwigsburg.de/site/Ludwigsburg-Musikhalle/node/23250391/zmdetail_523256682108/index.html",
+      "source": "musikhalle_lb",
+      "city": "ludwigsburg",
+      "slug": "candlelight-weihnachtsklassiker-18122026-musi-2",
+      "weekdays": [],
+      "scraped_at": "2026-12-12T21:51:33.792965+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Musikhalle Ludwigsburg",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/candlelight-weihnachtsklassiker-18122026-musi-2"
     },
     {
       "id": "366ab7b5f0f5320c",
@@ -974,7 +1276,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:22:19.341540+01:00",
+      "scraped_at": "2026-12-12T21:45:50.123896+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -1005,7 +1307,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:21:02.760522+01:00",
+      "scraped_at": "2026-12-12T21:40:22.098793+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -1037,7 +1339,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:22:08.662938+01:00",
+      "scraped_at": "2026-12-12T21:45:39.862531+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -1066,7 +1368,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:28:28.316751+01:00",
+      "scraped_at": "2026-12-12T21:51:18.649253+01:00",
       "extraction_confidence": 0.6,
       "is_new": false,
       "is_booked_out": false,
@@ -1097,7 +1399,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:21:04.170617+01:00",
+      "scraped_at": "2026-12-12T21:40:23.436828+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -1105,6 +1407,66 @@
       "editorial_tip": null,
       "source_label": "Residenzschloss Ludwigsburg",
       "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/etikette-und-intrigen-2026-12-19-schl"
+    },
+    {
+      "id": "78bcdfdbad0caca8",
+      "title": "Die rote Zora",
+      "date_start": "2026-12-19",
+      "date_end": null,
+      "time": "16:00",
+      "description": "Die rote Zora ist eine Theaterinszenierung, die auf dem gleichnamigen Kinderbuch von Kurt Held basiert. Im Mittelpunkt stehen die mutige Anführerin einer Straßenbande und ihre Abenteuer in einer Welt voller Gefahren und Freundschaft.",
+      "location": "Kunstzentrum Karlskaserne",
+      "price": null,
+      "age_min": null,
+      "age_max": null,
+      "tags": [],
+      "link": "https://karlskaserne.ludwigsburg.de/site/Ludwigsburg-Karlskaserne-2025/node/23666757/zmdetail_523256591252/DieroteZora.html",
+      "original_url": "https://karlskaserne.ludwigsburg.de/site/Ludwigsburg-Karlskaserne-2025/node/23666757/zmdetail_523256591252/DieroteZora.html",
+      "source": "karlskaserne_veranstaltungen",
+      "city": "ludwigsburg",
+      "slug": "die-rote-zora-2026-12-19-karl",
+      "weekdays": [
+        6
+      ],
+      "scraped_at": "2026-12-12T21:41:58.479812+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Kunstzentrum Karlskaserne",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/die-rote-zora-2026-12-19-karl"
+    },
+    {
+      "id": "557bad33dd004968",
+      "title": "WEIHNACHTEN MIT MOZART – GAECHINGER CANTOREY",
+      "date_start": "2026-12-19",
+      "date_end": null,
+      "time": "19",
+      "description": "Die Gächinger Cantorey, ein auf Chor- und Barockmusik spezialisiertes Ensemble, widmet sich in diesem Konzert weihnachtlichen Werken aus dem Umfeld Wolfgang Amadeus Mozarts. Die Verbindung von festlicher Chormusik und klassischer Wiener Tradition macht den Abend zu einem besinnlichen Hörerlebnis.",
+      "location": "Forum am Schlosspark",
+      "price": null,
+      "age_min": null,
+      "age_max": null,
+      "tags": [
+        "Musik"
+      ],
+      "link": "https://forum.ludwigsburg.de/site/Ludwigsburg-Forum-2024/node/23055517/zmdetail_523255343279/index.html",
+      "original_url": "https://forum.ludwigsburg.de/site/Ludwigsburg-Forum-2024/node/23055517/zmdetail_523255343279/index.html",
+      "source": "forum_schlosspark",
+      "city": "ludwigsburg",
+      "slug": "weihnachten-mit-mozart-gaechinger-cantorey-2026-12-19-foru",
+      "weekdays": [
+        6
+      ],
+      "scraped_at": "2026-12-12T21:51:04.784727+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Forum am Schlosspark Ludwigsburg",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/weihnachten-mit-mozart-gaechinger-cantorey-2026-12-19-foru"
     },
     {
       "id": "d0f91dc233070913",
@@ -1128,7 +1490,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:21:05.660193+01:00",
+      "scraped_at": "2026-12-12T21:40:24.804987+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -1136,6 +1498,35 @@
       "editorial_tip": null,
       "source_label": "Residenzschloss Ludwigsburg",
       "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/schaurig-schoen-2026-12-19-schl"
+    },
+    {
+      "id": "97756fa7882f3f1f",
+      "title": "Biyon Kattilathu",
+      "date_start": "2026-12-19",
+      "date_end": null,
+      "time": "20",
+      "description": "Biyon Kattilathu tritt als Künstler oder Referent auf. Zum Format und Programm der Veranstaltung liegen keine weiteren Angaben vor.\n\n*Hinweis: Für eine aussagekräftige Beschreibung fehlen Angaben wie Kategorie, Format und Inhalt. Bitte ergänze die Beschreibung oder die Tags, dann formuliere ich den Text neu.*",
+      "location": "Forum am Schlosspark, Bürgersaal",
+      "price": null,
+      "age_min": null,
+      "age_max": null,
+      "tags": [],
+      "link": "https://forum.ludwigsburg.de/site/Ludwigsburg-Forum-2024/node/23055517/zmdetail_523255393651/index.html",
+      "original_url": "https://forum.ludwigsburg.de/site/Ludwigsburg-Forum-2024/node/23055517/zmdetail_523255393651/index.html",
+      "source": "forum_schlosspark",
+      "city": "ludwigsburg",
+      "slug": "biyon-kattilathu-2026-12-19-foru",
+      "weekdays": [
+        6
+      ],
+      "scraped_at": "2026-12-12T21:51:04.784917+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Forum am Schlosspark Ludwigsburg",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/biyon-kattilathu-2026-12-19-foru"
     },
     {
       "id": "eed6bc16185af3b4",
@@ -1159,7 +1550,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:21:06.983902+01:00",
+      "scraped_at": "2026-12-12T21:40:26.134585+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -1190,7 +1581,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:21:08.470153+01:00",
+      "scraped_at": "2026-12-12T21:40:27.414094+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -1219,7 +1610,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:28:31.106999+01:00",
+      "scraped_at": "2026-12-12T21:51:28.974853+01:00",
       "extraction_confidence": 0.6,
       "is_new": false,
       "is_booked_out": false,
@@ -1250,7 +1641,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:21:10.157741+01:00",
+      "scraped_at": "2026-12-12T21:40:28.726587+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -1258,6 +1649,67 @@
       "editorial_tip": null,
       "source_label": "Residenzschloss Ludwigsburg",
       "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/etikette-und-intrigen-2026-12-20-schl"
+    },
+    {
+      "id": "fd6b45fe4f1e04f8",
+      "title": "Die rote Zora",
+      "date_start": "2026-12-20",
+      "date_end": null,
+      "time": "16:00",
+      "description": "Die rote Zora ist eine Theaterproduktion für junge Zuschauer. Sie erzählt die Geschichte der wilden Räuberin, die mit ihrer Bande auf Abenteuer zieht und dabei für Mut und Zusammenhalt einsteht.",
+      "location": "Kunstzentrum Karlskaserne",
+      "price": null,
+      "age_min": null,
+      "age_max": null,
+      "tags": [],
+      "link": "https://karlskaserne.ludwigsburg.de/site/Ludwigsburg-Karlskaserne-2025/node/23666757/zmdetail_523257347707/DieroteZora.html",
+      "original_url": "https://karlskaserne.ludwigsburg.de/site/Ludwigsburg-Karlskaserne-2025/node/23666757/zmdetail_523257347707/DieroteZora.html",
+      "source": "karlskaserne_veranstaltungen",
+      "city": "ludwigsburg",
+      "slug": "die-rote-zora-2026-12-20-karl",
+      "weekdays": [
+        0
+      ],
+      "scraped_at": "2026-12-12T21:42:01.181825+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Kunstzentrum Karlskaserne",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/die-rote-zora-2026-12-20-karl"
+    },
+    {
+      "id": "8d13fc9eb170771b",
+      "title": "KLEOPATRAS TOD – DEUTSCHE RADIO PHILHARMONIE",
+      "date_start": "2026-12-20",
+      "date_end": null,
+      "time": "17",
+      "description": "Die Deutsche Radio Philharmonie widmet sich in diesem Konzert dem Schicksal der ägyptischen Herrscherin Kleopatra und ihrem Tod. Der Abend stellt damit ein historisches Motiv in den Mittelpunkt, das seit Jahrhunderten Stoff für Musik, Literatur und Bühne ist.",
+      "location": "Forum am Schlosspark",
+      "price": null,
+      "age_min": null,
+      "age_max": null,
+      "tags": [
+        "Musik",
+        "Lesung"
+      ],
+      "link": "https://forum.ludwigsburg.de/site/Ludwigsburg-Forum-2024/node/23055517/zmdetail_523255343277/index.html",
+      "original_url": "https://forum.ludwigsburg.de/site/Ludwigsburg-Forum-2024/node/23055517/zmdetail_523255343277/index.html",
+      "source": "forum_schlosspark",
+      "city": "ludwigsburg",
+      "slug": "kleopatras-tod-deutsche-radio-philharmonie-2026-12-20-foru",
+      "weekdays": [
+        0
+      ],
+      "scraped_at": "2026-12-12T21:51:04.785230+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Forum am Schlosspark Ludwigsburg",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/kleopatras-tod-deutsche-radio-philharmonie-2026-12-20-foru"
     }
   ]
 }

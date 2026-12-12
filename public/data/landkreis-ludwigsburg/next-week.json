@@ -1,7 +1,7 @@
 {
   "subset": "next-week",
-  "generated_at": "2026-12-12T12:41:19.665381+01:00",
-  "event_count": 255,
+  "generated_at": "2026-12-12T22:07:42.049787+01:00",
+  "event_count": 270,
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
   "events": [
     {
@@ -32,7 +32,7 @@
         5,
         6
       ],
-      "scraped_at": "2026-12-12T11:21:29.260789+01:00",
+      "scraped_at": "2026-12-12T21:45:00.587413+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -42,33 +42,35 @@
       "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/studierende-der-abk-stuttgart-2026-12-12-kuns"
     },
     {
-      "id": "fbb771a3831880e5",
+      "id": "94131f5064f26a0e",
       "title": "Pettersson kriegt Weihnachtsbesuch [ausgebucht]",
       "date_start": "2026-12-14",
       "date_end": null,
       "time": "09:30",
-      "description": "Im Kunstzentrum Karlskaserne wird die bekannte Geschichte von Pettersson und Findus lebendig: Der Kater Findus bereitet sich auf den Weihnachtsbesuch vor, und Pettersson ist ganz in seinem Element. Die Veranstaltung ist bereits ausgebucht.",
+      "description": "Die Theaterproduktion erzählt die Geschichte von Pettersson und seinem Kater Findus, die an Weihnachten Besuch bekommen. Die Inszenierung richtet sich an Familien mit Kindern und verbindet Spiel mit liebevoll gestalteter Ausstattung im Kunstzentrum Karlskaserne.",
       "location": "Kunstzentrum Karlskaserne",
-      "price": null,
-      "age_min": null,
+      "price": "6€",
+      "age_min": 5,
       "age_max": null,
-      "tags": [],
-      "link": "http://www.jungebuehne.ludwigsburg.de",
-      "original_url": "http://www.jungebuehne.ludwigsburg.de",
-      "source": "ludwigsburg_stadt",
+      "tags": [
+        "Familie"
+      ],
+      "link": "https://karlskaserne.ludwigsburg.de/site/Ludwigsburg-Karlskaserne-2025/node/23666757/zmdetail_523255855184/PetterssonkriegtWeihnachtsbesuchausgebucht.html",
+      "original_url": "https://karlskaserne.ludwigsburg.de/site/Ludwigsburg-Karlskaserne-2025/node/23666757/zmdetail_523255855184/PetterssonkriegtWeihnachtsbesuchausgebucht.html",
+      "source": "karlskaserne_veranstaltungen",
       "city": "ludwigsburg",
-      "slug": "pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-14-ludw-0930",
+      "slug": "pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-14-karl-1",
       "weekdays": [
         1
       ],
-      "scraped_at": "2026-12-12T11:28:41.103973+01:00",
+      "scraped_at": "2026-12-12T21:41:51.544662+01:00",
       "extraction_confidence": 1.0,
-      "is_new": false,
+      "is_new": true,
       "is_booked_out": false,
       "sponsored": false,
       "editorial_tip": null,
-      "source_label": "Stadt Ludwigsburg",
-      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-14-ludw-0930"
+      "source_label": "Kunstzentrum Karlskaserne",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-14-karl-1"
     },
     {
       "id": "ead0ffc462fcc2e7",
@@ -93,7 +95,7 @@
       "weekdays": [
         1
       ],
-      "scraped_at": "2026-12-12T11:28:41.103485+01:00",
+      "scraped_at": "2026-12-12T21:51:32.112078+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -103,33 +105,36 @@
       "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/wichtel-stube-2026-12-14-ludw"
     },
     {
-      "id": "2765ff39de012b94",
+      "id": "302ea16aadac318f",
       "title": "Pettersson kriegt Weihnachtsbesuch [ausgebucht]",
       "date_start": "2026-12-14",
       "date_end": null,
       "time": "11:00",
-      "description": "Im Kunstzentrum Karlskaserne wird die bekannte Geschichte von Pettersson und Findus lebendig: Der Kater Findus bereitet sich auf den Weihnachtsbesuch vor, und Pettersson ist ganz in seinem Element. Die Veranstaltung ist bereits ausgebucht.",
+      "description": "Im Kunstzentrum Karlskaserne wird die bekannte Geschichte um Pettersson und seinen Kater Findus als Theaterstück für Familien umgesetzt. Die Handlung dreht sich um einen Weihnachtsbesuch und richtet sich an Kinder ab fünf Jahren sowie ihre Begleitung.",
       "location": "Kunstzentrum Karlskaserne",
-      "price": null,
-      "age_min": null,
+      "price": "6€",
+      "age_min": 5,
       "age_max": null,
-      "tags": [],
-      "link": "http://www.jungebuehne.ludwigsburg.de",
-      "original_url": "http://www.jungebuehne.ludwigsburg.de",
-      "source": "ludwigsburg_stadt",
+      "tags": [
+        "Kinder",
+        "Familie"
+      ],
+      "link": "https://karlskaserne.ludwigsburg.de/site/Ludwigsburg-Karlskaserne-2025/node/23666757/zmdetail_523257938552/PetterssonkriegtWeihnachtsbesuchausgebucht.html",
+      "original_url": "https://karlskaserne.ludwigsburg.de/site/Ludwigsburg-Karlskaserne-2025/node/23666757/zmdetail_523257938552/PetterssonkriegtWeihnachtsbesuchausgebucht.html",
+      "source": "karlskaserne_veranstaltungen",
       "city": "ludwigsburg",
-      "slug": "pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-14-ludw",
+      "slug": "pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-14-karl",
       "weekdays": [
         1
       ],
-      "scraped_at": "2026-12-12T11:28:41.103583+01:00",
+      "scraped_at": "2026-12-12T21:41:49.734245+01:00",
       "extraction_confidence": 1.0,
-      "is_new": false,
+      "is_new": true,
       "is_booked_out": false,
       "sponsored": false,
       "editorial_tip": null,
-      "source_label": "Stadt Ludwigsburg",
-      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-14-ludw"
+      "source_label": "Kunstzentrum Karlskaserne",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-14-karl"
     },
     {
       "id": "0bf1e6f3d1cba08c",
@@ -153,7 +158,7 @@
       "weekdays": [
         1
       ],
-      "scraped_at": "2026-12-12T11:28:41.103884+01:00",
+      "scraped_at": "2026-12-12T21:51:32.112456+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -182,7 +187,7 @@
       "weekdays": [
         1
       ],
-      "scraped_at": "2026-12-12T11:20:38.079559+01:00",
+      "scraped_at": "2026-12-12T21:39:56.185443+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -214,7 +219,7 @@
       "weekdays": [
         1
       ],
-      "scraped_at": "2026-12-12T11:20:38.706538+01:00",
+      "scraped_at": "2026-12-12T21:39:56.794074+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -245,7 +250,7 @@
       "weekdays": [
         1
       ],
-      "scraped_at": "2026-12-12T11:20:28.170152+01:00",
+      "scraped_at": "2026-12-12T21:39:48.215601+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -272,7 +277,7 @@
       "city": "freiberg",
       "slug": "handarbeitstreff-2026-12-14t173000-europeberlin-frei",
       "weekdays": [],
-      "scraped_at": "2026-12-12T11:20:27.880599+01:00",
+      "scraped_at": "2026-12-12T21:39:48.154318+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -301,7 +306,7 @@
       "weekdays": [
         1
       ],
-      "scraped_at": "2026-12-12T11:21:14.586329+01:00",
+      "scraped_at": "2026-12-12T21:40:34.572952+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -330,7 +335,7 @@
       "weekdays": [
         1
       ],
-      "scraped_at": "2026-12-12T11:22:13.061238+01:00",
+      "scraped_at": "2026-12-12T21:41:32.854791+01:00",
       "extraction_confidence": 0.75,
       "is_new": false,
       "is_booked_out": false,
@@ -359,7 +364,7 @@
       "weekdays": [
         1
       ],
-      "scraped_at": "2026-12-12T11:22:14.164750+01:00",
+      "scraped_at": "2026-12-12T21:42:20.496178+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -388,7 +393,7 @@
       "weekdays": [
         1
       ],
-      "scraped_at": "2026-12-12T11:22:14.164770+01:00",
+      "scraped_at": "2026-12-12T21:42:20.496206+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -417,7 +422,7 @@
       "weekdays": [
         1
       ],
-      "scraped_at": "2026-12-12T11:22:32.092305+01:00",
+      "scraped_at": "2026-12-12T21:42:39.500064+01:00",
       "extraction_confidence": 0.75,
       "is_new": false,
       "is_booked_out": false,
@@ -446,7 +451,7 @@
       "weekdays": [
         1
       ],
-      "scraped_at": "2026-12-12T11:22:32.092308+01:00",
+      "scraped_at": "2026-12-12T21:42:39.500067+01:00",
       "extraction_confidence": 0.75,
       "is_new": false,
       "is_booked_out": false,
@@ -475,7 +480,7 @@
       "weekdays": [
         1
       ],
-      "scraped_at": "2026-12-12T11:23:07.276781+01:00",
+      "scraped_at": "2026-12-12T21:42:40.527476+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -504,7 +509,7 @@
       "weekdays": [
         1
       ],
-      "scraped_at": "2026-12-12T11:23:23.147102+01:00",
+      "scraped_at": "2026-12-12T21:42:56.473808+01:00",
       "extraction_confidence": 0.7,
       "is_new": false,
       "is_booked_out": false,
@@ -533,7 +538,7 @@
       "weekdays": [
         1
       ],
-      "scraped_at": "2026-12-12T11:23:19.905226+01:00",
+      "scraped_at": "2026-12-12T21:43:17.400304+01:00",
       "extraction_confidence": 0.6,
       "is_new": false,
       "is_booked_out": false,
@@ -562,7 +567,7 @@
       "weekdays": [
         1
       ],
-      "scraped_at": "2026-12-12T11:24:26.457392+01:00",
+      "scraped_at": "2026-12-12T21:44:00.157970+01:00",
       "extraction_confidence": 0.6,
       "is_new": false,
       "is_booked_out": false,
@@ -591,7 +596,7 @@
       "weekdays": [
         1
       ],
-      "scraped_at": "2026-12-12T11:28:07.181277+01:00",
+      "scraped_at": "2026-12-12T21:46:26.775940+01:00",
       "extraction_confidence": 0.85,
       "is_new": false,
       "is_booked_out": false,
@@ -601,33 +606,68 @@
       "canonical_url": "https://www.rausgucken.de/kirchheim-neckar/events/oeffentliche-sozialausschuss-sitzung-2026-12-14-kirc"
     },
     {
-      "id": "e4401d9a56b1b922",
+      "id": "e6e4de34fc12038c",
+      "title": "Pettersson kriegt Weihnachtsbesuch [ausgebucht]",
+      "date_start": "2026-12-15",
+      "date_end": null,
+      "time": "09:30",
+      "description": "Im Theaterstück begleiten Kinder ab fünf Jahren den kauzigen Pettersson und seinen Kater Findus durch eine winterliche Vorweihnachtszeit. Die Geschichte rund um Besuch, Vorbereitungen und kleine Missgeschicke lädt zum gemeinsamen Mitfiebern ein.",
+      "location": "Kunstzentrum Karlskaserne",
+      "price": "6€",
+      "age_min": 5,
+      "age_max": null,
+      "tags": [
+        "Kinder",
+        "Familie"
+      ],
+      "link": "https://karlskaserne.ludwigsburg.de/site/Ludwigsburg-Karlskaserne-2025/node/23666757/zmdetail_523255855182/PetterssonkriegtWeihnachtsbesuchausgebucht.html",
+      "original_url": "https://karlskaserne.ludwigsburg.de/site/Ludwigsburg-Karlskaserne-2025/node/23666757/zmdetail_523255855182/PetterssonkriegtWeihnachtsbesuchausgebucht.html",
+      "source": "karlskaserne_veranstaltungen",
+      "city": "ludwigsburg",
+      "slug": "pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-15-karl-1",
+      "weekdays": [
+        2
+      ],
+      "scraped_at": "2026-12-12T21:41:54.246222+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Kunstzentrum Karlskaserne",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-15-karl-1"
+    },
+    {
+      "id": "ac6515abc43a8202",
       "title": "Pettersson kriegt Weihnachtsbesuch [ausgebucht]",
       "date_start": "2026-12-15",
       "date_end": null,
       "time": "11:00",
-      "description": "Im Kunstzentrum Karlskaserne wird die beliebte Geschichte von Pettersson und Findus als Bühnenerzählung nacherzählt, die den Weihnachtsbesuch des Katers und seines Freundes in den Mittelpunkt stellt. Die Veranstaltung ist derzeit ausgebucht.",
+      "description": "Die Theaterproduktion greift die bekannte Geschichte von Pettersson und Findus auf, bei der sich der alte Mann und sein Kater auf die Weihnachtszeit vorbereiten. Ein Theaterstück für Kinder, das vorweihnachtliche Stimmung mit einfallsreichen Szenen verbindet.",
       "location": "Kunstzentrum Karlskaserne",
-      "price": null,
-      "age_min": null,
+      "price": "6€",
+      "age_min": 5,
       "age_max": null,
-      "tags": [],
-      "link": "http://www.jungebuehne.ludwigsburg.de",
-      "original_url": "http://www.jungebuehne.ludwigsburg.de",
-      "source": "ludwigsburg_stadt",
+      "tags": [
+        "Kinder",
+        "Familie"
+      ],
+      "link": "https://karlskaserne.ludwigsburg.de/site/Ludwigsburg-Karlskaserne-2025/node/23666757/zmdetail_523255855181/PetterssonkriegtWeihnachtsbesuchausgebucht.html",
+      "original_url": "https://karlskaserne.ludwigsburg.de/site/Ludwigsburg-Karlskaserne-2025/node/23666757/zmdetail_523255855181/PetterssonkriegtWeihnachtsbesuchausgebucht.html",
+      "source": "karlskaserne_veranstaltungen",
       "city": "ludwigsburg",
-      "slug": "pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-15-ludw",
+      "slug": "pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-15-karl",
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:28:41.104065+01:00",
+      "scraped_at": "2026-12-12T21:41:52.923255+01:00",
       "extraction_confidence": 1.0,
-      "is_new": false,
+      "is_new": true,
       "is_booked_out": false,
       "sponsored": false,
       "editorial_tip": null,
-      "source_label": "Stadt Ludwigsburg",
-      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-15-ludw"
+      "source_label": "Kunstzentrum Karlskaserne",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-15-karl"
     },
     {
       "id": "53720f2ccf1befdc",
@@ -649,7 +689,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:28:41.104197+01:00",
+      "scraped_at": "2026-12-12T21:51:32.112941+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -680,7 +720,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:22:08.661826+01:00",
+      "scraped_at": "2026-12-12T21:45:39.861421+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -713,7 +753,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:22:17.867311+01:00",
+      "scraped_at": "2026-12-12T21:45:48.817860+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -744,7 +784,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:22:16.314383+01:00",
+      "scraped_at": "2026-12-12T21:45:47.288583+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -775,7 +815,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:28:41.104603+01:00",
+      "scraped_at": "2026-12-12T21:51:32.113358+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -804,7 +844,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:28:41.104707+01:00",
+      "scraped_at": "2026-12-12T21:51:32.113463+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -812,6 +852,35 @@
       "editorial_tip": null,
       "source_label": "Stadt Ludwigsburg",
       "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/aktiv-im-mik-qigong-im-museumsfoyer-2026-12-15-ludw"
+    },
+    {
+      "id": "712623bc24124a9c",
+      "title": "Aktiv im MIK: Qigong im Museumsfoyer",
+      "date_start": "2026-12-15",
+      "date_end": null,
+      "time": "17:00–18:00",
+      "description": "Bei diesem Qigong-Angebot im Foyer des Ludwigsburg Museums im MIK stehen langsame, fließende Bewegungsabläufe und bewusste Atmung im Mittelpunkt. Die Übungen eignen sich für Interessierte, die ohne Vorkenntnisse einsteigen möchten, und sind Teil der Reihe „Aktiv im MIK“.",
+      "location": "Museum im MIK",
+      "price": null,
+      "age_min": null,
+      "age_max": null,
+      "tags": [],
+      "link": "https://ludwigsburgmuseum.ludwigsburg.de/site/Ludwigsburg-Museum-2025/node/23792569/zmdetail/index.html?nodeID=523251806690",
+      "original_url": "https://ludwigsburgmuseum.ludwigsburg.de/site/Ludwigsburg-Museum-2025/node/23792569/zmdetail/index.html?nodeID=523251806690",
+      "source": "museum",
+      "city": "ludwigsburg",
+      "slug": "aktiv-im-mik-qigong-im-museumsfoyer-2026-12-15-muse",
+      "weekdays": [
+        2
+      ],
+      "scraped_at": "2026-12-12T21:39:55.136105+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Stadtmuseum im MIK",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/aktiv-im-mik-qigong-im-museumsfoyer-2026-12-15-muse"
     },
     {
       "id": "0a8a9105248f55ec",
@@ -833,7 +902,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:28:41.105030+01:00",
+      "scraped_at": "2026-12-12T21:51:32.113793+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -862,7 +931,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:28:41.104874+01:00",
+      "scraped_at": "2026-12-12T21:51:32.113628+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -891,7 +960,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:28:41.105290+01:00",
+      "scraped_at": "2026-12-12T21:51:32.114059+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -899,6 +968,33 @@
       "editorial_tip": null,
       "source_label": "Stadt Ludwigsburg",
       "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/ludwigsburger-vaetergruppe-2026-12-15-ludw"
+    },
+    {
+      "id": "b59b0292384ca755",
+      "title": "VIVALDI - Die vier Jahreszeiten",
+      "date_start": "2026-12-15",
+      "date_end": null,
+      "time": "20:00",
+      "description": "Das Ensemble interpretiert Antonio Vivaldis berühmten Zyklus „Die vier Jahreszeiten“, der Frühling, Sommer, Herbst und Winter in vier Violinkonzerten musikalisch darstellt. Der Konzertabend bietet einen Einblick in eines der bekanntesten Werke des Barock.",
+      "location": "Musikhalle Ludwigsburg",
+      "price": null,
+      "age_min": null,
+      "age_max": null,
+      "tags": [],
+      "link": "https://musikhalle.ludwigsburg.de/site/Ludwigsburg-Musikhalle/node/23250391/zmdetail_523253530364/index.html",
+      "original_url": "https://musikhalle.ludwigsburg.de/site/Ludwigsburg-Musikhalle/node/23250391/zmdetail_523253530364/index.html",
+      "source": "musikhalle_lb",
+      "city": "ludwigsburg",
+      "slug": "vivaldi---die-vier-jahreszeiten-15122026-musi",
+      "weekdays": [],
+      "scraped_at": "2026-12-12T21:51:33.791789+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Musikhalle Ludwigsburg",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/vivaldi---die-vier-jahreszeiten-15122026-musi"
     },
     {
       "id": "f566458cd9653d26",
@@ -920,7 +1016,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:28:41.104332+01:00",
+      "scraped_at": "2026-12-12T21:51:32.113088+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -953,7 +1049,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:20:39.313413+01:00",
+      "scraped_at": "2026-12-12T21:39:57.403691+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -982,7 +1078,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:20:39.922235+01:00",
+      "scraped_at": "2026-12-12T21:39:58.008335+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -1013,7 +1109,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:20:27.880785+01:00",
+      "scraped_at": "2026-12-12T21:39:48.154516+01:00",
       "extraction_confidence": 0.75,
       "is_new": false,
       "is_booked_out": false,
@@ -1040,7 +1136,7 @@
       "city": "freiberg",
       "slug": "gemeinderat-2026-12-15t183000-europeberlin-frei",
       "weekdays": [],
-      "scraped_at": "2026-12-12T11:20:28.715716+01:00",
+      "scraped_at": "2026-12-12T21:39:48.948671+01:00",
       "extraction_confidence": 0.75,
       "is_new": false,
       "is_booked_out": false,
@@ -1067,7 +1163,7 @@
       "city": "freiberg",
       "slug": "quempassingen-2026-12-15t190000-europeberlin-frei",
       "weekdays": [],
-      "scraped_at": "2026-12-12T11:20:28.716261+01:00",
+      "scraped_at": "2026-12-12T21:39:48.949222+01:00",
       "extraction_confidence": 0.9,
       "is_new": false,
       "is_booked_out": false,
@@ -1094,7 +1190,7 @@
       "city": "freiberg",
       "slug": "selbsthilfegruppe-sucht-2026-12-15t190000-europeberlin-frei",
       "weekdays": [],
-      "scraped_at": "2026-12-12T11:20:28.715994+01:00",
+      "scraped_at": "2026-12-12T21:39:48.948960+01:00",
       "extraction_confidence": 0.92,
       "is_new": false,
       "is_booked_out": false,
@@ -1123,7 +1219,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:20:34.962011+01:00",
+      "scraped_at": "2026-12-12T21:39:54.450330+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -1152,7 +1248,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:21:16.351651+01:00",
+      "scraped_at": "2026-12-12T21:40:36.335130+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -1181,7 +1277,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:21:17.175202+01:00",
+      "scraped_at": "2026-12-12T21:40:37.214599+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -1213,7 +1309,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:22:18.683817+01:00",
+      "scraped_at": "2026-12-12T21:41:40.128181+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -1242,7 +1338,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:22:14.164785+01:00",
+      "scraped_at": "2026-12-12T21:42:20.496227+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -1273,7 +1369,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:22:14.164797+01:00",
+      "scraped_at": "2026-12-12T21:42:20.496246+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -1304,7 +1400,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:22:14.164813+01:00",
+      "scraped_at": "2026-12-12T21:42:20.496272+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -1336,7 +1432,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:22:15.934558+01:00",
+      "scraped_at": "2026-12-12T21:42:21.933763+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -1368,7 +1464,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:22:15.934581+01:00",
+      "scraped_at": "2026-12-12T21:42:21.933812+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -1397,7 +1493,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:22:14.164819+01:00",
+      "scraped_at": "2026-12-12T21:42:20.496284+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -1428,7 +1524,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:22:15.934568+01:00",
+      "scraped_at": "2026-12-12T21:42:21.933784+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -1459,7 +1555,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:22:32.092313+01:00",
+      "scraped_at": "2026-12-12T21:42:39.500069+01:00",
       "extraction_confidence": 0.85,
       "is_new": false,
       "is_booked_out": false,
@@ -1492,7 +1588,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:22:32.092318+01:00",
+      "scraped_at": "2026-12-12T21:42:39.500074+01:00",
       "extraction_confidence": 0.6,
       "is_new": false,
       "is_booked_out": false,
@@ -1524,7 +1620,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:22:32.092321+01:00",
+      "scraped_at": "2026-12-12T21:42:39.500077+01:00",
       "extraction_confidence": 0.7,
       "is_new": false,
       "is_booked_out": false,
@@ -1555,7 +1651,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:22:32.092324+01:00",
+      "scraped_at": "2026-12-12T21:42:39.500080+01:00",
       "extraction_confidence": 0.6,
       "is_new": false,
       "is_booked_out": false,
@@ -1584,7 +1680,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:23:21.445596+01:00",
+      "scraped_at": "2026-12-12T21:43:18.954485+01:00",
       "extraction_confidence": 0.6,
       "is_new": false,
       "is_booked_out": false,
@@ -1613,7 +1709,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:23:22.979691+01:00",
+      "scraped_at": "2026-12-12T21:43:20.512962+01:00",
       "extraction_confidence": 0.6,
       "is_new": false,
       "is_booked_out": false,
@@ -1644,7 +1740,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:24:26.457781+01:00",
+      "scraped_at": "2026-12-12T21:44:00.158378+01:00",
       "extraction_confidence": 0.65,
       "is_new": false,
       "is_booked_out": false,
@@ -1673,7 +1769,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:24:26.458197+01:00",
+      "scraped_at": "2026-12-12T21:44:00.158776+01:00",
       "extraction_confidence": 0.6,
       "is_new": false,
       "is_booked_out": false,
@@ -1704,7 +1800,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:24:26.458504+01:00",
+      "scraped_at": "2026-12-12T21:44:00.159088+01:00",
       "extraction_confidence": 0.65,
       "is_new": false,
       "is_booked_out": false,
@@ -1733,7 +1829,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:25:24.106728+01:00",
+      "scraped_at": "2026-12-12T21:44:16.228908+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -1766,7 +1862,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:25:29.840700+01:00",
+      "scraped_at": "2026-12-12T21:44:23.015419+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -1795,7 +1891,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:25:31.087524+01:00",
+      "scraped_at": "2026-12-12T21:44:24.184567+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -1824,7 +1920,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:25:32.283423+01:00",
+      "scraped_at": "2026-12-12T21:44:25.319772+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -1853,7 +1949,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:26:52.842775+01:00",
+      "scraped_at": "2026-12-12T21:45:50.367671+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -1882,7 +1978,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:27:20.976847+01:00",
+      "scraped_at": "2026-12-12T21:46:01.579205+01:00",
       "extraction_confidence": 0.75,
       "is_new": false,
       "is_booked_out": false,
@@ -1911,7 +2007,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:27:26.406602+01:00",
+      "scraped_at": "2026-12-12T21:46:07.125467+01:00",
       "extraction_confidence": 0.75,
       "is_new": false,
       "is_booked_out": false,
@@ -1940,7 +2036,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:27:49.566228+01:00",
+      "scraped_at": "2026-12-12T21:46:09.290514+01:00",
       "extraction_confidence": 0.75,
       "is_new": false,
       "is_booked_out": false,
@@ -1971,7 +2067,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:27:49.566312+01:00",
+      "scraped_at": "2026-12-12T21:46:09.290601+01:00",
       "extraction_confidence": 0.85,
       "is_new": false,
       "is_booked_out": false,
@@ -2000,7 +2096,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:28:07.181315+01:00",
+      "scraped_at": "2026-12-12T21:46:26.775980+01:00",
       "extraction_confidence": 0.85,
       "is_new": false,
       "is_booked_out": false,
@@ -2032,7 +2128,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:28:07.181356+01:00",
+      "scraped_at": "2026-12-12T21:46:26.776021+01:00",
       "extraction_confidence": 0.85,
       "is_new": false,
       "is_booked_out": false,
@@ -2066,7 +2162,7 @@
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-12T11:28:07.181394+01:00",
+      "scraped_at": "2026-12-12T21:46:26.776060+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -2074,6 +2170,38 @@
       "editorial_tip": null,
       "source_label": "Gemeinde Kirchheim am Neckar",
       "canonical_url": "https://www.rausgucken.de/kirchheim-neckar/events/ohren-auf---erstklaessler-2026-12-15-kirc"
+    },
+    {
+      "id": "eb7460708f0a1857",
+      "title": "Pettersson kriegt Weihnachtsbesuch [ausgebucht]",
+      "date_start": "2026-12-16",
+      "date_end": null,
+      "time": "09:30",
+      "description": "Das Theaterstück begleitet den Bauern Pettersson und seinen Kater Findus, die sich auf einen unerwarteten Besuch zum Fest vorbereiten. Missgeschicke, Vorfreude und die gemeinsame Suche nach der richtigen Feierstimmung prägen die Handlung.",
+      "location": "Kunstzentrum Karlskaserne",
+      "price": "6€",
+      "age_min": 5,
+      "age_max": null,
+      "tags": [
+        "Fest",
+        "Familie"
+      ],
+      "link": "https://karlskaserne.ludwigsburg.de/site/Ludwigsburg-Karlskaserne-2025/node/23666757/zmdetail_523255855180/PetterssonkriegtWeihnachtsbesuchausgebucht.html",
+      "original_url": "https://karlskaserne.ludwigsburg.de/site/Ludwigsburg-Karlskaserne-2025/node/23666757/zmdetail_523255855180/PetterssonkriegtWeihnachtsbesuchausgebucht.html",
+      "source": "karlskaserne_veranstaltungen",
+      "city": "ludwigsburg",
+      "slug": "pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-16-karl-1",
+      "weekdays": [
+        3
+      ],
+      "scraped_at": "2026-12-12T21:41:57.134226+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Kunstzentrum Karlskaserne",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-16-karl-1"
     },
     {
       "id": "c19b02ed4f6465fa",
@@ -2095,7 +2223,7 @@
       "weekdays": [
         3
       ],
-      "scraped_at": "2026-12-12T11:22:08.661956+01:00",
+      "scraped_at": "2026-12-12T21:45:39.861547+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -2103,6 +2231,37 @@
       "editorial_tip": null,
       "source_label": "Stadtbibliothek Ludwigsburg",
       "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/internationale-geschichteninsel---japanisch-am-vormittag-2026-12-16-stab"
+    },
+    {
+      "id": "8d4ecd8ddf1098a9",
+      "title": "Pettersson kriegt Weihnachtsbesuch [ausgebucht]",
+      "date_start": "2026-12-16",
+      "date_end": null,
+      "time": "11:00",
+      "description": "Das Theaterstück begleitet den Kater Pettersson und seinen Freund Findus durch eine Weihnachtsgeschichte voller Besuch und Vorbereitungen. Die Figuren aus Sven Nordqvists bekannten Kinderbüchern werden auf der Bühne lebendig. Im Mittelpunkt stehen Freundschaft und die gemeinsame Adventszeit.",
+      "location": "Kunstzentrum Karlskaserne",
+      "price": "6€",
+      "age_min": 5,
+      "age_max": null,
+      "tags": [
+        "Familie"
+      ],
+      "link": "https://karlskaserne.ludwigsburg.de/site/Ludwigsburg-Karlskaserne-2025/node/23666757/zmdetail_523255855179/PetterssonkriegtWeihnachtsbesuchausgebucht.html",
+      "original_url": "https://karlskaserne.ludwigsburg.de/site/Ludwigsburg-Karlskaserne-2025/node/23666757/zmdetail_523255855179/PetterssonkriegtWeihnachtsbesuchausgebucht.html",
+      "source": "karlskaserne_veranstaltungen",
+      "city": "ludwigsburg",
+      "slug": "pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-16-karl",
+      "weekdays": [
+        3
+      ],
+      "scraped_at": "2026-12-12T21:41:55.693237+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Kunstzentrum Karlskaserne",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/pettersson-kriegt-weihnachtsbesuch-ausgebucht-2026-12-16-karl"
     },
     {
       "id": "d5283db153f1e6a2",
@@ -2126,7 +2285,7 @@
       "weekdays": [
         3
       ],
-      "scraped_at": "2026-12-12T11:22:08.662085+01:00",
+      "scraped_at": "2026-12-12T21:45:39.861666+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -2157,7 +2316,7 @@
       "weekdays": [
         3
       ],
-      "scraped_at": "2026-12-12T11:22:13.235114+01:00",
+      "scraped_at": "2026-12-12T21:45:44.605523+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -2188,7 +2347,7 @@
       "weekdays": [
         3
       ],
-      "scraped_at": "2026-12-12T11:22:13.235252+01:00",
+      "scraped_at": "2026-12-12T21:45:44.605685+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -2196,6 +2355,35 @@
       "editorial_tip": null,
       "source_label": "Stadtbibliothek Ludwigsburg",
       "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/sprechtreff-deutsch-2026-12-16-stab"
+    },
+    {
+      "id": "34aab22fdd1669e2",
+      "title": "Der Nussknacker",
+      "date_start": "2026-12-16",
+      "date_end": null,
+      "time": "19:00- 21:00",
+      "description": "Der Nussknacker gehört zu den bekanntesten Märchenstoffen und geht auf eine Erzählung von E.T.A. Hoffmann zurück. Im Mittelpunkt stehen Clara und ihr verzauberter Nussknacker, der sie in eine Traumwelt aus Schnee und Süßigkeiten führt.",
+      "location": "Forum am Schlosspark, Theatersaal",
+      "price": null,
+      "age_min": null,
+      "age_max": null,
+      "tags": [],
+      "link": "https://forum.ludwigsburg.de/site/Ludwigsburg-Forum-2024/node/23055517/zmdetail_523256998150/index.html",
+      "original_url": "https://forum.ludwigsburg.de/site/Ludwigsburg-Forum-2024/node/23055517/zmdetail_523256998150/index.html",
+      "source": "forum_schlosspark",
+      "city": "ludwigsburg",
+      "slug": "der-nussknacker-2026-12-16-foru",
+      "weekdays": [
+        3
+      ],
+      "scraped_at": "2026-12-12T21:51:04.784330+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Forum am Schlosspark Ludwigsburg",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/der-nussknacker-2026-12-16-foru"
     },
     {
       "id": "14681535d81ddd82",
@@ -2217,7 +2405,7 @@
       "weekdays": [
         3
       ],
-      "scraped_at": "2026-12-12T11:28:28.799464+01:00",
+      "scraped_at": "2026-12-12T21:51:20.446423+01:00",
       "extraction_confidence": 0.65,
       "is_new": false,
       "is_booked_out": false,
@@ -2246,7 +2434,7 @@
       "weekdays": [
         3
       ],
-      "scraped_at": "2026-12-12T11:28:29.259495+01:00",
+      "scraped_at": "2026-12-12T21:51:22.197720+01:00",
       "extraction_confidence": 0.65,
       "is_new": false,
       "is_booked_out": false,
@@ -2275,7 +2463,7 @@
       "weekdays": [
         3
       ],
-      "scraped_at": "2026-12-12T11:20:40.513370+01:00",
+      "scraped_at": "2026-12-12T21:39:58.614153+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -2306,7 +2494,7 @@
       "weekdays": [
         3
       ],
-      "scraped_at": "2026-12-12T11:20:41.098983+01:00",
+      "scraped_at": "2026-12-12T21:39:59.210271+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -2337,7 +2525,7 @@
       "weekdays": [
         3
       ],
-      "scraped_at": "2026-12-12T11:20:28.676293+01:00",
+      "scraped_at": "2026-12-12T21:39:48.713106+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -2369,7 +2557,7 @@
       "weekdays": [
         3
       ],
-      "scraped_at": "2026-12-12T11:21:00.047101+01:00",
+      "scraped_at": "2026-12-12T21:40:15.353970+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -2398,7 +2586,7 @@
       "city": "freiberg",
       "slug": "freiberger-wochenmarkt-2026-12-16t0700000100-frei",
       "weekdays": [],
-      "scraped_at": "2026-12-12T11:20:28.716443+01:00",
+      "scraped_at": "2026-12-12T21:39:48.949399+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -2425,7 +2613,7 @@
       "city": "freiberg",
       "slug": "drk-tanzkreis-60-2026-12-16t143000-europeberlin-frei",
       "weekdays": [],
-      "scraped_at": "2026-12-12T11:20:28.716721+01:00",
+      "scraped_at": "2026-12-12T21:39:48.949664+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -2452,7 +2640,7 @@
       "city": "freiberg",
       "slug": "kaffee-fuer-alle-freibergerinnen-und-freiberger-2026-12-16t1500000100-frei",
       "weekdays": [],
-      "scraped_at": "2026-12-12T11:20:29.520880+01:00",
+      "scraped_at": "2026-12-12T21:39:49.771681+01:00",
       "extraction_confidence": 0.75,
       "is_new": false,
       "is_booked_out": false,
@@ -2479,7 +2667,7 @@
       "city": "freiberg",
       "slug": "maltreff-2026-12-16t1730000100-frei",
       "weekdays": [],
-      "scraped_at": "2026-12-12T11:20:29.521154+01:00",
+      "scraped_at": "2026-12-12T21:39:49.771975+01:00",
       "extraction_confidence": 0.85,
       "is_new": false,
       "is_booked_out": false,
@@ -2506,7 +2694,7 @@
       "city": "freiberg",
       "slug": "hospizgruppentreffen-2026-12-16t193000-europeberlin-frei",
       "weekdays": [],
-      "scraped_at": "2026-12-12T11:20:29.521393+01:00",
+      "scraped_at": "2026-12-12T21:39:49.772210+01:00",
       "extraction_confidence": 0.9,
       "is_new": false,
       "is_booked_out": false,
@@ -2535,7 +2723,7 @@
       "weekdays": [
         3
       ],
-      "scraped_at": "2026-12-12T11:20:34.962183+01:00",
+      "scraped_at": "2026-12-12T21:39:54.450562+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -2566,7 +2754,7 @@
       "weekdays": [
         3
       ],
-      "scraped_at": "2026-12-12T11:21:18.871184+01:00",
+      "scraped_at": "2026-12-12T21:40:39.036191+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -2597,7 +2785,7 @@
       "weekdays": [
         3
       ],
-      "scraped_at": "2026-12-12T11:21:18.048576+01:00",
+      "scraped_at": "2026-12-12T21:40:38.142014+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -2630,7 +2818,7 @@
       "weekdays": [
         3
       ],
-      "scraped_at": "2026-12-12T11:21:01.651111+01:00",
+      "scraped_at": "2026-12-12T21:40:18.800954+01:00",
       "extraction_confidence": 0.95,
       "is_new": false,
       "is_booked_out": false,
@@ -2659,7 +2847,7 @@
       "weekdays": [
         3
       ],
-      "scraped_at": "2026-12-12T11:22:19.384579+01:00",
+      "scraped_at": "2026-12-12T21:41:40.828302+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -2688,7 +2876,7 @@
       "weekdays": [
         3
       ],
-      "scraped_at": "2026-12-12T11:22:14.164839+01:00",
+      "scraped_at": "2026-12-12T21:42:20.496315+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -2719,7 +2907,7 @@
       "weekdays": [
         3
       ],
-      "scraped_at": "2026-12-12T11:22:15.934370+01:00",
+      "scraped_at": "2026-12-12T21:42:21.933389+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -2748,7 +2936,7 @@
       "weekdays": [
         3
       ],
-      "scraped_at": "2026-12-12T11:22:14.164852+01:00",
+      "scraped_at": "2026-12-12T21:42:20.496335+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -2779,7 +2967,7 @@
       "weekdays": [
         3
       ],
-      "scraped_at": "2026-12-12T11:22:14.164866+01:00",
+      "scraped_at": "2026-12-12T21:42:20.496357+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -2808,7 +2996,7 @@
       "weekdays": [
         3
       ],
-      "scraped_at": "2026-12-12T11:22:32.092327+01:00",
+      "scraped_at": "2026-12-12T21:42:39.500083+01:00",
       "extraction_confidence": 0.75,
       "is_new": false,
       "is_booked_out": false,
@@ -2837,7 +3025,7 @@
       "weekdays": [
         3
       ],
-      "scraped_at": "2026-12-12T11:24:26.458835+01:00",
+      "scraped_at": "2026-12-12T21:44:00.159417+01:00",
       "extraction_confidence": 0.65,
       "is_new": false,
       "is_booked_out": false,
@@ -2869,7 +3057,7 @@
       "weekdays": [
         3
       ],
-      "scraped_at": "2026-12-12T11:25:33.491930+01:00",
+      "scraped_at": "2026-12-12T21:44:26.579237+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -2898,7 +3086,7 @@
       "weekdays": [
         3
       ],
-      "scraped_at": "2026-12-12T11:26:20.778420+01:00",
+      "scraped_at": "2026-12-12T21:45:13.798079+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -2927,7 +3115,7 @@
       "weekdays": [
         3
       ],
-      "scraped_at": "2026-12-12T11:26:55.086313+01:00",
+      "scraped_at": "2026-12-12T21:45:52.489319+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -2958,7 +3146,7 @@
       "weekdays": [
         3
       ],
-      "scraped_at": "2026-12-12T02:05:23.549501+01:00",
+      "scraped_at": "2026-12-12T21:45:54.937131+01:00",
       "extraction_confidence": 0.85,
       "is_new": false,
       "is_booked_out": false,
@@ -2991,7 +3179,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:22:06.799776+01:00",
+      "scraped_at": "2026-12-12T21:45:38.001764+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -3022,7 +3210,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:22:08.662327+01:00",
+      "scraped_at": "2026-12-12T21:45:39.861910+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -3054,7 +3242,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:22:08.662469+01:00",
+      "scraped_at": "2026-12-12T21:45:39.862037+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -3085,7 +3273,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:20:41.691642+01:00",
+      "scraped_at": "2026-12-12T21:39:59.806569+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -3114,7 +3302,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:20:42.278078+01:00",
+      "scraped_at": "2026-12-12T21:40:00.438892+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -3146,7 +3334,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:20:42.883718+01:00",
+      "scraped_at": "2026-12-12T21:40:01.044763+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -3177,7 +3365,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:20:32.485294+01:00",
+      "scraped_at": "2026-12-12T21:39:53.395495+01:00",
       "extraction_confidence": 0.6,
       "is_new": false,
       "is_booked_out": false,
@@ -3206,7 +3394,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:20:43.467411+01:00",
+      "scraped_at": "2026-12-12T21:40:01.678327+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -3237,7 +3425,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:20:44.057051+01:00",
+      "scraped_at": "2026-12-12T21:40:02.310830+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -3266,7 +3454,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:20:29.521578+01:00",
+      "scraped_at": "2026-12-12T21:39:49.772392+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -3295,7 +3483,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:20:34.962348+01:00",
+      "scraped_at": "2026-12-12T21:39:54.450737+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -3324,7 +3512,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:21:20.627429+01:00",
+      "scraped_at": "2026-12-12T21:40:40.839603+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -3355,7 +3543,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:21:21.454227+01:00",
+      "scraped_at": "2026-12-12T21:40:41.764851+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -3386,7 +3574,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:21:22.291529+01:00",
+      "scraped_at": "2026-12-12T21:40:42.727282+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -3415,7 +3603,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:21:19.740016+01:00",
+      "scraped_at": "2026-12-12T21:40:39.930713+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -3444,7 +3632,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:22:13.061240+01:00",
+      "scraped_at": "2026-12-12T21:41:32.854794+01:00",
       "extraction_confidence": 0.85,
       "is_new": false,
       "is_booked_out": false,
@@ -3473,7 +3661,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:22:14.164879+01:00",
+      "scraped_at": "2026-12-12T21:42:20.496377+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -3504,7 +3692,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:22:14.164885+01:00",
+      "scraped_at": "2026-12-12T21:42:20.496389+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -3536,7 +3724,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:22:14.164900+01:00",
+      "scraped_at": "2026-12-12T21:42:20.496412+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -3569,7 +3757,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:22:15.934479+01:00",
+      "scraped_at": "2026-12-12T21:42:21.933605+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -3598,7 +3786,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:22:15.934473+01:00",
+      "scraped_at": "2026-12-12T21:42:21.933594+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -3629,7 +3817,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:22:15.934425+01:00",
+      "scraped_at": "2026-12-12T21:42:21.933500+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -3660,7 +3848,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:22:32.092336+01:00",
+      "scraped_at": "2026-12-12T21:42:39.500091+01:00",
       "extraction_confidence": 0.6,
       "is_new": false,
       "is_booked_out": false,
@@ -3691,7 +3879,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:22:32.092330+01:00",
+      "scraped_at": "2026-12-12T21:42:39.500085+01:00",
       "extraction_confidence": 0.6,
       "is_new": false,
       "is_booked_out": false,
@@ -3720,7 +3908,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:22:32.092333+01:00",
+      "scraped_at": "2026-12-12T21:42:39.500088+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -3749,7 +3937,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:22:36.417850+01:00",
+      "scraped_at": "2026-12-12T21:42:31.926738+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -3780,7 +3968,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:23:23.892022+01:00",
+      "scraped_at": "2026-12-12T21:42:57.222773+01:00",
       "extraction_confidence": 0.7,
       "is_new": false,
       "is_booked_out": false,
@@ -3812,7 +4000,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:23:24.642481+01:00",
+      "scraped_at": "2026-12-12T21:42:57.974023+01:00",
       "extraction_confidence": 0.75,
       "is_new": false,
       "is_booked_out": false,
@@ -3843,7 +4031,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:23:26.133055+01:00",
+      "scraped_at": "2026-12-12T21:42:59.484639+01:00",
       "extraction_confidence": 0.6,
       "is_new": false,
       "is_booked_out": false,
@@ -3874,7 +4062,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:23:25.378718+01:00",
+      "scraped_at": "2026-12-12T21:42:58.738622+01:00",
       "extraction_confidence": 0.75,
       "is_new": false,
       "is_booked_out": false,
@@ -3905,7 +4093,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:23:26.060735+01:00",
+      "scraped_at": "2026-12-12T21:43:23.591603+01:00",
       "extraction_confidence": 0.85,
       "is_new": false,
       "is_booked_out": false,
@@ -3934,7 +4122,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:24:49.932926+01:00",
+      "scraped_at": "2026-12-12T21:44:21.718229+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -3963,7 +4151,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:26:52.842963+01:00",
+      "scraped_at": "2026-12-12T21:45:50.367883+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -3994,7 +4182,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:27:15.685754+01:00",
+      "scraped_at": "2026-12-12T21:45:56.650341+01:00",
       "extraction_confidence": 0.65,
       "is_new": false,
       "is_booked_out": false,
@@ -4023,7 +4211,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:27:31.962318+01:00",
+      "scraped_at": "2026-12-12T21:46:11.726394+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -4054,7 +4242,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:28:07.181438+01:00",
+      "scraped_at": "2026-12-12T21:46:26.776100+01:00",
       "extraction_confidence": 0.85,
       "is_new": false,
       "is_booked_out": false,
@@ -4083,7 +4271,7 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-12T11:28:07.181476+01:00",
+      "scraped_at": "2026-12-12T21:46:26.776137+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -4114,7 +4302,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:22:08.662587+01:00",
+      "scraped_at": "2026-12-12T21:45:39.862156+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -4143,7 +4331,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:22:08.662710+01:00",
+      "scraped_at": "2026-12-12T21:45:39.862281+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -4151,6 +4339,35 @@
       "editorial_tip": null,
       "source_label": "Stadtbibliothek Ludwigsburg",
       "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/internationale-geschichteninsel---franzoesisch-2026-12-18-stab"
+    },
+    {
+      "id": "212b0d12d88f3130",
+      "title": "Candlelight: Weihnachtsklassiker",
+      "date_start": "2026-12-18",
+      "date_end": null,
+      "time": "16:30 - 17:30",
+      "description": "Bei diesem Candlelight-Konzert erklingen bekannte Weihnachtsklassiker in der stimmungsvollen Atmosphäre einer Kerzenbeleuchtung. Das Programm lädt dazu ein, die festliche Zeit musikalisch ausklingen zu lassen.",
+      "location": "Musikhalle Ludwigsburg",
+      "price": null,
+      "age_min": null,
+      "age_max": null,
+      "tags": [
+        "Musik"
+      ],
+      "link": "https://musikhalle.ludwigsburg.de/site/Ludwigsburg-Musikhalle/node/23250391/zmdetail_523257347951/index.html",
+      "original_url": "https://musikhalle.ludwigsburg.de/site/Ludwigsburg-Musikhalle/node/23250391/zmdetail_523257347951/index.html",
+      "source": "musikhalle_lb",
+      "city": "ludwigsburg",
+      "slug": "candlelight-weihnachtsklassiker-18122026-musi",
+      "weekdays": [],
+      "scraped_at": "2026-12-12T21:51:33.792069+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Musikhalle Ludwigsburg",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/candlelight-weihnachtsklassiker-18122026-musi"
     },
     {
       "id": "b890cd4cc912d742",
@@ -4175,7 +4392,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:22:08.662828+01:00",
+      "scraped_at": "2026-12-12T21:45:39.862415+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -4204,7 +4421,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:20:56.091882+01:00",
+      "scraped_at": "2026-12-12T21:40:15.533288+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -4237,7 +4454,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:20:57.435625+01:00",
+      "scraped_at": "2026-12-12T21:40:16.954128+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -4245,6 +4462,35 @@
       "editorial_tip": null,
       "source_label": "Residenzschloss Ludwigsburg",
       "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/nachts-im-schloss-2026-12-18-schl"
+    },
+    {
+      "id": "70cb5f5b31e4b404",
+      "title": "Candlelight: Weihnachtsklassiker",
+      "date_start": "2026-12-18",
+      "date_end": null,
+      "time": "18:30 - 19:30",
+      "description": "Bei diesem Candlelight-Konzert erklingen bekannte Weihnachtsklassiker in der stimmungsvollen Atmosphäre von Kerzenlicht. Das Programm lädt dazu ein, die festliche Zeit musikalisch ausklingen zu lassen.",
+      "location": "Musikhalle Ludwigsburg",
+      "price": null,
+      "age_min": null,
+      "age_max": null,
+      "tags": [
+        "Musik"
+      ],
+      "link": "https://musikhalle.ludwigsburg.de/site/Ludwigsburg-Musikhalle/node/23250391/zmdetail_523256682107/index.html",
+      "original_url": "https://musikhalle.ludwigsburg.de/site/Ludwigsburg-Musikhalle/node/23250391/zmdetail_523256682107/index.html",
+      "source": "musikhalle_lb",
+      "city": "ludwigsburg",
+      "slug": "candlelight-weihnachtsklassiker-18122026-musi-1",
+      "weekdays": [],
+      "scraped_at": "2026-12-12T21:51:33.792333+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Musikhalle Ludwigsburg",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/candlelight-weihnachtsklassiker-18122026-musi-1"
     },
     {
       "id": "fc51076473883fb5",
@@ -4270,7 +4516,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:20:59.210876+01:00",
+      "scraped_at": "2026-12-12T21:40:18.826969+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -4278,6 +4524,62 @@
       "editorial_tip": null,
       "source_label": "Residenzschloss Ludwigsburg",
       "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/nachts-im-schloss-2026-12-18-schl-1"
+    },
+    {
+      "id": "d78f5f3afe81c887",
+      "title": "Lorenzo Petrocca Quartet",
+      "date_start": "2026-12-18",
+      "date_end": null,
+      "time": "20:30",
+      "description": "Das Lorenzo Petrocca Quartet tritt mit eigenen Kompositionen auf, die Jazz mit Einflüssen aus anderen Musikrichtungen verbinden. Die Besetzung um den Bandleader Lorenzo Petrocca steht für ein konzentriertes, dialogorientiertes Zusammenspiel.",
+      "location": "Podium, Musikhalle Ludwigsburg",
+      "price": null,
+      "age_min": null,
+      "age_max": null,
+      "tags": [],
+      "link": "https://musikhalle.ludwigsburg.de/site/Ludwigsburg-Musikhalle/node/23250391/zmdetail_523254404800/index.html",
+      "original_url": "https://musikhalle.ludwigsburg.de/site/Ludwigsburg-Musikhalle/node/23250391/zmdetail_523254404800/index.html",
+      "source": "musikhalle_lb",
+      "city": "ludwigsburg",
+      "slug": "lorenzo-petrocca-quartet-18122026-musi",
+      "weekdays": [],
+      "scraped_at": "2026-12-12T21:51:33.792705+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Musikhalle Ludwigsburg",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/lorenzo-petrocca-quartet-18122026-musi"
+    },
+    {
+      "id": "dbcbef071d630034",
+      "title": "Candlelight: Weihnachtsklassiker",
+      "date_start": "2026-12-18",
+      "date_end": null,
+      "time": "20:30 - 21:30",
+      "description": "Bei diesem Candlelight-Konzert erklingen bekannte Weihnachtslieder in der stimmungsvollen Atmosphäre von Kerzenlicht. Das Programm bietet festliche Klassiker zum Mitsingen und Genießen für die Vorweihnachtszeit.",
+      "location": "Musikhalle Ludwigsburg",
+      "price": null,
+      "age_min": null,
+      "age_max": null,
+      "tags": [
+        "Musik"
+      ],
+      "link": "https://musikhalle.ludwigsburg.de/site/Ludwigsburg-Musikhalle/node/23250391/zmdetail_523256682108/index.html",
+      "original_url": "https://musikhalle.ludwigsburg.de/site/Ludwigsburg-Musikhalle/node/23250391/zmdetail_523256682108/index.html",
+      "source": "musikhalle_lb",
+      "city": "ludwigsburg",
+      "slug": "candlelight-weihnachtsklassiker-18122026-musi-2",
+      "weekdays": [],
+      "scraped_at": "2026-12-12T21:51:33.792965+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Musikhalle Ludwigsburg",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/candlelight-weihnachtsklassiker-18122026-musi-2"
     },
     {
       "id": "80cc0d5d20fa6ad1",
@@ -4302,7 +4604,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:20:44.678318+01:00",
+      "scraped_at": "2026-12-12T21:40:03.936633+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -4333,7 +4635,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:20:45.300043+01:00",
+      "scraped_at": "2026-12-12T21:40:05.363291+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -4365,7 +4667,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:20:29.746731+01:00",
+      "scraped_at": "2026-12-12T21:39:49.241243+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -4396,7 +4698,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:21:00.047107+01:00",
+      "scraped_at": "2026-12-12T21:40:15.353976+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -4425,7 +4727,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:20:30.068211+01:00",
+      "scraped_at": "2026-12-12T21:39:50.820677+01:00",
       "extraction_confidence": 0.6,
       "is_new": false,
       "is_booked_out": false,
@@ -4454,7 +4756,7 @@
       "city": "freiberg",
       "slug": "shaun-das-schaf---spuk-im-kuerbisfeld-2026-12-18t143000-europeberlin-frei",
       "weekdays": [],
-      "scraped_at": "2026-12-12T11:20:29.521835+01:00",
+      "scraped_at": "2026-12-12T21:39:49.772643+01:00",
       "extraction_confidence": 0.85,
       "is_new": false,
       "is_booked_out": false,
@@ -4481,7 +4783,7 @@
       "city": "freiberg",
       "slug": "bfb-repair-cafe-2026-12-18t160000-europeberlin-frei",
       "weekdays": [],
-      "scraped_at": "2026-12-12T11:20:30.346596+01:00",
+      "scraped_at": "2026-12-12T21:39:50.598783+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -4508,7 +4810,7 @@
       "city": "freiberg",
       "slug": "bibi-blocksberg---die-total-verhexte-zeitreise-2026-12-18t1615000100-frei",
       "weekdays": [],
-      "scraped_at": "2026-12-12T11:20:30.346950+01:00",
+      "scraped_at": "2026-12-12T21:39:50.599146+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -4537,7 +4839,7 @@
       "city": "freiberg",
       "slug": "heimsuchung---eine-jahrhundertgeschichte-2026-12-18t1815000100-frei",
       "weekdays": [],
-      "scraped_at": "2026-12-12T11:20:30.347239+01:00",
+      "scraped_at": "2026-12-12T21:39:50.599419+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -4567,7 +4869,7 @@
       "city": "freiberg",
       "slug": "vaterland-2026-12-18t2030000100-frei",
       "weekdays": [],
-      "scraped_at": "2026-12-12T11:20:30.347480+01:00",
+      "scraped_at": "2026-12-12T21:39:50.599663+01:00",
       "extraction_confidence": 0.92,
       "is_new": false,
       "is_booked_out": false,
@@ -4599,7 +4901,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:21:23.292170+01:00",
+      "scraped_at": "2026-12-12T21:40:43.840564+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -4630,7 +4932,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:21:24.140308+01:00",
+      "scraped_at": "2026-12-12T21:40:44.767313+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -4661,7 +4963,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:21:01.651249+01:00",
+      "scraped_at": "2026-12-12T21:40:18.801092+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -4692,7 +4994,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:21:01.651367+01:00",
+      "scraped_at": "2026-12-12T21:40:18.801205+01:00",
       "extraction_confidence": 0.7,
       "is_new": false,
       "is_booked_out": false,
@@ -4724,7 +5026,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:21:08.817761+01:00",
+      "scraped_at": "2026-12-12T21:40:25.071754+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -4753,7 +5055,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:22:20.078282+01:00",
+      "scraped_at": "2026-12-12T21:41:41.511526+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -4782,7 +5084,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:22:14.164906+01:00",
+      "scraped_at": "2026-12-12T21:42:20.496423+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -4811,7 +5113,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:22:14.164912+01:00",
+      "scraped_at": "2026-12-12T21:42:20.496435+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -4843,7 +5145,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:22:32.092341+01:00",
+      "scraped_at": "2026-12-12T21:42:39.500096+01:00",
       "extraction_confidence": 0.75,
       "is_new": false,
       "is_booked_out": false,
@@ -4876,7 +5178,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:22:32.092344+01:00",
+      "scraped_at": "2026-12-12T21:42:39.500098+01:00",
       "extraction_confidence": 0.85,
       "is_new": false,
       "is_booked_out": false,
@@ -4909,7 +5211,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:22:32.092338+01:00",
+      "scraped_at": "2026-12-12T21:42:39.500093+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -4938,7 +5240,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:23:07.277695+01:00",
+      "scraped_at": "2026-12-12T21:42:40.528820+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -4967,7 +5269,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:24:53.549169+01:00",
+      "scraped_at": "2026-12-12T21:44:22.974357+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -4998,7 +5300,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:24:55.291231+01:00",
+      "scraped_at": "2026-12-12T21:44:26.785238+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -5035,7 +5337,7 @@
         5,
         6
       ],
-      "scraped_at": "2026-12-12T11:26:13.893620+01:00",
+      "scraped_at": "2026-12-12T21:45:07.054521+01:00",
       "extraction_confidence": 0.75,
       "is_new": false,
       "is_booked_out": false,
@@ -5064,7 +5366,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:26:13.893664+01:00",
+      "scraped_at": "2026-12-12T21:45:07.054568+01:00",
       "extraction_confidence": 0.85,
       "is_new": false,
       "is_booked_out": false,
@@ -5093,7 +5395,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:26:20.778460+01:00",
+      "scraped_at": "2026-12-12T21:45:13.798119+01:00",
       "extraction_confidence": 0.75,
       "is_new": false,
       "is_booked_out": false,
@@ -5124,7 +5426,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:27:21.710429+01:00",
+      "scraped_at": "2026-12-12T21:46:02.331979+01:00",
       "extraction_confidence": 0.85,
       "is_new": false,
       "is_booked_out": false,
@@ -5153,7 +5455,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:27:26.406610+01:00",
+      "scraped_at": "2026-12-12T21:46:07.125476+01:00",
       "extraction_confidence": 0.85,
       "is_new": false,
       "is_booked_out": false,
@@ -5184,7 +5486,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:27:33.188414+01:00",
+      "scraped_at": "2026-12-12T21:46:12.922280+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -5216,7 +5518,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:27:49.566408+01:00",
+      "scraped_at": "2026-12-12T21:46:09.290680+01:00",
       "extraction_confidence": 0.95,
       "is_new": false,
       "is_booked_out": false,
@@ -5247,7 +5549,7 @@
       "weekdays": [
         5
       ],
-      "scraped_at": "2026-12-12T11:27:49.566487+01:00",
+      "scraped_at": "2026-12-12T21:46:09.290754+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -5276,7 +5578,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:22:19.341540+01:00",
+      "scraped_at": "2026-12-12T21:45:50.123896+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -5307,7 +5609,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:21:02.760522+01:00",
+      "scraped_at": "2026-12-12T21:40:22.098793+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -5339,7 +5641,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:22:08.662938+01:00",
+      "scraped_at": "2026-12-12T21:45:39.862531+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -5368,7 +5670,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:28:28.316751+01:00",
+      "scraped_at": "2026-12-12T21:51:18.649253+01:00",
       "extraction_confidence": 0.6,
       "is_new": false,
       "is_booked_out": false,
@@ -5399,7 +5701,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:21:04.170617+01:00",
+      "scraped_at": "2026-12-12T21:40:23.436828+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -5407,6 +5709,66 @@
       "editorial_tip": null,
       "source_label": "Residenzschloss Ludwigsburg",
       "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/etikette-und-intrigen-2026-12-19-schl"
+    },
+    {
+      "id": "78bcdfdbad0caca8",
+      "title": "Die rote Zora",
+      "date_start": "2026-12-19",
+      "date_end": null,
+      "time": "16:00",
+      "description": "Die rote Zora ist eine Theaterinszenierung, die auf dem gleichnamigen Kinderbuch von Kurt Held basiert. Im Mittelpunkt stehen die mutige Anführerin einer Straßenbande und ihre Abenteuer in einer Welt voller Gefahren und Freundschaft.",
+      "location": "Kunstzentrum Karlskaserne",
+      "price": null,
+      "age_min": null,
+      "age_max": null,
+      "tags": [],
+      "link": "https://karlskaserne.ludwigsburg.de/site/Ludwigsburg-Karlskaserne-2025/node/23666757/zmdetail_523256591252/DieroteZora.html",
+      "original_url": "https://karlskaserne.ludwigsburg.de/site/Ludwigsburg-Karlskaserne-2025/node/23666757/zmdetail_523256591252/DieroteZora.html",
+      "source": "karlskaserne_veranstaltungen",
+      "city": "ludwigsburg",
+      "slug": "die-rote-zora-2026-12-19-karl",
+      "weekdays": [
+        6
+      ],
+      "scraped_at": "2026-12-12T21:41:58.479812+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Kunstzentrum Karlskaserne",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/die-rote-zora-2026-12-19-karl"
+    },
+    {
+      "id": "557bad33dd004968",
+      "title": "WEIHNACHTEN MIT MOZART – GAECHINGER CANTOREY",
+      "date_start": "2026-12-19",
+      "date_end": null,
+      "time": "19",
+      "description": "Die Gächinger Cantorey, ein auf Chor- und Barockmusik spezialisiertes Ensemble, widmet sich in diesem Konzert weihnachtlichen Werken aus dem Umfeld Wolfgang Amadeus Mozarts. Die Verbindung von festlicher Chormusik und klassischer Wiener Tradition macht den Abend zu einem besinnlichen Hörerlebnis.",
+      "location": "Forum am Schlosspark",
+      "price": null,
+      "age_min": null,
+      "age_max": null,
+      "tags": [
+        "Musik"
+      ],
+      "link": "https://forum.ludwigsburg.de/site/Ludwigsburg-Forum-2024/node/23055517/zmdetail_523255343279/index.html",
+      "original_url": "https://forum.ludwigsburg.de/site/Ludwigsburg-Forum-2024/node/23055517/zmdetail_523255343279/index.html",
+      "source": "forum_schlosspark",
+      "city": "ludwigsburg",
+      "slug": "weihnachten-mit-mozart-gaechinger-cantorey-2026-12-19-foru",
+      "weekdays": [
+        6
+      ],
+      "scraped_at": "2026-12-12T21:51:04.784727+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Forum am Schlosspark Ludwigsburg",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/weihnachten-mit-mozart-gaechinger-cantorey-2026-12-19-foru"
     },
     {
       "id": "d0f91dc233070913",
@@ -5430,7 +5792,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:21:05.660193+01:00",
+      "scraped_at": "2026-12-12T21:40:24.804987+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -5438,6 +5800,35 @@
       "editorial_tip": null,
       "source_label": "Residenzschloss Ludwigsburg",
       "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/schaurig-schoen-2026-12-19-schl"
+    },
+    {
+      "id": "97756fa7882f3f1f",
+      "title": "Biyon Kattilathu",
+      "date_start": "2026-12-19",
+      "date_end": null,
+      "time": "20",
+      "description": "Biyon Kattilathu tritt als Künstler oder Referent auf. Zum Format und Programm der Veranstaltung liegen keine weiteren Angaben vor.\n\n*Hinweis: Für eine aussagekräftige Beschreibung fehlen Angaben wie Kategorie, Format und Inhalt. Bitte ergänze die Beschreibung oder die Tags, dann formuliere ich den Text neu.*",
+      "location": "Forum am Schlosspark, Bürgersaal",
+      "price": null,
+      "age_min": null,
+      "age_max": null,
+      "tags": [],
+      "link": "https://forum.ludwigsburg.de/site/Ludwigsburg-Forum-2024/node/23055517/zmdetail_523255393651/index.html",
+      "original_url": "https://forum.ludwigsburg.de/site/Ludwigsburg-Forum-2024/node/23055517/zmdetail_523255393651/index.html",
+      "source": "forum_schlosspark",
+      "city": "ludwigsburg",
+      "slug": "biyon-kattilathu-2026-12-19-foru",
+      "weekdays": [
+        6
+      ],
+      "scraped_at": "2026-12-12T21:51:04.784917+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Forum am Schlosspark Ludwigsburg",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/biyon-kattilathu-2026-12-19-foru"
     },
     {
       "id": "f70002adfa1266b5",
@@ -5461,7 +5852,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:20:45.912270+01:00",
+      "scraped_at": "2026-12-12T21:40:05.972591+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -5490,7 +5881,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:20:46.561589+01:00",
+      "scraped_at": "2026-12-12T21:40:06.576080+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -5523,7 +5914,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:20:30.256229+01:00",
+      "scraped_at": "2026-12-12T21:39:49.749489+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -5552,7 +5943,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:21:00.047112+01:00",
+      "scraped_at": "2026-12-12T21:40:15.353982+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -5581,7 +5972,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:21:00.047117+01:00",
+      "scraped_at": "2026-12-12T21:40:15.353987+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -5610,7 +6001,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:21:00.047121+01:00",
+      "scraped_at": "2026-12-12T21:40:15.353993+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -5641,7 +6032,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:21:00.047127+01:00",
+      "scraped_at": "2026-12-12T21:40:15.353998+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -5672,7 +6063,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:20:30.068213+01:00",
+      "scraped_at": "2026-12-12T21:39:50.820679+01:00",
       "extraction_confidence": 0.9,
       "is_new": false,
       "is_booked_out": false,
@@ -5699,7 +6090,7 @@
       "city": "freiberg",
       "slug": "freiberger-wochenmarkt-2026-12-19t0700000100-frei",
       "weekdays": [],
-      "scraped_at": "2026-12-12T11:20:30.347650+01:00",
+      "scraped_at": "2026-12-12T21:39:50.599843+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -5730,7 +6121,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:20:31.165114+01:00",
+      "scraped_at": "2026-12-12T21:39:51.419052+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -5757,7 +6148,7 @@
       "city": "freiberg",
       "slug": "textil-reparaturwerkstatt-kittelflickerei-2026-12-19t150000-europeberlin-frei",
       "weekdays": [],
-      "scraped_at": "2026-12-12T11:20:31.165429+01:00",
+      "scraped_at": "2026-12-12T21:39:51.419355+01:00",
       "extraction_confidence": 0.9,
       "is_new": false,
       "is_booked_out": false,
@@ -5787,7 +6178,7 @@
       "city": "freiberg",
       "slug": "emmvee---ich-bitte-um-verzeihung-2026-12-19t170000-europeberlin-frei",
       "weekdays": [],
-      "scraped_at": "2026-12-12T11:20:31.165902+01:00",
+      "scraped_at": "2026-12-12T21:39:51.419802+01:00",
       "extraction_confidence": 0.85,
       "is_new": false,
       "is_booked_out": false,
@@ -5817,7 +6208,7 @@
         0,
         6
       ],
-      "scraped_at": "2026-12-12T11:20:34.962522+01:00",
+      "scraped_at": "2026-12-12T21:39:54.450914+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -5849,7 +6240,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:21:25.043425+01:00",
+      "scraped_at": "2026-12-12T21:40:45.692141+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -5880,7 +6271,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:21:25.876642+01:00",
+      "scraped_at": "2026-12-12T21:40:46.865694+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -5909,7 +6300,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:21:26.705717+01:00",
+      "scraped_at": "2026-12-12T21:40:48.001259+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -5938,7 +6329,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:21:27.611235+01:00",
+      "scraped_at": "2026-12-12T21:40:49.135507+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -5969,7 +6360,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:22:15.934574+01:00",
+      "scraped_at": "2026-12-12T21:42:21.933798+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -6000,7 +6391,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:22:15.934525+01:00",
+      "scraped_at": "2026-12-12T21:42:21.933696+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -6032,7 +6423,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:22:32.092347+01:00",
+      "scraped_at": "2026-12-12T21:42:39.500101+01:00",
       "extraction_confidence": 0.85,
       "is_new": false,
       "is_booked_out": false,
@@ -6063,7 +6454,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:22:36.417962+01:00",
+      "scraped_at": "2026-12-12T21:42:31.926851+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -6095,7 +6486,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:22:51.766679+01:00",
+      "scraped_at": "2026-12-12T21:42:46.894255+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -6124,7 +6515,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:22:52.963422+01:00",
+      "scraped_at": "2026-12-12T21:42:48.091629+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -6155,7 +6546,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:22:54.202219+01:00",
+      "scraped_at": "2026-12-12T21:42:49.218601+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -6184,7 +6575,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:23:07.277737+01:00",
+      "scraped_at": "2026-12-12T21:42:40.528904+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -6213,7 +6604,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:23:07.277764+01:00",
+      "scraped_at": "2026-12-12T21:42:40.528963+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -6244,7 +6635,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:23:26.877266+01:00",
+      "scraped_at": "2026-12-12T21:43:00.231025+01:00",
       "extraction_confidence": 0.6,
       "is_new": false,
       "is_booked_out": false,
@@ -6273,7 +6664,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:23:24.515300+01:00",
+      "scraped_at": "2026-12-12T21:43:22.068037+01:00",
       "extraction_confidence": 0.65,
       "is_new": false,
       "is_booked_out": false,
@@ -6304,7 +6695,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:25:24.106903+01:00",
+      "scraped_at": "2026-12-12T21:44:16.229087+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -6335,7 +6726,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:25:34.764440+01:00",
+      "scraped_at": "2026-12-12T21:44:27.764094+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -6366,7 +6757,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:26:22.296326+01:00",
+      "scraped_at": "2026-12-12T21:45:15.312082+01:00",
       "extraction_confidence": 0.85,
       "is_new": false,
       "is_booked_out": false,
@@ -6395,7 +6786,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:26:33.081432+01:00",
+      "scraped_at": "2026-12-12T21:45:28.916760+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -6424,7 +6815,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T02:05:23.549545+01:00",
+      "scraped_at": "2026-12-12T21:45:54.937175+01:00",
       "extraction_confidence": 0.75,
       "is_new": false,
       "is_booked_out": false,
@@ -6453,7 +6844,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:27:13.047932+01:00",
+      "scraped_at": "2026-12-12T21:45:54.041460+01:00",
       "extraction_confidence": 0.85,
       "is_new": false,
       "is_booked_out": false,
@@ -6484,7 +6875,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:27:22.434676+01:00",
+      "scraped_at": "2026-12-12T21:46:03.061174+01:00",
       "extraction_confidence": 0.85,
       "is_new": false,
       "is_booked_out": false,
@@ -6513,7 +6904,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:27:34.188530+01:00",
+      "scraped_at": "2026-12-12T21:46:13.870073+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -6542,7 +6933,7 @@
       "weekdays": [
         6
       ],
-      "scraped_at": "2026-12-12T11:27:49.566567+01:00",
+      "scraped_at": "2026-12-12T21:46:09.290828+01:00",
       "extraction_confidence": 0.7,
       "is_new": false,
       "is_booked_out": false,
@@ -6573,7 +6964,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:21:06.983902+01:00",
+      "scraped_at": "2026-12-12T21:40:26.134585+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -6604,7 +6995,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:21:08.470153+01:00",
+      "scraped_at": "2026-12-12T21:40:27.414094+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -6633,7 +7024,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:28:31.106999+01:00",
+      "scraped_at": "2026-12-12T21:51:28.974853+01:00",
       "extraction_confidence": 0.6,
       "is_new": false,
       "is_booked_out": false,
@@ -6664,7 +7055,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:21:10.157741+01:00",
+      "scraped_at": "2026-12-12T21:40:28.726587+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -6672,6 +7063,67 @@
       "editorial_tip": null,
       "source_label": "Residenzschloss Ludwigsburg",
       "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/etikette-und-intrigen-2026-12-20-schl"
+    },
+    {
+      "id": "fd6b45fe4f1e04f8",
+      "title": "Die rote Zora",
+      "date_start": "2026-12-20",
+      "date_end": null,
+      "time": "16:00",
+      "description": "Die rote Zora ist eine Theaterproduktion für junge Zuschauer. Sie erzählt die Geschichte der wilden Räuberin, die mit ihrer Bande auf Abenteuer zieht und dabei für Mut und Zusammenhalt einsteht.",
+      "location": "Kunstzentrum Karlskaserne",
+      "price": null,
+      "age_min": null,
+      "age_max": null,
+      "tags": [],
+      "link": "https://karlskaserne.ludwigsburg.de/site/Ludwigsburg-Karlskaserne-2025/node/23666757/zmdetail_523257347707/DieroteZora.html",
+      "original_url": "https://karlskaserne.ludwigsburg.de/site/Ludwigsburg-Karlskaserne-2025/node/23666757/zmdetail_523257347707/DieroteZora.html",
+      "source": "karlskaserne_veranstaltungen",
+      "city": "ludwigsburg",
+      "slug": "die-rote-zora-2026-12-20-karl",
+      "weekdays": [
+        0
+      ],
+      "scraped_at": "2026-12-12T21:42:01.181825+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Kunstzentrum Karlskaserne",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/die-rote-zora-2026-12-20-karl"
+    },
+    {
+      "id": "8d13fc9eb170771b",
+      "title": "KLEOPATRAS TOD – DEUTSCHE RADIO PHILHARMONIE",
+      "date_start": "2026-12-20",
+      "date_end": null,
+      "time": "17",
+      "description": "Die Deutsche Radio Philharmonie widmet sich in diesem Konzert dem Schicksal der ägyptischen Herrscherin Kleopatra und ihrem Tod. Der Abend stellt damit ein historisches Motiv in den Mittelpunkt, das seit Jahrhunderten Stoff für Musik, Literatur und Bühne ist.",
+      "location": "Forum am Schlosspark",
+      "price": null,
+      "age_min": null,
+      "age_max": null,
+      "tags": [
+        "Musik",
+        "Lesung"
+      ],
+      "link": "https://forum.ludwigsburg.de/site/Ludwigsburg-Forum-2024/node/23055517/zmdetail_523255343277/index.html",
+      "original_url": "https://forum.ludwigsburg.de/site/Ludwigsburg-Forum-2024/node/23055517/zmdetail_523255343277/index.html",
+      "source": "forum_schlosspark",
+      "city": "ludwigsburg",
+      "slug": "kleopatras-tod-deutsche-radio-philharmonie-2026-12-20-foru",
+      "weekdays": [
+        0
+      ],
+      "scraped_at": "2026-12-12T21:51:04.785230+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Forum am Schlosspark Ludwigsburg",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/kleopatras-tod-deutsche-radio-philharmonie-2026-12-20-foru"
     },
     {
       "id": "5e5f21bb93a61c50",
@@ -6696,7 +7148,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:20:47.156890+01:00",
+      "scraped_at": "2026-12-12T21:40:07.196673+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -6727,7 +7179,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:20:32.484679+01:00",
+      "scraped_at": "2026-12-12T21:39:53.394886+01:00",
       "extraction_confidence": 0.6,
       "is_new": false,
       "is_booked_out": false,
@@ -6758,7 +7210,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:20:47.774930+01:00",
+      "scraped_at": "2026-12-12T21:40:09.200407+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -6787,7 +7239,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:20:30.765367+01:00",
+      "scraped_at": "2026-12-12T21:39:50.253092+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -6816,7 +7268,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:21:00.047132+01:00",
+      "scraped_at": "2026-12-12T21:40:15.354003+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -6847,7 +7299,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:20:30.068215+01:00",
+      "scraped_at": "2026-12-12T21:39:50.820681+01:00",
       "extraction_confidence": 0.6,
       "is_new": false,
       "is_booked_out": false,
@@ -6878,7 +7330,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:20:31.166321+01:00",
+      "scraped_at": "2026-12-12T21:39:51.420216+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -6907,7 +7359,7 @@
       "city": "freiberg",
       "slug": "emmvee---ich-bitte-um-verzeihung-2026-12-20t170000-europeberlin-frei",
       "weekdays": [],
-      "scraped_at": "2026-12-12T11:20:31.166766+01:00",
+      "scraped_at": "2026-12-12T21:39:51.420656+01:00",
       "extraction_confidence": 0.85,
       "is_new": false,
       "is_booked_out": false,
@@ -6936,7 +7388,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:20:34.962683+01:00",
+      "scraped_at": "2026-12-12T21:39:54.451084+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -6967,7 +7419,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:21:29.295505+01:00",
+      "scraped_at": "2026-12-12T21:40:51.567867+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -6998,7 +7450,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:21:28.447651+01:00",
+      "scraped_at": "2026-12-12T21:40:50.479426+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -7027,7 +7479,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:22:13.061246+01:00",
+      "scraped_at": "2026-12-12T21:41:32.854799+01:00",
       "extraction_confidence": 0.85,
       "is_new": false,
       "is_booked_out": false,
@@ -7058,7 +7510,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:22:13.061249+01:00",
+      "scraped_at": "2026-12-12T21:41:32.854802+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -7087,7 +7539,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:22:13.061243+01:00",
+      "scraped_at": "2026-12-12T21:41:32.854797+01:00",
       "extraction_confidence": 0.75,
       "is_new": false,
       "is_booked_out": false,
@@ -7116,7 +7568,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:22:20.774936+01:00",
+      "scraped_at": "2026-12-12T21:41:42.204792+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -7145,7 +7597,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:22:15.934461+01:00",
+      "scraped_at": "2026-12-12T21:42:21.933573+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -7176,7 +7628,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:22:32.092350+01:00",
+      "scraped_at": "2026-12-12T21:42:39.500104+01:00",
       "extraction_confidence": 0.85,
       "is_new": false,
       "is_booked_out": false,
@@ -7205,7 +7657,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:22:34.157393+01:00",
+      "scraped_at": "2026-12-12T21:42:29.650571+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -7236,7 +7688,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:22:36.418083+01:00",
+      "scraped_at": "2026-12-12T21:42:31.926960+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -7267,7 +7719,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:22:36.418196+01:00",
+      "scraped_at": "2026-12-12T21:42:31.927069+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -7298,7 +7750,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:22:55.339155+01:00",
+      "scraped_at": "2026-12-12T21:42:50.418165+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -7329,7 +7781,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:23:27.617191+01:00",
+      "scraped_at": "2026-12-12T21:43:00.995035+01:00",
       "extraction_confidence": 0.75,
       "is_new": false,
       "is_booked_out": false,
@@ -7360,7 +7812,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:24:26.459158+01:00",
+      "scraped_at": "2026-12-12T21:44:00.159718+01:00",
       "extraction_confidence": 0.65,
       "is_new": false,
       "is_booked_out": false,
@@ -7391,7 +7843,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:24:56.660465+01:00",
+      "scraped_at": "2026-12-12T21:44:28.221158+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -7420,7 +7872,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:25:24.107088+01:00",
+      "scraped_at": "2026-12-12T21:44:16.229265+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -7451,7 +7903,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:25:24.107257+01:00",
+      "scraped_at": "2026-12-12T21:44:16.229436+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -7480,7 +7932,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:25:24.107428+01:00",
+      "scraped_at": "2026-12-12T21:44:16.229607+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -7511,7 +7963,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:26:13.893704+01:00",
+      "scraped_at": "2026-12-12T21:45:07.054610+01:00",
       "extraction_confidence": 0.75,
       "is_new": false,
       "is_booked_out": false,
@@ -7540,7 +7992,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:26:20.778497+01:00",
+      "scraped_at": "2026-12-12T21:45:13.798159+01:00",
       "extraction_confidence": 0.75,
       "is_new": false,
       "is_booked_out": false,
@@ -7572,7 +8024,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:26:34.501895+01:00",
+      "scraped_at": "2026-12-12T21:45:30.354453+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -7603,7 +8055,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:26:52.843269+01:00",
+      "scraped_at": "2026-12-12T21:45:50.368193+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -7632,7 +8084,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:27:13.047979+01:00",
+      "scraped_at": "2026-12-12T21:45:54.041506+01:00",
       "extraction_confidence": 0.85,
       "is_new": false,
       "is_booked_out": false,
@@ -7663,7 +8115,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:27:15.685792+01:00",
+      "scraped_at": "2026-12-12T21:45:56.650390+01:00",
       "extraction_confidence": 0.75,
       "is_new": false,
       "is_booked_out": false,
@@ -7694,7 +8146,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-12T11:27:23.178397+01:00",
+      "scraped_at": "2026-12-12T21:46:03.802512+01:00",
       "extraction_confidence": 0.85,
       "is_new": false,
       "is_booked_out": false,
