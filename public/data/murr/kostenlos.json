@@ -1,7 +1,7 @@
 {
   "subset": "kostenlos",
-  "generated_at": "2026-12-11T06:00:03.118980+01:00",
-  "event_count": 2,
+  "generated_at": "2026-12-12T02:16:52.484153+01:00",
+  "event_count": 3,
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
   "events": [
     {
@@ -24,7 +24,7 @@
       "weekdays": [
         0
       ],
-      "scraped_at": "2026-12-11T02:04:39.541229+01:00",
+      "scraped_at": "2026-12-12T02:04:20.748757+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -34,33 +34,69 @@
       "canonical_url": "https://www.rausgucken.de/murr/events/lebendiger-adventskalender-2026-12-13-murr"
     },
     {
-      "id": "23e36ee29e69b26f",
-      "title": "Bilderbuchkino",
+      "id": "246c2a0e85c574c9",
+      "title": "Bilderbuchkino & Basteln",
       "date_start": "2026-12-15",
       "date_end": null,
       "time": "15:30 - 16:30",
-      "description": "Im Bilderbuchkino der Ortsbücherei Murr werden Bilderbücher gemeinsam angeschaut und vorgelesen. Im Anschluss wird gebastelt. Eine Anmeldung ist erforderlich.",
+      "description": "Beim Bilderbuchkino der Ortsbücherei Murr werden Geschichten aus Bilderbüchern auf die Leinwand gebracht, anschließend dürfen die Kinder selbst basteln. Die Veranstaltung richtet sich an Vorschulkinder, die gerne lesen oder vorlesen hören.",
       "location": "Ortsbücherei",
       "price": "Kostenlos",
-      "age_min": null,
-      "age_max": null,
-      "tags": [],
-      "link": "https://www.gemeinde-murr.de/freizeit-kultur-tourismus/veranstaltungskalender/1150/bilderbuchkino",
-      "original_url": "https://www.gemeinde-murr.de/freizeit-kultur-tourismus/veranstaltungskalender/1150/bilderbuchkino",
+      "age_min": 4,
+      "age_max": 12,
+      "tags": [
+        "Kinder",
+        "Lesung",
+        "Familie"
+      ],
+      "link": "https://www.gemeinde-murr.de/freizeit-kultur-tourismus/veranstaltungskalender/1150/bilderbuchkino-und-basteln",
+      "original_url": "https://www.gemeinde-murr.de/freizeit-kultur-tourismus/veranstaltungskalender/1150/bilderbuchkino-und-basteln",
       "source": "murr_gemeinde",
       "city": "murr",
-      "slug": "bilderbuchkino-2026-12-15-murr",
+      "slug": "bilderbuchkino-basteln-2026-12-15-murr",
       "weekdays": [
         2
       ],
-      "scraped_at": "2026-12-11T02:04:40.838686+01:00",
+      "scraped_at": "2026-12-12T02:04:22.050544+01:00",
       "extraction_confidence": 1.0,
-      "is_new": false,
+      "is_new": true,
       "is_booked_out": false,
       "sponsored": false,
       "editorial_tip": null,
       "source_label": "Gemeinde Murr",
-      "canonical_url": "https://www.rausgucken.de/murr/events/bilderbuchkino-2026-12-15-murr"
+      "canonical_url": "https://www.rausgucken.de/murr/events/bilderbuchkino-basteln-2026-12-15-murr"
+    },
+    {
+      "id": "e3fb8d6fee77c4be",
+      "title": "Weihnachtsgeschichten",
+      "date_start": "2026-12-16",
+      "date_end": null,
+      "time": "17:00 - 17:30",
+      "description": "In der Ortsbücherei Murr werden Weihnachtsgeschichten für Kinder vorgelesen. Die Veranstaltung richtet sich an kleine Zuhörer, die festliche Erzählungen in gemütlicher Runde erleben möchten.",
+      "location": "Ortsbücherei Murr",
+      "price": "Kostenlos",
+      "age_min": 4,
+      "age_max": 12,
+      "tags": [
+        "Kinder",
+        "Familie"
+      ],
+      "link": "https://www.gemeinde-murr.de/freizeit-kultur-tourismus/veranstaltungskalender/1168/weihnachtsgeschichten",
+      "original_url": "https://www.gemeinde-murr.de/freizeit-kultur-tourismus/veranstaltungskalender/1168/weihnachtsgeschichten",
+      "source": "murr_gemeinde",
+      "city": "murr",
+      "slug": "weihnachtsgeschichten-2026-12-16-murr",
+      "weekdays": [
+        3
+      ],
+      "scraped_at": "2026-12-12T02:04:27.000199+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Gemeinde Murr",
+      "canonical_url": "https://www.rausgucken.de/murr/events/weihnachtsgeschichten-2026-12-16-murr"
     }
   ]
 }

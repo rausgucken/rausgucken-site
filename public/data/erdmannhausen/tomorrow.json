@@ -1,7 +1,7 @@
 {
   "subset": "tomorrow",
-  "generated_at": "2026-12-11T06:00:03.067364+01:00",
-  "event_count": 2,
+  "generated_at": "2026-12-12T02:16:57.416129+01:00",
+  "event_count": 3,
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
   "events": [
     {
@@ -25,7 +25,7 @@
         0,
         6
       ],
-      "scraped_at": "2026-12-11T02:05:19.531853+01:00",
+      "scraped_at": "2026-12-12T02:05:12.220929+01:00",
       "extraction_confidence": 0.85,
       "is_new": false,
       "is_booked_out": false,
@@ -35,33 +35,66 @@
       "canonical_url": "https://www.rausgucken.de/erdmannhausen/events/juniorinnen-hallenturnier-und-9m-turnier-2026-12-12-erdm"
     },
     {
-      "id": "6435c23fb338c5e1",
-      "title": "Christbaumverkauf",
-      "date_start": "2026-12-12",
+      "id": "a844219cc034b7fe",
+      "title": "Gottesdienst am 3. Advent",
+      "date_start": "2026-12-13",
       "date_end": null,
-      "time": "09:00 - 17:00",
-      "description": "Im Rahmen des Christbaumverkaufs kann die Gemeinschaft mit dem Verkauf von Bäumen und Dekorationen beitragen. Erstellt werden sollen somit nicht nur ein schönster Weihnachtsbaum, sondern auch für die Kirche wichtige Mittel.",
+      "time": "10:00 - 10:00",
+      "description": "In der Evangelschen Kirche findet ein Gottesdienst zum 3. Advent statt. Die Veranstaltung richtet sich an Familien und bietet spirituelle Reflektionen.",
       "location": "Evang. Kirche",
       "price": null,
-      "age_min": null,
+      "age_min": 4,
       "age_max": null,
-      "tags": [],
+      "tags": [
+        "Familie"
+      ],
       "link": "https://www.erdmannhausen.de/sport-kultur-freizeit/veranstaltungen",
       "original_url": "https://www.erdmannhausen.de/sport-kultur-freizeit/veranstaltungen",
       "source": "erdmannhausen_stadt",
       "city": "erdmannhausen",
-      "slug": "christbaumverkauf-2026-12-12-erdm",
+      "slug": "gottesdienst-am-3-advent-2026-12-13-erdm",
       "weekdays": [
-        6
+        0
       ],
-      "scraped_at": "2026-12-11T02:05:19.531799+01:00",
-      "extraction_confidence": 0.85,
+      "scraped_at": "2026-12-12T02:05:12.221052+01:00",
+      "extraction_confidence": 0.75,
       "is_new": false,
       "is_booked_out": false,
       "sponsored": false,
       "editorial_tip": null,
       "source_label": "Gemeinde Erdmannhausen",
-      "canonical_url": "https://www.rausgucken.de/erdmannhausen/events/christbaumverkauf-2026-12-12-erdm"
+      "canonical_url": "https://www.rausgucken.de/erdmannhausen/events/gottesdienst-am-3-advent-2026-12-13-erdm"
+    },
+    {
+      "id": "d7742151e82a0385",
+      "title": "Adventsliedersingen Kirchenchor",
+      "date_start": "2026-12-13",
+      "date_end": null,
+      "time": "18:00 - 18:00",
+      "description": "Ein Kirchenchor singt Adventslieder in der Evang. Kirche. Ein musikalischer Besuch für die ganze Familie.",
+      "location": "Evang. Kirche",
+      "price": null,
+      "age_min": 4,
+      "age_max": null,
+      "tags": [
+        "Familie"
+      ],
+      "link": "https://www.erdmannhausen.de/sport-kultur-freizeit/veranstaltungen",
+      "original_url": "https://www.erdmannhausen.de/sport-kultur-freizeit/veranstaltungen",
+      "source": "erdmannhausen_stadt",
+      "city": "erdmannhausen",
+      "slug": "adventsliedersingen-kirchenchor-2026-12-13-erdm",
+      "weekdays": [
+        0
+      ],
+      "scraped_at": "2026-12-12T02:05:12.221093+01:00",
+      "extraction_confidence": 0.9,
+      "is_new": false,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Gemeinde Erdmannhausen",
+      "canonical_url": "https://www.rausgucken.de/erdmannhausen/events/adventsliedersingen-kirchenchor-2026-12-13-erdm"
     }
   ]
 }
