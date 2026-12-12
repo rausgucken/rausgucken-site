@@ -1,89 +1,74 @@
 {
-  "scraped_at": "2026-12-12T05:13:51.919287+01:00",
+  "scraped_at": "2026-12-12T12:41:13.125191+01:00",
   "city": "ludwigsburg",
-  "event_count": 849,
+  "event_count": 722,
   "flagged_count": 0,
   "expired_count": 2,
   "sources_scraped": [
     "blueba",
     "demokratisches_zentrum",
-    "forum_schlosspark",
     "garnisonmuseum",
     "kunstverein_ausstellungen",
     "ludwigsburg_stadt",
-    "museum",
-    "musikhalle_lb",
     "schloss",
     "stabi"
   ],
   "source_counts": {
-    "ludwigsburg_stadt": 46,
-    "museum": 50,
+    "ludwigsburg_stadt": 50,
     "blueba": 10,
+    "demokratisches_zentrum": 12,
     "kunstverein_ausstellungen": 1,
     "stabi": 195,
     "schloss": 453,
-    "garnisonmuseum": 1,
-    "musikhalle_lb": 48,
-    "forum_schlosspark": 40,
-    "demokratisches_zentrum": 5
+    "garnisonmuseum": 1
   },
   "sources_failed": [],
-  "data_hash": "c4f4abf9f8cec37c",
+  "data_hash": "51fa687bd16ca228",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
   "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 12.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "ludwigsburg_stadt": 1.0,
-    "museum": 1.0,
     "blueba": 1.0,
+    "demokratisches_zentrum": 0.92,
     "kunstverein_ausstellungen": 1.0,
     "stabi": 1.0,
     "schloss": 1.0,
-    "garnisonmuseum": 1.0,
-    "musikhalle_lb": 1.0,
-    "forum_schlosspark": 1.0,
-    "demokratisches_zentrum": 0.93
+    "garnisonmuseum": 1.0
   },
   "source_event_counts": {
-    "ludwigsburg_stadt": 46,
-    "museum": 50,
+    "ludwigsburg_stadt": 50,
     "blueba": 10,
+    "demokratisches_zentrum": 12,
     "kunstverein_ausstellungen": 1,
     "stabi": 195,
     "schloss": 453,
-    "garnisonmuseum": 1,
-    "musikhalle_lb": 48,
-    "forum_schlosspark": 40,
-    "demokratisches_zentrum": 5
+    "garnisonmuseum": 1
   },
   "count_drift_warnings": {
     "garnisonmuseum": "Count drift: 1 vs historical avg 2"
   },
   "quality_report": {
     "regression_pass_rate": 1.0,
-    "flagged_rate_current": 0.009,
+    "flagged_rate_current": 0.001,
     "flagged_rate_4week_avg": 0.007,
-    "trend": "rising",
-    "runtime_minutes": 13.9,
-    "runtime_delta_vs_baseline": -0.614,
+    "trend": "improving",
+    "runtime_minutes": 80.9,
+    "runtime_delta_vs_baseline": 1.247,
     "source_health": {
       "ludwigsburg_stadt": 1.0,
-      "museum": 1.0,
       "blueba": 1.0,
+      "demokratisches_zentrum": 0.92,
       "kunstverein_ausstellungen": 1.0,
       "stabi": 1.0,
       "schloss": 1.0,
-      "garnisonmuseum": 1.0,
-      "musikhalle_lb": 1.0,
-      "forum_schlosspark": 1.0,
-      "demokratisches_zentrum": 0.93
+      "garnisonmuseum": 1.0
     },
     "count_drift_warnings": {
       "garnisonmuseum": "Count drift: 1 vs historical avg 2"
     },
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-12T05:14:54.710513+01:00"
+    "generated_at": "2026-12-12T12:42:19.460245+01:00"
   }
 }
