@@ -1,25 +1,25 @@
 {
-  "scraped_at": "2026-12-12T21:56:18.422055+01:00",
+  "scraped_at": "2026-12-13T05:14:42.057758+01:00",
   "city": "loechgau",
-  "event_count": 95,
+  "event_count": 94,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
     "loechgau_gemeinde"
   ],
   "source_counts": {
-    "loechgau_gemeinde": 95
+    "loechgau_gemeinde": 94
   },
   "sources_failed": [],
-  "data_hash": "9e3190daa9c54daf",
+  "data_hash": "f0adac94b069009f",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 12.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 13.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "loechgau_gemeinde": 0.96
   },
   "source_event_counts": {
-    "loechgau_gemeinde": 95
+    "loechgau_gemeinde": 94
   },
   "count_drift_warnings": {},
   "quality_report": {
@@ -27,14 +27,14 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 100.7,
-    "runtime_delta_vs_baseline": 1.797,
+    "runtime_minutes": 19.1,
+    "runtime_delta_vs_baseline": -0.469,
     "source_health": {
       "loechgau_gemeinde": 0.96
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-13T03:41:42.017579+01:00"
+    "generated_at": "2026-12-13T05:20:04.426141+01:00"
   }
 }

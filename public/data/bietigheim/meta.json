@@ -29,10 +29,10 @@
   "quality_report": {
     "regression_pass_rate": 1.0,
     "flagged_rate_current": 0.006,
-    "flagged_rate_4week_avg": 0.01,
-    "trend": "improving",
-    "runtime_minutes": 100.7,
-    "runtime_delta_vs_baseline": 1.797,
+    "flagged_rate_4week_avg": 0.009,
+    "trend": "stable",
+    "runtime_minutes": 19.1,
+    "runtime_delta_vs_baseline": -0.469,
     "source_health": {
       "bietigheim": 1.0,
       "bietigheim_galerie": 0.8
@@ -40,6 +40,6 @@
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-13T03:41:30.071064+01:00"
+    "generated_at": "2026-12-13T05:19:52.434178+01:00"
   }
 }
