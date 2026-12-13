@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T21:55:43.031361+01:00",
+  "generated_at": "2026-12-13T03:35:30.514333+01:00",
   "city": "steinheim",
   "sources": [
     "steinheim_stadt"
   ],
-  "previous_run": "2026-12-12T12:39:10.825148+01:00",
+  "previous_run": "2026-12-12T21:55:43.728518+01:00",
   "count_added": 5,
-  "count_removed": 0,
+  "count_removed": 3,
   "added": [
     {
       "id": "67aca717ff87e23b",
@@ -39,5 +39,24 @@
       "source": "steinheim_stadt"
     }
   ],
-  "removed": []
+  "removed": [
+    {
+      "id": "47b14d007c1dea34",
+      "title": "Lehr- und Besichtigungsfahrt LF³",
+      "date_start": "2026-12-12",
+      "source": "steinheim_stadt"
+    },
+    {
+      "id": "1aa7119106cff9bc",
+      "title": "Bewirtung Weihnachtsmarkt",
+      "date_start": "2026-12-12",
+      "source": "steinheim_stadt"
+    },
+    {
+      "id": "c97ca47196136ce4",
+      "title": "Schlosshof Weihnachtsmarkt",
+      "date_start": "2026-12-12",
+      "source": "steinheim_stadt"
+    }
+  ]
 }

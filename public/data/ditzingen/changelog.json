@@ -1,13 +1,26 @@
 {
-  "generated_at": "2026-12-12T21:53:03.690446+01:00",
+  "generated_at": "2026-12-13T03:34:20.121100+01:00",
   "city": "ditzingen",
   "sources": [
-    "ditzingen_treffpunkt_adler",
-    "ditzingen_stadt"
+    "ditzingen_stadt",
+    "ditzingen_treffpunkt_adler"
   ],
-  "previous_run": "2026-12-12T12:38:20.949101+01:00",
+  "previous_run": "2026-12-12T21:53:04.393850+01:00",
   "count_added": 0,
-  "count_removed": 0,
+  "count_removed": 2,
   "added": [],
-  "removed": []
+  "removed": [
+    {
+      "id": "3a51bd611af87051",
+      "title": "Encaustic - Metallic-Design",
+      "date_start": "2026-12-12",
+      "source": "ditzingen_stadt"
+    },
+    {
+      "id": "0f0f272b2beea2c1",
+      "title": "12. Schöckinger Glühweinfest",
+      "date_start": "2026-12-12",
+      "source": "ditzingen_stadt"
+    }
+  ]
 }

@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-12T21:52:22.658959+01:00",
+  "generated_at": "2026-12-13T03:33:45.209586+01:00",
   "city": "asperg",
   "sources": [
     "glasperlenspiel",
     "asperg_veranstaltungen"
   ],
-  "previous_run": "2026-12-12T12:37:44.912351+01:00",
-  "count_added": 6,
-  "count_removed": 1,
+  "previous_run": "2026-12-12T21:52:23.367901+01:00",
+  "count_added": 7,
+  "count_removed": 3,
   "added": [
     {
       "id": "0238795088f7808d",
@@ -44,13 +44,31 @@
       "title": "Jens Heckermann alias „Kauz“",
       "date_start": "2026-12-11",
       "source": "glasperlenspiel"
-    }
-  ],
-  "removed": [
+    },
     {
       "id": "a94e7e512bc0f970",
       "title": "Hobbykunstmarkt",
       "date_start": "2027-10-03",
+      "source": "asperg_veranstaltungen"
+    }
+  ],
+  "removed": [
+    {
+      "id": "6f630b0b44365ee8",
+      "title": "Wochenmarkt",
+      "date_start": "2026-12-12",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "2eab278a2d82970c",
+      "title": "Bilderbuchkino",
+      "date_start": "2026-12-12",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "fde51b84bcddbe9f",
+      "title": "Theater - Alte Liebe",
+      "date_start": "2026-12-12",
       "source": "asperg_veranstaltungen"
     }
   ]
