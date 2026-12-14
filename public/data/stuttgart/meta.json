@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-13T03:39:20.980278+01:00",
+  "scraped_at": "2026-12-14T02:20:15.221929+01:00",
   "city": "stuttgart",
-  "event_count": 1674,
+  "event_count": 1717,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
@@ -12,16 +12,16 @@
     "werkstatthaus"
   ],
   "source_counts": {
-    "stuttgart_master_feed_index": 1273,
+    "stuttgart_master_feed_index": 1316,
     "stadtbibliothek_stuttgart": 359,
     "werkstatthaus": 9,
     "linkes_zentrum_lilo_hermann": 13,
     "schwarzer_keiler": 20
   },
   "sources_failed": [],
-  "data_hash": "2f44bc092982bdbe",
+  "data_hash": "4d54da54bf191e62",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 13.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 14.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "stuttgart_master_feed_index": 0.99,
@@ -31,7 +31,7 @@
     "schwarzer_keiler": 1.0
   },
   "source_event_counts": {
-    "stuttgart_master_feed_index": 1273,
+    "stuttgart_master_feed_index": 1316,
     "stadtbibliothek_stuttgart": 359,
     "werkstatthaus": 9,
     "linkes_zentrum_lilo_hermann": 13,
@@ -43,8 +43,8 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.001,
     "trend": "stable",
-    "runtime_minutes": 19.1,
-    "runtime_delta_vs_baseline": -0.469,
+    "runtime_minutes": 28.7,
+    "runtime_delta_vs_baseline": -0.203,
     "source_health": {
       "stuttgart_master_feed_index": 0.99,
       "stadtbibliothek_stuttgart": 1.0,
@@ -55,6 +55,6 @@
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-13T05:20:14.985416+01:00"
+    "generated_at": "2026-12-14T02:29:46.199818+01:00"
   }
 }
