@@ -1,25 +1,1303 @@
 {
-  "generated_at": "2026-12-14T02:15:23.815669+01:00",
+  "generated_at": "2026-12-15T02:37:00.947191+01:00",
   "city": "erdmannhausen",
   "sources": [
     "erdmannhausen_stadt"
   ],
-  "previous_run": "2026-12-13T03:35:51.122910+01:00",
-  "count_added": 0,
-  "count_removed": 2,
-  "added": [],
-  "removed": [
+  "previous_run": "2026-12-14T02:15:24.520861+01:00",
+  "count_added": 215,
+  "count_removed": 0,
+  "added": [
     {
-      "id": "a844219cc034b7fe",
-      "title": "Gottesdienst am 3. Advent",
-      "date_start": "2026-12-13",
+      "id": "86d303d020c9a260",
+      "title": "Neujahrgottesdienst",
+      "date_start": "2027-01-01",
       "source": "erdmannhausen_stadt"
     },
     {
-      "id": "d7742151e82a0385",
-      "title": "Adventsliedersingen Kirchenchor",
-      "date_start": "2026-12-13",
+      "id": "4f6f98e6b0926d30",
+      "title": "Sternsinger",
+      "date_start": "2027-01-06",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "f322e18b27d34414",
+      "title": "Allianzgottesdienst",
+      "date_start": "2027-01-10",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "c1541bf9fa4e1054",
+      "title": "Café Quartier",
+      "date_start": "2027-01-12",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "f0f3996b99c76e24",
+      "title": "Repair Café - reparieren statt wegwerfen",
+      "date_start": "2027-01-13",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "f6aa3ab2e1edc177",
+      "title": "Kleeblatt-Kaffee",
+      "date_start": "2027-01-13",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "7b444de00091882c",
+      "title": "Sitzung Verwaltungs- und Technischer Ausschuss",
+      "date_start": "2027-01-14",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "5c12857c5b12d732",
+      "title": "Sardellenfest",
+      "date_start": "2027-01-16",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "d1bc6893c3174d08",
+      "title": "Vorschütz, gemütlicher Nachmittag bei Kaffee und Kuchen",
+      "date_start": "2027-01-20",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "3a227d0ad79f873f",
+      "title": "Offene Singstunde",
+      "date_start": "2027-01-20",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "e5f9d829346493f9",
+      "title": "Bürgerforum",
+      "date_start": "2027-01-20",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "36a155d78cec7dcd",
+      "title": "Andacht im Kleeblatt",
+      "date_start": "2027-01-22",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "cd28b9a11461eac3",
+      "title": "Kinderkleidermarkt",
+      "date_start": "2027-01-23",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "349eae2a75805bc7",
+      "title": "A bissle was ka jeder - Lesung mit Olaf Nägele",
+      "date_start": "2027-01-27",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "a0485343ff003a9e",
+      "title": "Atelier",
+      "date_start": "2027-01-28",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "cb8b2fda844e7ae9",
+      "title": "Andacht im Kleeblatt",
+      "date_start": "2027-01-28",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "4aaa2112a8d48c0a",
+      "title": "Blutspenderehrung",
+      "date_start": "2027-01-28",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "2815d0372a9af36c",
+      "title": "Sitzung Gemeinderat",
+      "date_start": "2027-01-28",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "ac9a4a53b18bbfde",
+      "title": "GSV Budenzauber",
+      "date_start": "2027-01-30",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "ae5f736146bb16c9",
+      "title": "Förderverein Fasching",
+      "date_start": "2027-01-30",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "6d0e623c16181cb9",
+      "title": "Familiengottesdienst mit Konfi3-Kindern, Taufe und Tauferinnerung",
+      "date_start": "2027-01-31",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "6bc2c80812e2dc3f",
+      "title": "Café Quartier",
+      "date_start": "2027-02-02",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "e62cf812ee4ba3d1",
+      "title": "Repair Café",
+      "date_start": "2027-02-03",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "bbafe8ce4e61130c",
+      "title": "Kinderfasching - Rathaussturm",
+      "date_start": "2027-02-04",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "e2414cd05dcaa5dc",
+      "title": "Kinderfasching",
+      "date_start": "2027-02-04",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "a57336ab19072596",
+      "title": "Kleeblatt-Kaffee am Rosenmontag",
+      "date_start": "2027-02-08",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "ddde3189d88b6c42",
+      "title": "Fit und stabil mit einem guten Gleichgewicht - Vortrag mit Bewegung",
+      "date_start": "2027-02-10",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "73c5304d57ae73c6",
+      "title": "Flohmarkt",
+      "date_start": "2027-02-14",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "5b402e7cec92d202",
+      "title": "Segen für alle Liebende",
+      "date_start": "2027-02-14",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "2a26e2be14e16014",
+      "title": "Sitzung Verwaltungs- und Technischer Ausschuss",
+      "date_start": "2027-02-16",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "2f26cfedca33e6c2",
+      "title": "Offene Singstunde",
+      "date_start": "2027-02-17",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "d77af9487c34886f",
+      "title": "Passionsandacht",
+      "date_start": "2027-02-18",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "b290cc7788d5910d",
+      "title": "Frauenkleidermarkt",
+      "date_start": "2027-02-20",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "c80b0f7b15a28648",
+      "title": "Konzert Jazzchor",
+      "date_start": "2027-02-20",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "48ecf8c7382c1d85",
+      "title": "Was hielt die Dörfer einst zusammen?",
+      "date_start": "2027-02-24",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "601021195d356781",
+      "title": "Atelier",
+      "date_start": "2027-02-25",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "3ed58ce88471d044",
+      "title": "Sitzung Gemeinderat",
+      "date_start": "2027-02-25",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "f7a2c7ef1a2a1f3f",
+      "title": "Passionsandacht",
+      "date_start": "2027-02-25",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "06edbc632ef6bf67",
+      "title": "Kinomobil",
+      "date_start": "2027-02-26",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "0b8ecc3edfac5abe",
+      "title": "Mini-Gottesdienst",
+      "date_start": "2027-02-26",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "eaf5c8893569141b",
+      "title": "Familiengottesdienst mit den Konfi3-Kindern und Abendmahl",
+      "date_start": "2027-02-28",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "3f0c3d0daa7f5588",
+      "title": "Café Quartier",
+      "date_start": "2027-03-02",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "2912486a52283a2b",
+      "title": "Repair Café",
+      "date_start": "2027-03-03",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "b4aa197fa7ec6444",
+      "title": "Offene Singstunde",
+      "date_start": "2027-03-03",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "ce6e1f8bb052bcf4",
+      "title": "Kleeblatt-Kaffee",
+      "date_start": "2027-03-03",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "07b47e50e3e081dd",
+      "title": "Passionsandacht",
+      "date_start": "2027-03-04",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "3e92af313aa365e8",
+      "title": "Kindertheater Rote Nase: Clown Paul treibt Sport",
+      "date_start": "2027-03-05",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "69ae723bb104c9bc",
+      "title": "Weltgebetstag",
+      "date_start": "2027-03-05",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "674878f871583e88",
+      "title": "Chosen und Gott erLeben",
+      "date_start": "2027-03-06",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "215c5ea79d22d1c3",
+      "title": "Simanowiz Lesung",
+      "date_start": "2027-03-08",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "9fe5ab572ccdea0b",
+      "title": "Sitzung Verwaltungs- und Technischer Ausschuss",
+      "date_start": "2027-03-09",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "b6aa822176f34b9d",
+      "title": "Spielenachmittag",
+      "date_start": "2027-03-10",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "720aff32f0e3e116",
+      "title": "Passionsandacht",
+      "date_start": "2027-03-10",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "f0f7608df0b60157",
+      "title": "Rund um Ostern - Vortrag mit Susanne Roller",
+      "date_start": "2027-03-10",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "a60543016cc05c76",
+      "title": "Bezirksposaunentag 2027 mit Gottesdienst",
+      "date_start": "2027-03-14",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "648e2d2d9ba818e4",
+      "title": "Seniorennachmittag",
+      "date_start": "2027-03-17",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "c9bfa184a92edcb1",
+      "title": "Sitzung Gemeinderat",
+      "date_start": "2027-03-18",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "7ffa1167192cd939",
+      "title": "Passionsandacht",
+      "date_start": "2027-03-18",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "708f86ac454f4366",
+      "title": "Gottesdienst an Palmsonntag mit diamantener Jubelkonfirmation",
+      "date_start": "2027-03-21",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "b0b2431691af6d7f",
+      "title": "Osterbrunnenfest",
+      "date_start": "2027-03-21",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "a8c3ce5f067ee51f",
+      "title": "Atelier",
+      "date_start": "2027-03-25",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "7ab5d856907ad515",
+      "title": "Gottesdienst mit Abendmahl am Gründonnerstag",
+      "date_start": "2027-03-25",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "526561a22fcad066",
+      "title": "Gottesdienst mit Abendmahl an Karfreitag",
+      "date_start": "2027-03-26",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "15ec53344e84c015",
+      "title": "Karfreitag Essen",
+      "date_start": "2027-03-26",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "0277923e9330f8b9",
+      "title": "Osternachtsgottesdienst",
+      "date_start": "2027-03-28",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "9e40832498ae5dfe",
+      "title": "Auferstehungsfeier auf dem Friedhof mit Bläser",
+      "date_start": "2027-03-28",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "689d7dd64dd77815",
+      "title": "Distriktsfamiliengottesdienst mit dem Kirchenchor",
+      "date_start": "2027-03-29",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "5f3e0657d7fedcfd",
+      "title": "Café Quartier",
+      "date_start": "2027-04-06",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "09fd6b4479f536d8",
+      "title": "Repair Café - reparieren statt wegwerfen",
+      "date_start": "2027-04-07",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "11ee9ab1ba678687",
+      "title": "Rechtsirrtümer im Verbraucheralltag",
+      "date_start": "2027-04-07",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "e8f1a71bcde3943a",
+      "title": "Kleeblatt-Kaffee",
+      "date_start": "2027-04-07",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "9e02ac20d3785d66",
+      "title": "Sitzung Verwaltungs- und Technischer Ausschuss",
+      "date_start": "2027-04-08",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "6e75cfe400ef8b25",
+      "title": "Bastelaktion",
+      "date_start": "2027-04-14",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "0218dc6459f887f9",
+      "title": "Offene Singstunde",
+      "date_start": "2027-04-14",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "40f22d3f70e9eb22",
+      "title": "KinderBibelTage",
+      "date_start": "2027-04-16",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "968cd4b4318e7448",
+      "title": "Gottesdienst zum Abschluss der KiBiTage",
+      "date_start": "2027-04-18",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "41443f407f257e84",
+      "title": "Gärtnern in Zeiten des Klimawandels - Vortrag mit Christof Schray",
+      "date_start": "2027-04-21",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "6cf8b4cb9d9e2d8a",
+      "title": "Sitzung Gemeinderat",
+      "date_start": "2027-04-22",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "b934e15d7b0aaf5a",
+      "title": "Simanowizpreis-Vernissage",
+      "date_start": "2027-04-23",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "e14fc68238104702",
+      "title": "Mini-Gottesdienst",
+      "date_start": "2027-04-23",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "4f7fb491ab78898a",
+      "title": "Chorkonzert",
+      "date_start": "2027-04-23",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "af3102af9d2a8f51",
+      "title": "Get Shorties Lesebühne",
+      "date_start": "2027-04-23",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "8077c5a55c9f536c",
+      "title": "Saisonauftakt/Tag der offenen Tür",
+      "date_start": "2027-04-24",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "dfb0d68ef6f1aac5",
+      "title": "Line Dance XXL Party",
+      "date_start": "2027-04-24",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "1b78d28b1dd4627f",
+      "title": "Akkordeonkonzert",
+      "date_start": "2027-04-25",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "052fa911e13c6fcb",
+      "title": "Atelier",
+      "date_start": "2027-04-29",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "d1e7aa0112abb634",
+      "title": "Maibaumhocketse",
+      "date_start": "2027-04-30",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "525954b8fafc1db6",
+      "title": "Frühlingsfest",
+      "date_start": "2027-05-01",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "627a416f7d5b036c",
+      "title": "Maifest",
+      "date_start": "2027-05-01",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "b869402b251fb43f",
+      "title": "Abendmahlsgottesdienst zur Konfirmation Gruppe I",
+      "date_start": "2027-05-01",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "6a7a4bd44a325fdf",
+      "title": "Konfirmationsgottesdienst Gruppe I mit dem Kirchenchor",
+      "date_start": "2027-05-02",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "3f1cf0a1e5f104b8",
+      "title": "Café Quartier",
+      "date_start": "2027-05-04",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "e66c517fd006a3a2",
+      "title": "Sitzung Verwaltungs- und Technischer Ausschuss",
+      "date_start": "2027-05-04",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "243b27021aea50f9",
+      "title": "Repair Café",
+      "date_start": "2027-05-05",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "1b4680bffd4d80d6",
+      "title": "Kleeblatt-Kaffee",
+      "date_start": "2027-05-05",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "859d82c53f8cbe90",
+      "title": "Maifest (Vatertag)",
+      "date_start": "2027-05-06",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "f6d9a8f342103d98",
+      "title": "Abendmahlsgottesdienst zur Konfirmation Gruppe II",
+      "date_start": "2027-05-08",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "805413ea6b456d57",
+      "title": "Konfirmationsgottesdienst Gruppe II mit dem Posaunenchor",
+      "date_start": "2027-05-09",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "a1d63d4cac6816c2",
+      "title": "Lehr- und Bildungsfahrt",
+      "date_start": "2027-05-12",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "25b8fc9d4b472cc0",
+      "title": "Offene Singstunde",
+      "date_start": "2027-05-12",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "1d1ace1299e0a022",
+      "title": "Sitzung Gemeinderat",
+      "date_start": "2027-05-13",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "4d5d4abb3e4a55a0",
+      "title": "Pfingstgottesdienst mit dem Kirchenchor",
+      "date_start": "2027-05-16",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "6f48423c7d97e403",
+      "title": "Wirbelsäule und Gelenke",
+      "date_start": "2027-05-26",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "1246a626cc8aa6b4",
+      "title": "Café Quartier",
+      "date_start": "2027-06-01",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "980e6430b9584ec2",
+      "title": "Repair Café - reparieren statt wegwerfen",
+      "date_start": "2027-06-02",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "59fd20b3921e635f",
+      "title": "Kleeblatt-Kaffee",
+      "date_start": "2027-06-02",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "4b07769f5fbe3354",
+      "title": "Offene Gärten Erdmannhausen",
+      "date_start": "2027-06-06",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "6b633e897f3f02fe",
+      "title": "Erntebittgottesdienst beim OGV",
+      "date_start": "2027-06-06",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "ddf19dcf17fe82ee",
+      "title": "Sitzung Verwaltungs- und Technischer Ausschuss",
+      "date_start": "2027-06-10",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "8e39082a6c5521df",
+      "title": "Führung durch die Burg Lichtenberg",
+      "date_start": "2027-06-16",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "c95f0b41c57ffa92",
+      "title": "Offene Singstunde",
+      "date_start": "2027-06-16",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "d77181fa26bef785",
+      "title": "Sundowner",
+      "date_start": "2027-06-18",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "c3bc98455882eb25",
+      "title": "Erdmannhäuser Nachhaltigkeitstage: Brezelhocketse",
+      "date_start": "2027-06-18",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "314883b23313c39a",
+      "title": "Erdmannhäuser Nachhaltigkeitstage: Gut-Genug-Aktion Quartier SÜD",
+      "date_start": "2027-06-19",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "bdb159a3e5cfaaf7",
+      "title": "Erdmannhäuser Nachhaltigkeitstage: Gut-Genug-Aktion Quartier NORD",
+      "date_start": "2027-06-20",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "13de514ae1b81a22",
+      "title": "Atelier",
+      "date_start": "2027-06-24",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "5a79ad6fd0044c5e",
+      "title": "Sitzung Gemeinderat",
+      "date_start": "2027-06-24",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "d614291d9136c093",
+      "title": "Blutspende",
+      "date_start": "2027-06-25",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "51a145d2567d355e",
+      "title": "Gott erLeben Gottesdienst",
+      "date_start": "2027-06-27",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "79825d3e15bb080e",
+      "title": "Stadtradeln",
+      "date_start": "2027-07-01",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "e56258a9d82c3dcd",
+      "title": "Mini-Gottesdienst",
+      "date_start": "2027-07-02",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "db29ff8786dc16f0",
+      "title": "MVE Frühschoppen",
+      "date_start": "2027-07-04",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "5649c2602bc82796",
+      "title": "Café Quartier",
+      "date_start": "2027-07-06",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "af655ccfcb5611f6",
+      "title": "Repair Café - reparieren statt wegwerfen",
+      "date_start": "2027-07-07",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "18a2f266d45382d2",
+      "title": "Kleeblatt-Kaffee",
+      "date_start": "2027-07-07",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "2da86251c3857448",
+      "title": "Sitzung Verwaltungs- und Technischer Ausschuss",
+      "date_start": "2027-07-08",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "f81ffef969ccdceb",
+      "title": "Chosen (Jugendgottesdienst)",
+      "date_start": "2027-07-10",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "8fd6d413e1084901",
+      "title": "Dixielandfrühschoppen",
+      "date_start": "2027-07-11",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "e905b782377683bf",
+      "title": "Fleckenpokal",
+      "date_start": "2027-07-16",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "af59bc7cd85a85de",
+      "title": "Offene Singstunde",
+      "date_start": "2027-07-21",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "47e37f33b61050c6",
+      "title": "Sitzung Gemeinderat",
+      "date_start": "2027-07-22",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "5164454731115a5c",
+      "title": "Open Air Kino",
+      "date_start": "2027-07-23",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "9fd430615a5ed2e0",
+      "title": "Kleeblatt-Kaffee",
+      "date_start": "2027-08-04",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "8f481ca9403c1af4",
+      "title": "Besuch im Cafe Drilling",
+      "date_start": "2027-08-18",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "28e1404cdd6a8ba1",
+      "title": "Kleeblatt-Kaffee",
+      "date_start": "2027-09-01",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "437c594fe8fee7cf",
+      "title": "Sitzung Verwaltungs- und Technischer Ausschuss",
+      "date_start": "2027-09-02",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "1af329f008984e3d",
+      "title": "Repair Café - reparieren statt wegwerfen",
+      "date_start": "2027-09-08",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "18c73e5c88c3e742",
+      "title": "Straßenfest",
+      "date_start": "2027-09-11",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "0fbdf0a88f673a09",
+      "title": "Ökumenischer Gottesdienst beim Straßenfest",
+      "date_start": "2027-09-12",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "2a4b686fec052091",
+      "title": "Lehr- und Bildungsfahrt",
+      "date_start": "2027-09-22",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "47651790baf28c2b",
+      "title": "Offene Singstunde",
+      "date_start": "2027-09-22",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "cd8adb0dae652c2f",
+      "title": "Seniorenausflug",
+      "date_start": "2027-09-23",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "7c9d6cdb8416cad6",
+      "title": "Sitzung Gemeinderat",
+      "date_start": "2027-09-23",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "7fba82428aaf8963",
+      "title": "Abschluss Heiß auf Lesen",
+      "date_start": "2027-09-24",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "429eb01e9436f3f7",
+      "title": "Kinderkleidermarkt",
+      "date_start": "2027-09-25",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "c5ffb66a4397c6e6",
+      "title": "Gottesdienst mit Konfirmandenvorstellung",
+      "date_start": "2027-09-26",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "84e139f176874fa3",
+      "title": "Lesung Simanowiz",
+      "date_start": "2027-09-29",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "c29194d2d67f4a53",
+      "title": "Gemütlicher Herbstabend",
+      "date_start": "2027-09-29",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "14d7c4fe8219028a",
+      "title": "Atelier",
+      "date_start": "2027-09-30",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "37b9169cc22d5a6f",
+      "title": "Erdmannhäuser Weindorf",
+      "date_start": "2027-10-01",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "b5509ab116f1883c",
+      "title": "Café Quartier",
+      "date_start": "2027-10-05",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "6a23a4b9fbabf9ae",
+      "title": "Repair Café - reparieren statt wegwerfen",
+      "date_start": "2027-10-06",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "ad0dd69349ab618c",
+      "title": "Kleeblatt-Kaffee",
+      "date_start": "2027-10-06",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "9ebfd367751f6179",
+      "title": "Schneebörse",
+      "date_start": "2027-10-09",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "dbed206f3d41b3d1",
+      "title": "Gottesdienst an Erntedank mit dem Kindergarten Löwenzahn und dem Flötenchor",
+      "date_start": "2027-10-10",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "6fe8cbe2e25fadc6",
+      "title": "Backhaushocketse",
+      "date_start": "2027-10-10",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "e06056f7f8d162fd",
+      "title": "Mit Sang und Klang den Neckar entlang",
+      "date_start": "2027-10-13",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "28e334f0eab4f7d7",
+      "title": "Offene Singstunde",
+      "date_start": "2027-10-13",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "4e18207f09d7cd3a",
+      "title": "Sitzung Verwaltungs- und Technischer Ausschuss",
+      "date_start": "2027-10-14",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "a52b168356528e0c",
+      "title": "Kindertheater",
+      "date_start": "2027-10-15",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "189c180c804ba819",
+      "title": "Bodo Bach",
+      "date_start": "2027-10-15",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "60daf98d06c1f874",
+      "title": "Chosen",
+      "date_start": "2027-10-16",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "1392a300584e2ff7",
+      "title": "Kaffee Nachmittag",
+      "date_start": "2027-10-17",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "dddd45f3b88d69c4",
+      "title": "Mini-Gottesdienst",
+      "date_start": "2027-10-22",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "ee57735742f5c67f",
+      "title": "Büchermarkt",
+      "date_start": "2027-10-23",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "25a9403c8eb20d17",
+      "title": "Gott erLeben Gottesdienst mit dem Sing-Team",
+      "date_start": "2027-10-24",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "03b5ca34645aa7a0",
+      "title": "Pfannkuchen, Blinis, Galettes oder Pancakes - Workshop mit Gerda Lober",
+      "date_start": "2027-10-27",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "a611d947c1a45726",
+      "title": "Atelier",
+      "date_start": "2027-10-28",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "ba76f8fe5b50cc11",
+      "title": "Sitzung Gemeinderat",
+      "date_start": "2027-10-28",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "ca7cc90bbcc038e7",
+      "title": "Altpapiersammlung",
+      "date_start": "2027-10-30",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "050f23590ef32fad",
+      "title": "Kirbekonzert",
+      "date_start": "2027-10-30",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "4a459c584dfd0cc8",
+      "title": "Gottesdienst am Reformationstag mit dem Posaunenchor",
+      "date_start": "2027-10-31",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "f546adf5071ff6c2",
+      "title": "Kirbeessen",
+      "date_start": "2027-10-31",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "7fe496d23822b8f1",
+      "title": "Café Quartier",
+      "date_start": "2027-11-02",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "5b1bda6d008d6f24",
+      "title": "Repair Café",
+      "date_start": "2027-11-03",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "e0c23b207b41c696",
+      "title": "Spielenachmittag",
+      "date_start": "2027-11-03",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "73f84308d1f530a0",
+      "title": "Kleeblatt-Kaffee",
+      "date_start": "2027-11-03",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "f60701a9590a5845",
+      "title": "Frauenfrühstück: \"Hurlebaus und das rote Kleid\" - Lesung mit Jochen Bender",
+      "date_start": "2027-11-10",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "f79ff5188113979c",
+      "title": "Offene Singstunde",
+      "date_start": "2027-11-10",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "4e74b120e53ddd0b",
+      "title": "Sitzung Verwaltungs- und Technischer Ausschuss",
+      "date_start": "2027-11-11",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "c1c4060ad99c1d66",
+      "title": "Spielzeugmarkt",
+      "date_start": "2027-11-13",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "d3be45afd5ff52aa",
+      "title": "Gottesdienst am Volkstrauertag",
+      "date_start": "2027-11-14",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "dff8629c8c6594a2",
+      "title": "Gottesdienst an Buß- und Bettags mit Abendmahl",
+      "date_start": "2027-11-17",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "9a8bd8c38b89456a",
+      "title": "Kinomobil",
+      "date_start": "2027-11-19",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "a6c1bc3fb030d217",
+      "title": "Erdmannhäuser Weihnachtsdörfle",
+      "date_start": "2027-11-20",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "dae35c4a27089504",
+      "title": "Jahresfeier zum Jubiläum",
+      "date_start": "2027-11-20",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "0c8c47ab47053ae8",
+      "title": "Gottesdienst am Ewigkeitssonntag mit dem Kirchenchor",
+      "date_start": "2027-11-21",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "79f5282024e4eeb0",
+      "title": "Adventsgesteck und/oder Adventskranz - Workshop mit Margarete Ries",
+      "date_start": "2027-11-24",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "28b508ba8f5e5512",
+      "title": "Atelier",
+      "date_start": "2027-11-25",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "09e62854b3537c83",
+      "title": "Sitzung Gemeinderat",
+      "date_start": "2027-11-25",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "b7bd4280b4c00c43",
+      "title": "Glüh in den Advent",
+      "date_start": "2027-11-26",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "72b890cb9fb95a5a",
+      "title": "Familiengottesdienst mit Konfi3-Kindern am 1. Advent",
+      "date_start": "2027-11-28",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "a9fd9e9e0074944b",
+      "title": "Weihnachts- und Hobbykünstlermarkt",
+      "date_start": "2027-11-28",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "6e05af10dd2a7649",
+      "title": "Repair Café",
+      "date_start": "2027-12-01",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "01f2a37bb2cc6880",
+      "title": "Kleeblatt-Kaffee",
+      "date_start": "2027-12-01",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "2839d8500ca109f2",
+      "title": "Offene Singstunde",
+      "date_start": "2027-12-01",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "623eab780c0753b3",
+      "title": "GSV Jahresfeier",
+      "date_start": "2027-12-04",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "8ab7561cb989fd2d",
+      "title": "Adventessen",
+      "date_start": "2027-12-05",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "27473c64df24f550",
+      "title": "Ökumenisches Hausgebet im Advent",
+      "date_start": "2027-12-06",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "ac312ebdf5469123",
+      "title": "Adventsfeier",
+      "date_start": "2027-12-07",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "ef972908f81014f2",
+      "title": "Sitzung Verwaltungs- und Technischer Ausschuss",
+      "date_start": "2027-12-07",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "8646f3fce13f08e3",
+      "title": "GSV Kinderweihnachtsfeier",
+      "date_start": "2027-12-10",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "d5b748dda7a4a107",
+      "title": "Gottesdienst am 3. Advent",
+      "date_start": "2027-12-12",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "9a3a1c8314d00a99",
+      "title": "Café Quartier",
+      "date_start": "2027-12-14",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "f993c713fe953d5e",
+      "title": "Sitzung Gemeinderat",
+      "date_start": "2027-12-16",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "2b63b941e0c8fc56",
+      "title": "Blutspende",
+      "date_start": "2027-12-17",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "9637f0a02ff4c793",
+      "title": "Hofweihnacht am 4. Advent",
+      "date_start": "2027-12-19",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "2804d2635aba06e2",
+      "title": "Weihnachtsausfahrt",
+      "date_start": "2027-12-23",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "5068cc705bef846e",
+      "title": "Weihnachtskonzert vor dem Rathaus",
+      "date_start": "2027-12-24",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "f24eb4811cbf682f",
+      "title": "Familiengottesdienst mit Krippenspiel an Heiligabend",
+      "date_start": "2027-12-24",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "ead5b085c94abf8a",
+      "title": "Christmette mit dem Posaunenchor an Heiligabend",
+      "date_start": "2027-12-24",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "2e5b6036f185f4d7",
+      "title": "Gottesdienst am 1. Weihnachtstag mit dem Kirchenchor",
+      "date_start": "2027-12-25",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "b95609e497c01e2c",
+      "title": "Sing-Gottesdienst am 2. Weihnachtstag",
+      "date_start": "2027-12-26",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "4b1ea0b61ae6ff91",
+      "title": "Jahresausklang mit den Gemeinderäten",
+      "date_start": "2027-12-29",
+      "source": "erdmannhausen_stadt"
+    },
+    {
+      "id": "50dce73cc32d5cd3",
+      "title": "Gottesdienst am Altjahresabend mit Abendmahl",
+      "date_start": "2027-12-31",
       "source": "erdmannhausen_stadt"
     }
-  ]
+  ],
+  "removed": []
 }

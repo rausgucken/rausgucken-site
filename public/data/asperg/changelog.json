@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-14T02:13:21.238651+01:00",
+  "generated_at": "2026-12-15T02:12:59.513570+01:00",
   "city": "asperg",
   "sources": [
-    "asperg_veranstaltungen",
-    "glasperlenspiel"
+    "glasperlenspiel",
+    "asperg_veranstaltungen"
   ],
-  "previous_run": "2026-12-13T03:33:45.923536+01:00",
-  "count_added": 8,
-  "count_removed": 3,
+  "previous_run": "2026-12-14T02:13:21.938963+01:00",
+  "count_added": 10,
+  "count_removed": 0,
   "added": [
     {
       "id": "0238795088f7808d",
@@ -52,30 +52,23 @@
       "source": "glasperlenspiel"
     },
     {
-      "id": "54900f9903196ab5",
-      "title": "Jahreshauptversammlung des Obst- und Gartenbauvereins",
-      "date_start": "2027-02-19",
+      "id": "a63e01afafc5485b",
+      "title": "Blues-Programm von Christof Altmann",
+      "date_start": "2026-12-13",
+      "source": "glasperlenspiel"
+    },
+    {
+      "id": "c3dc5fd9b4a40562",
+      "title": "Ehepaar Lore und Harry",
+      "date_start": "2026-12-13",
+      "source": "glasperlenspiel"
+    },
+    {
+      "id": "48817d84ee1f4041",
+      "title": "Führung für Kinder auf dem Hohenasperg",
+      "date_start": "2027-05-16",
       "source": "asperg_veranstaltungen"
     }
   ],
-  "removed": [
-    {
-      "id": "8becf2657c35faee",
-      "title": "Jazz - Matinee - Christof Altmann Blues Band",
-      "date_start": "2026-12-13",
-      "source": "asperg_veranstaltungen"
-    },
-    {
-      "id": "65bbc9fa9ce8ccea",
-      "title": "Theater - Alte Liebe",
-      "date_start": "2026-12-13",
-      "source": "asperg_veranstaltungen"
-    },
-    {
-      "id": "3248d0391b3a0134",
-      "title": "Jahreshauptversammlung des Obst- und Gartenbauvereins",
-      "date_start": "2027-03-28",
-      "source": "asperg_veranstaltungen"
-    }
-  ]
+  "removed": []
 }

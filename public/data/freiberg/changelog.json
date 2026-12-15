@@ -1,43 +1,565 @@
 {
-  "generated_at": "2026-12-14T02:13:10.106380+01:00",
+  "generated_at": "2026-12-15T02:18:37.081527+01:00",
   "city": "freiberg",
   "sources": [
     "freiberg_veranstaltungen"
   ],
-  "previous_run": "2026-12-13T03:33:39.462361+01:00",
-  "count_added": 3,
-  "count_removed": 2,
+  "previous_run": "2026-12-14T02:13:10.808831+01:00",
+  "count_added": 86,
+  "count_removed": 6,
   "added": [
     {
-      "id": "8147d7a564fde0b0",
+      "id": "db4e4c448b794d01",
+      "title": "Kleiderkammer",
+      "date_start": "2026-12-15",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "aae35dae41d7ddd1",
       "title": "Freiberger Wochenmarkt",
-      "date_start": "2027-07-14",
+      "date_start": "2026-12-30",
       "source": "freiberg_veranstaltungen"
     },
     {
-      "id": "bed6cd48227bebe2",
+      "id": "0e682af80877fff2",
       "title": "Kaffee für alle Freibergerinnen und Freiberger",
-      "date_start": "2027-07-14",
+      "date_start": "2027-01-06",
       "source": "freiberg_veranstaltungen"
     },
     {
-      "id": "66d6877a69ad36cf",
-      "title": "Hospizgruppentreffen",
-      "date_start": "2027-07-14",
+      "id": "a246ec74782db40b",
+      "title": "Stallweihnacht für Kinder",
+      "date_start": "2026-12-24",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "7637589093f7a9d5",
+      "title": "Freiberger Wochenmarkt",
+      "date_start": "2026-12-26",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "c6a1c6a554306590",
+      "title": "Freiberger Wochenmarkt (vorverlegt)",
+      "date_start": "2027-01-05",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "7a76d61bf56d2377",
+      "title": "Freiberger Wochenmarkt",
+      "date_start": "2027-01-06",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "d8f0e851f9f81147",
+      "title": "Veganer Mitmachbrunch",
+      "date_start": "2027-01-10",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "a8a583038911397c",
+      "title": "Kleiderkammer ist geöffnet",
+      "date_start": "2027-01-12",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "bfac45f904d6d6a2",
+      "title": "Kleiderkammer ist geöffnet: Samstagssonderverkauf",
+      "date_start": "2027-01-16",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "341eb3c28433b0cc",
+      "title": "Kleiderkammer ist geöffnet",
+      "date_start": "2027-01-19",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "383994b3034d50a1",
+      "title": "Vormittags-Maltreff",
+      "date_start": "2027-01-19",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "f0588d4ee20adbd9",
+      "title": "Kleiderkammer ist geöffnet",
+      "date_start": "2027-01-19",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "a831cb5e1aeebdbf",
+      "title": "Handarbeitstreff",
+      "date_start": "2027-01-25",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "83a6c66339a80877",
+      "title": "Kleiderkammer ist geöffnet",
+      "date_start": "2027-01-26",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "a3711f287db8a62f",
+      "title": "Infoabend für Neupaten",
+      "date_start": "2027-01-28",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "3ef7c3d3bbfb9306",
+      "title": "Kleiderkammer ist geöffnet",
+      "date_start": "2027-02-02",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "788e9d4c39c3f9e2",
+      "title": "Kleiderkammer ist geöffnet",
+      "date_start": "2027-02-02",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "1f9e7eae17aa12c1",
+      "title": "Infoabend für Neupaten und Sitzung des erweiterten Vorstandes",
+      "date_start": "2027-02-02",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "7ba38aa4e1db8fc5",
+      "title": "Handarbeitstreff",
+      "date_start": "2027-02-08",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "b3387fa072950dd0",
+      "title": "Kleiderkammer ist geschlossen",
+      "date_start": "2027-02-09",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "7f95c883b2001cb3",
+      "title": "Vormittags-Maltreff",
+      "date_start": "2027-02-09",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "7713d23681911488",
+      "title": "Veganer Mitmachbrunch",
+      "date_start": "2027-02-14",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "d9b75f9f1cb9f959",
+      "title": "Kleiderkammer ist geöffnet",
+      "date_start": "2027-02-16",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "4a2ed06104e94fc2",
+      "title": "Kleiderkammer ist geöffnet",
+      "date_start": "2027-02-16",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "e49f99a4a98087fd",
+      "title": "Maltreff",
+      "date_start": "2027-02-17",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "f8fe7135a2adbf38",
+      "title": "BfB Repair Café",
+      "date_start": "2027-02-19",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "f6937b0c01eb5a47",
+      "title": "Handarbeitstreff",
+      "date_start": "2027-02-22",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "b03ff9328c8911ed",
+      "title": "Kleiderkammer ist geöffnet",
+      "date_start": "2027-02-23",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "0352d54414975839",
+      "title": "Bürger-Café",
+      "date_start": "2027-02-23",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "9b9a3e2365778927",
+      "title": "Kleiderkammer ist geöffnet",
+      "date_start": "2027-03-02",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "63cf37cbf22a1423",
+      "title": "Kleiderkammer ist geöffnet",
+      "date_start": "2027-03-02",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "248c1c8a72aa52c9",
+      "title": "Handarbeitstreff",
+      "date_start": "2027-03-08",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "1f5b029a6c495076",
+      "title": "Kleiderkammer ist geöffnet",
+      "date_start": "2027-03-09",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "0389a02035b05aaa",
+      "title": "Maltreff",
+      "date_start": "2027-03-10",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "9c133d73ba947ee6",
+      "title": "Paten-Schüler Auswahl",
+      "date_start": "2027-03-11",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "2aa9d76a2c641c18",
+      "title": "Veganer Mitmachbrunch",
+      "date_start": "2027-03-14",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "10be2f31de527669",
+      "title": "Kleiderkammer ist geöffnet",
+      "date_start": "2027-03-16",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "26d43c3bdbd1bb3c",
+      "title": "Vormittags-Maltreff",
+      "date_start": "2027-03-16",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "7aee3bc8788e80a5",
+      "title": "Kleiderkammer ist geöffnet",
+      "date_start": "2027-03-16",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "83b1b14f27a4dfc4",
+      "title": "BfB Repair Cafe",
+      "date_start": "2027-03-19",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "4ec9bdf3268e5649",
+      "title": "Handarbeitstreff",
+      "date_start": "2027-03-22",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "02ec7e71c5305e5b",
+      "title": "Kleiderkammer ist geöffnet",
+      "date_start": "2027-03-23",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "ca9fe6b18818088f",
+      "title": "Kleiderkammer ist geschlossen, Osterferien",
+      "date_start": "2027-03-30",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "2d9117993ed93b16",
+      "title": "Handarbeitstreff",
+      "date_start": "2027-04-05",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "872c7caa5d14da69",
+      "title": "Kleiderkammer ist geöffnet",
+      "date_start": "2027-04-06",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "3401c2ccb4e2441d",
+      "title": "Kleiderkammer ist geöffnet",
+      "date_start": "2027-04-06",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "66e917907ff9ee9b",
+      "title": "Maltreff",
+      "date_start": "2027-04-07",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "a9680d9b04fb113f",
+      "title": "Veganer Mitmachbrunch",
+      "date_start": "2027-04-11",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "349d2ebaea7bc2a4",
+      "title": "Kleiderkammer ist geöffnet",
+      "date_start": "2027-04-13",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "6fe87bd86bff54f7",
+      "title": "BfB Repair Cafe",
+      "date_start": "2027-04-16",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "b8a463e0a94a66d9",
+      "title": "Handarbeitstreff",
+      "date_start": "2027-04-19",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "2d3cb8c2044d68e2",
+      "title": "Kleiderkammer ist geöffnet",
+      "date_start": "2027-04-20",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "b4bf44eb4c28974f",
+      "title": "Vormittags-Maltreff",
+      "date_start": "2027-04-20",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "b30c1ea1fcf108d7",
+      "title": "Kleiderkammer ist geöffnet",
+      "date_start": "2027-04-20",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "b3d788a37421cc29",
+      "title": "Kleiderkammer ist geöffnet",
+      "date_start": "2027-04-27",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "9406a76d581d10cb",
+      "title": "Bürger-Café",
+      "date_start": "2027-04-27",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "347108609ddb5eaa",
+      "title": "Maltreff",
+      "date_start": "2027-04-28",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "13eb503656a40922",
+      "title": "Handarbeitstreff",
+      "date_start": "2027-05-03",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "0cd9262f5688c855",
+      "title": "Kleiderkammer ist geöffnet",
+      "date_start": "2027-05-04",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "7ff520fa617b5fa6",
+      "title": "Kleiderkammer ist geöffnet",
+      "date_start": "2027-05-04",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "6e326c580c8d75e8",
+      "title": "Veganer Mitmachbrunch",
+      "date_start": "2027-05-09",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "03afd30efc4bdd1d",
+      "title": "Kleiderkammer ist geöffnet",
+      "date_start": "2027-05-11",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "f8bf22b8efda3d63",
+      "title": "Vormittags-Maltreff",
+      "date_start": "2027-05-11",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "3d1412c40e49ced2",
+      "title": "Kleiderkammer ist geschlossen",
+      "date_start": "2027-05-18",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "211a26bf5eba60a8",
+      "title": "Maltreff",
+      "date_start": "2027-05-19",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "fc21dc3eb5a8b7c8",
+      "title": "BfB Repair Cafe",
+      "date_start": "2027-05-21",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "7f1dd4080260e973",
+      "title": "Kleiderkammer ist geschlossen",
+      "date_start": "2027-05-25",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "ff6b366e86c52733",
+      "title": "Handarbeitstreff",
+      "date_start": "2027-05-31",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "4c2c3c6b78dcc9cc",
+      "title": "Kleiderkammer ist geöffnet",
+      "date_start": "2027-06-01",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "a299a50f43f49f89",
+      "title": "Kleiderkammer ist geöffnet",
+      "date_start": "2027-06-01",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "dc990f744c13d04e",
+      "title": "Kleiderkammer ist geöffnet",
+      "date_start": "2027-06-08",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "930f5e0ee260b8d2",
+      "title": "Vormittags-Maltreff",
+      "date_start": "2027-06-08",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "f8321c84168d0b0d",
+      "title": "Maltreff",
+      "date_start": "2027-06-09",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "3df7516121b66ab5",
+      "title": "Veganer Mitmachbrunch",
+      "date_start": "2027-06-13",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "b79add3e5a066768",
+      "title": "Handarbeitstreff",
+      "date_start": "2027-06-14",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "862a296e08d3562b",
+      "title": "Kleiderkammer ist geöffnet",
+      "date_start": "2027-06-15",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "4981040800f9f0aa",
+      "title": "Kleiderkammer ist geöffnet",
+      "date_start": "2027-06-15",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "cb2e55d22523b847",
+      "title": "BfB Repair Cafe",
+      "date_start": "2027-06-18",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "ae82fb6d2ef7d8f1",
+      "title": "Kleiderkammer ist geöffnet",
+      "date_start": "2027-06-22",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "1070f2690824041d",
+      "title": "Handarbeitstreff",
+      "date_start": "2027-06-28",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "cbb09fdad4044265",
+      "title": "Kleiderkammer ist geöffnet",
+      "date_start": "2027-06-29",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "0363447a44d2ef28",
+      "title": "Bürger-Café",
+      "date_start": "2027-06-29",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "31d849c08f7d1398",
+      "title": "Maltreff",
+      "date_start": "2027-06-30",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "db7ac90f28047a12",
+      "title": "Veganer Mitmachbrunch",
+      "date_start": "2027-07-11",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "1c882c794ae5bf37",
+      "title": "Handarbeitstreff",
+      "date_start": "2027-07-12",
       "source": "freiberg_veranstaltungen"
     }
   ],
   "removed": [
     {
-      "id": "b19d4d4525e2d220",
-      "title": "Veganer Mitmachbrunch",
-      "date_start": "2026-12-13",
+      "id": "23d601ad7e852286",
+      "title": "Handarbeitstreff",
+      "date_start": "2026-12-14",
       "source": "freiberg_veranstaltungen"
     },
     {
-      "id": "60e4958b47fd0b9d",
-      "title": "Ausstellung 'Kennen Sie Afrikanisch Freiberg?'",
-      "date_start": "2026-12-13",
+      "id": "e153d5fc4eefca68",
+      "title": "Kleiderkammer",
+      "date_start": "2026-12-15",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "291f3318c49318bb",
+      "title": "Freiberger Wochenmarkt",
+      "date_start": "2026-12-26",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "c319e6d281fcb87b",
+      "title": "Freiberger Wochenmarkt",
+      "date_start": "2026-12-30",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "f05fe33508837ca8",
+      "title": "Freiberger Wochenmarkt",
+      "date_start": "2027-01-06",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "a4aac1605f4f2bbf",
+      "title": "Kaffee für alle Freibergerinnen und Freiberger",
+      "date_start": "2027-01-06",
       "source": "freiberg_veranstaltungen"
     }
   ]

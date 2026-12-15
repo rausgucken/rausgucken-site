@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-14T02:13:54.768735+01:00",
+  "scraped_at": "2026-12-15T02:19:23.276639+01:00",
   "city": "ditzingen",
-  "event_count": 303,
+  "event_count": 302,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
@@ -10,12 +10,12 @@
   ],
   "source_counts": {
     "ditzingen_stadt": 134,
-    "ditzingen_treffpunkt_adler": 169
+    "ditzingen_treffpunkt_adler": 168
   },
   "sources_failed": [],
-  "data_hash": "c7555cf86a4c66c6",
+  "data_hash": "8e3279a39f70ce53",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 14.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 15.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "ditzingen_stadt": 1.0,
@@ -23,7 +23,7 @@
   },
   "source_event_counts": {
     "ditzingen_stadt": 134,
-    "ditzingen_treffpunkt_adler": 169
+    "ditzingen_treffpunkt_adler": 168
   },
   "count_drift_warnings": {},
   "quality_report": {
@@ -31,15 +31,15 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 28.7,
-    "runtime_delta_vs_baseline": -0.203,
+    "runtime_minutes": 41.0,
+    "runtime_delta_vs_baseline": 0.139,
     "source_health": {
       "ditzingen_stadt": 1.0,
       "ditzingen_treffpunkt_adler": 1.0
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
-    "status": "warning",
-    "generated_at": "2026-12-14T02:29:25.150407+01:00"
+    "status": "healthy",
+    "generated_at": "2026-12-15T02:41:49.083949+01:00"
   }
 }
