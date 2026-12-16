@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-15T02:40:59.636832+01:00",
+  "scraped_at": "2026-12-16T02:26:00.598577+01:00",
   "city": "ludwigsburg",
-  "event_count": 1007,
+  "event_count": 998,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
@@ -25,19 +25,19 @@
     "demokratisches_zentrum": 12,
     "blueba": 10,
     "kunstverein_ausstellungen": 1,
-    "karlskaserne_veranstaltungen": 115,
-    "stabi": 192,
+    "karlskaserne_veranstaltungen": 113,
+    "stabi": 189,
     "forum_schlosspark": 37,
-    "schloss": 445,
+    "schloss": 442,
     "kunstverein_veranstaltungen": 1,
-    "musikhalle_lb": 44,
+    "musikhalle_lb": 45,
     "garnisonmuseum": 6,
-    "labyrinth": 50
+    "labyrinth": 48
   },
   "sources_failed": [],
-  "data_hash": "0fd2b53b55f64bc8",
+  "data_hash": "20b7d16016569a69",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 15.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 16.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "ludwigsburg_stadt": 1.0,
@@ -60,23 +60,23 @@
     "demokratisches_zentrum": 12,
     "blueba": 10,
     "kunstverein_ausstellungen": 1,
-    "karlskaserne_veranstaltungen": 115,
-    "stabi": 192,
+    "karlskaserne_veranstaltungen": 113,
+    "stabi": 189,
     "forum_schlosspark": 37,
-    "schloss": 445,
+    "schloss": 442,
     "kunstverein_veranstaltungen": 1,
-    "musikhalle_lb": 44,
+    "musikhalle_lb": 45,
     "garnisonmuseum": 6,
-    "labyrinth": 50
+    "labyrinth": 48
   },
   "count_drift_warnings": {},
   "quality_report": {
     "regression_pass_rate": 1.0,
     "flagged_rate_current": 0.001,
-    "flagged_rate_4week_avg": 0.003,
+    "flagged_rate_4week_avg": 0.001,
     "trend": "stable",
-    "runtime_minutes": 41.0,
-    "runtime_delta_vs_baseline": 0.139,
+    "runtime_minutes": 31.5,
+    "runtime_delta_vs_baseline": -0.125,
     "source_health": {
       "ludwigsburg_stadt": 1.0,
       "museum": 1.0,
@@ -95,6 +95,6 @@
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "healthy",
-    "generated_at": "2026-12-15T02:42:00.291175+01:00"
+    "generated_at": "2026-12-16T02:32:31.270956+01:00"
   }
 }

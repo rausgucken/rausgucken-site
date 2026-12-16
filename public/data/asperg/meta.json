@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-15T02:13:00.208853+01:00",
+  "scraped_at": "2026-12-16T02:13:53.205974+01:00",
   "city": "asperg",
-  "event_count": 288,
+  "event_count": 287,
   "flagged_count": 0,
   "expired_count": 9,
   "sources_scraped": [
@@ -9,30 +9,30 @@
     "glasperlenspiel"
   ],
   "source_counts": {
-    "asperg_veranstaltungen": 214,
+    "asperg_veranstaltungen": 213,
     "glasperlenspiel": 74
   },
   "sources_failed": [],
-  "data_hash": "2ba954b9f2e4bd5c",
+  "data_hash": "02725bc0c94415b8",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 15.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 16.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "asperg_veranstaltungen": 1.0,
     "glasperlenspiel": 0.93
   },
   "source_event_counts": {
-    "asperg_veranstaltungen": 214,
+    "asperg_veranstaltungen": 213,
     "glasperlenspiel": 74
   },
   "count_drift_warnings": {},
   "quality_report": {
     "regression_pass_rate": 1.0,
     "flagged_rate_current": 0.01,
-    "flagged_rate_4week_avg": 0.006,
+    "flagged_rate_4week_avg": 0.008,
     "trend": "rising",
-    "runtime_minutes": 41.0,
-    "runtime_delta_vs_baseline": 0.139,
+    "runtime_minutes": 31.5,
+    "runtime_delta_vs_baseline": -0.125,
     "source_health": {
       "asperg_veranstaltungen": 1.0,
       "glasperlenspiel": 0.93
@@ -40,6 +40,6 @@
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "healthy",
-    "generated_at": "2026-12-15T02:41:45.593031+01:00"
+    "generated_at": "2026-12-16T02:32:16.538683+01:00"
   }
 }

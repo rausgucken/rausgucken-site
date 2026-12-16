@@ -1,40 +1,40 @@
 {
-  "scraped_at": "2026-12-15T02:20:23.668135+01:00",
+  "scraped_at": "2026-12-16T02:15:29.395939+01:00",
   "city": "grossbottwar",
-  "event_count": 151,
+  "event_count": 160,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
     "grossbottwar_veranstaltungen"
   ],
   "source_counts": {
-    "grossbottwar_veranstaltungen": 151
+    "grossbottwar_veranstaltungen": 160
   },
   "sources_failed": [],
-  "data_hash": "0c41a410514d2fd0",
+  "data_hash": "aadd2e65e930ce5e",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 15.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 16.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "grossbottwar_veranstaltungen": 1.0
   },
   "source_event_counts": {
-    "grossbottwar_veranstaltungen": 151
+    "grossbottwar_veranstaltungen": 160
   },
   "count_drift_warnings": {},
   "quality_report": {
     "regression_pass_rate": 1.0,
-    "flagged_rate_current": 0.007,
+    "flagged_rate_current": 0.006,
     "flagged_rate_4week_avg": 0.008,
     "trend": "improving",
-    "runtime_minutes": 41.0,
-    "runtime_delta_vs_baseline": 0.139,
+    "runtime_minutes": 31.5,
+    "runtime_delta_vs_baseline": -0.125,
     "source_health": {
       "grossbottwar_veranstaltungen": 1.0
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "healthy",
-    "generated_at": "2026-12-15T02:41:54.689536+01:00"
+    "generated_at": "2026-12-16T02:32:25.655553+01:00"
   }
 }

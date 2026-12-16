@@ -1,25 +1,25 @@
 {
-  "scraped_at": "2026-12-15T02:21:58.290275+01:00",
+  "scraped_at": "2026-12-16T02:21:47.274067+01:00",
   "city": "ingersheim",
-  "event_count": 74,
+  "event_count": 96,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
     "ingersheim_gemeinde"
   ],
   "source_counts": {
-    "ingersheim_gemeinde": 74
+    "ingersheim_gemeinde": 96
   },
   "sources_failed": [],
-  "data_hash": "2f6d067c6521ea8b",
+  "data_hash": "5eeb0a5f573edb7d",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 15.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 16.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
-    "ingersheim_gemeinde": 0.97
+    "ingersheim_gemeinde": 0.96
   },
   "source_event_counts": {
-    "ingersheim_gemeinde": 74
+    "ingersheim_gemeinde": 96
   },
   "count_drift_warnings": {},
   "quality_report": {
@@ -27,14 +27,14 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 41.0,
-    "runtime_delta_vs_baseline": 0.139,
+    "runtime_minutes": 31.5,
+    "runtime_delta_vs_baseline": -0.125,
     "source_health": {
-      "ingersheim_gemeinde": 0.97
+      "ingersheim_gemeinde": 0.96
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "healthy",
-    "generated_at": "2026-12-15T02:41:56.790265+01:00"
+    "generated_at": "2026-12-16T02:32:27.770262+01:00"
   }
 }
