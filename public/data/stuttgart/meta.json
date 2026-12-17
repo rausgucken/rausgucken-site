@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-17T02:21:55.966445+01:00",
+  "scraped_at": "2026-12-17T20:48:06.656504+01:00",
   "city": "stuttgart",
-  "event_count": 1660,
+  "event_count": 1669,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
@@ -12,14 +12,14 @@
     "werkstatthaus"
   ],
   "source_counts": {
-    "stuttgart_master_feed_index": 1252,
-    "stadtbibliothek_stuttgart": 359,
+    "stuttgart_master_feed_index": 1244,
+    "stadtbibliothek_stuttgart": 356,
     "schwarzer_keiler": 20,
     "linkes_zentrum_lilo_hermann": 12,
-    "werkstatthaus": 17
+    "werkstatthaus": 37
   },
   "sources_failed": [],
-  "data_hash": "8ca2e485177d04ff",
+  "data_hash": "d391e665b00dd809",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
   "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 17.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
@@ -31,11 +31,11 @@
     "werkstatthaus": 0.91
   },
   "source_event_counts": {
-    "stuttgart_master_feed_index": 1252,
-    "stadtbibliothek_stuttgart": 359,
+    "stuttgart_master_feed_index": 1244,
+    "stadtbibliothek_stuttgart": 356,
     "schwarzer_keiler": 20,
     "linkes_zentrum_lilo_hermann": 12,
-    "werkstatthaus": 17
+    "werkstatthaus": 37
   },
   "count_drift_warnings": {},
   "quality_report": {
@@ -43,8 +43,8 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 23.5,
-    "runtime_delta_vs_baseline": -0.347,
+    "runtime_minutes": 25.8,
+    "runtime_delta_vs_baseline": -0.283,
     "source_health": {
       "stuttgart_master_feed_index": 0.99,
       "stadtbibliothek_stuttgart": 1.0,
@@ -55,6 +55,6 @@
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-17T02:24:40.865120+01:00"
+    "generated_at": "2026-12-17T20:51:06.206837+01:00"
   }
 }

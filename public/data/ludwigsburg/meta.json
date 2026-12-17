@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-17T02:23:22.453509+01:00",
+  "scraped_at": "2026-12-17T20:49:49.740258+01:00",
   "city": "ludwigsburg",
-  "event_count": 993,
+  "event_count": 997,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
@@ -9,6 +9,7 @@
     "demokratisches_zentrum",
     "forum_schlosspark",
     "garnisonmuseum",
+    "karlskaserne_ausstellungen",
     "karlskaserne_veranstaltungen",
     "kunstverein_ausstellungen",
     "kunstverein_veranstaltungen",
@@ -27,15 +28,16 @@
     "kunstverein_ausstellungen": 1,
     "stabi": 191,
     "schloss": 442,
-    "karlskaserne_veranstaltungen": 99,
+    "karlskaserne_veranstaltungen": 110,
     "forum_schlosspark": 36,
     "kunstverein_veranstaltungen": 1,
     "musikhalle_lb": 45,
     "garnisonmuseum": 6,
-    "labyrinth": 57
+    "karlskaserne_ausstellungen": 1,
+    "labyrinth": 49
   },
   "sources_failed": [],
-  "data_hash": "40a55d9ad5de2561",
+  "data_hash": "d97cca1507f843e1",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
   "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 17.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
@@ -52,6 +54,7 @@
     "kunstverein_veranstaltungen": 1.0,
     "musikhalle_lb": 1.0,
     "garnisonmuseum": 1.0,
+    "karlskaserne_ausstellungen": 0.8,
     "labyrinth": 1.0
   },
   "source_event_counts": {
@@ -62,12 +65,13 @@
     "kunstverein_ausstellungen": 1,
     "stabi": 191,
     "schloss": 442,
-    "karlskaserne_veranstaltungen": 99,
+    "karlskaserne_veranstaltungen": 110,
     "forum_schlosspark": 36,
     "kunstverein_veranstaltungen": 1,
     "musikhalle_lb": 45,
     "garnisonmuseum": 6,
-    "labyrinth": 57
+    "karlskaserne_ausstellungen": 1,
+    "labyrinth": 49
   },
   "count_drift_warnings": {},
   "quality_report": {
@@ -75,8 +79,8 @@
     "flagged_rate_current": 0.001,
     "flagged_rate_4week_avg": 0.001,
     "trend": "stable",
-    "runtime_minutes": 23.5,
-    "runtime_delta_vs_baseline": -0.347,
+    "runtime_minutes": 25.8,
+    "runtime_delta_vs_baseline": -0.283,
     "source_health": {
       "ludwigsburg_stadt": 1.0,
       "museum": 1.0,
@@ -90,11 +94,12 @@
       "kunstverein_veranstaltungen": 1.0,
       "musikhalle_lb": 1.0,
       "garnisonmuseum": 1.0,
+      "karlskaserne_ausstellungen": 0.8,
       "labyrinth": 1.0
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-17T02:24:30.990578+01:00"
+    "generated_at": "2026-12-17T20:50:56.364381+01:00"
   }
 }

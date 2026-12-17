@@ -1,7 +1,7 @@
 {
   "subset": "kinder",
-  "generated_at": "2026-12-17T06:00:02.522956+01:00",
-  "event_count": 1,
+  "generated_at": "2026-12-17T20:42:09.378773+01:00",
+  "event_count": 4,
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
   "events": [
     {
@@ -26,14 +26,113 @@
       "weekdays": [
         4
       ],
-      "scraped_at": "2026-12-17T02:08:52.061064+01:00",
+      "scraped_at": "2026-12-17T20:33:52.334684+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
       "sponsored": false,
       "editorial_tip": null,
       "source_label": "Gemeinde Gemmrigheim",
-      "canonical_url": "https://www.rausgucken.de/gemmrigheim/events/weihnachtsliederblasen-2026-12-24-gemm"
+      "canonical_url": "https://www.rausgucken.de/gemmrigheim/events/weihnachtsliederblasen-2026-12-24-gemm/"
+    },
+    {
+      "id": "de8a208e94f38bfc",
+      "title": "Kinderfasching",
+      "date_start": "2027-02-06",
+      "date_end": null,
+      "time": "14:00-17:00",
+      "description": "Beim Kinderfasching in der Festhalle Gemmrigheim können Kinder ausgelassen feiern, sich verkleiden und an fröhlichen Spielen und Tänzen teilnehmen. Die Veranstaltung bietet einen bunten Rahmen für den Faschingsspaß im Kreis der Familie und Freunde.",
+      "location": "Festhalle, Alte Besigheimer Str. 6, 74376 Gemmrigheim",
+      "price": null,
+      "age_min": 4,
+      "age_max": 12,
+      "tags": [
+        "Kinder",
+        "Familie"
+      ],
+      "link": "https://www.gemmrigheim.de/site/Gemmrigheim_BFO/node/11133186/zmdetail_523258190602/index.html",
+      "original_url": "https://www.gemmrigheim.de/site/Gemmrigheim_BFO/node/11133186/zmdetail_523258190602/index.html",
+      "source": "gemmrigheim_gemeinde",
+      "city": "gemmrigheim",
+      "slug": "kinderfasching-2027-02-06-gemm",
+      "weekdays": [
+        6
+      ],
+      "scraped_at": "2026-12-17T20:33:52.340503+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Gemeinde Gemmrigheim",
+      "canonical_url": "https://www.rausgucken.de/gemmrigheim/events/kinderfasching-2027-02-06-gemm/"
+    },
+    {
+      "id": "3952454a54d45360",
+      "title": "Ostereiersuche",
+      "date_start": "2027-03-27",
+      "date_end": null,
+      "time": "14:30 bis 18",
+      "description": "Bei der Ostereiersuche auf dem Gelände der Zuchtanlage können Kinder die versteckten Eier selbst auf die Suche gehen. Ein frühlingshaftes Familienangebot rund um das Osterfest.",
+      "location": "Zuchtanlage",
+      "price": null,
+      "age_min": 4,
+      "age_max": 12,
+      "tags": [
+        "Kinder",
+        "Familie"
+      ],
+      "link": "https://www.gemmrigheim.de/site/Gemmrigheim_BFO/node/11133186/zmdetail_523258191602/index.html",
+      "original_url": "https://www.gemmrigheim.de/site/Gemmrigheim_BFO/node/11133186/zmdetail_523258191602/index.html",
+      "source": "gemmrigheim_gemeinde",
+      "city": "gemmrigheim",
+      "slug": "ostereiersuche-2027-03-27-gemm",
+      "weekdays": [
+        6
+      ],
+      "scraped_at": "2026-12-17T20:33:52.347783+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Gemeinde Gemmrigheim",
+      "canonical_url": "https://www.rausgucken.de/gemmrigheim/events/ostereiersuche-2027-03-27-gemm/"
+    },
+    {
+      "id": "ea39544383d6891c",
+      "title": "KiBiWo",
+      "date_start": "2027-04-01",
+      "date_end": "2027-04-04",
+      "time": null,
+      "description": "Die KiBiWo ist eine Kinderbibelwoche der evangelischen Kirchengemeinde, in der sich Kinder über mehrere Tage mit biblischen Geschichten beschäftigen. Dabei stehen gemeinsames Singen, Spielen und Basteln im Mittelpunkt.",
+      "location": "Ev. Gemeindehaus, Hofgasse 8, 74376 Gemmrigheim",
+      "price": null,
+      "age_min": 4,
+      "age_max": 12,
+      "tags": [
+        "Kinder",
+        "Familie"
+      ],
+      "link": "https://www.gemmrigheim.de/site/Gemmrigheim_BFO/node/11133186/zmdetail_523258191652/index.html",
+      "original_url": "https://www.gemmrigheim.de/site/Gemmrigheim_BFO/node/11133186/zmdetail_523258191652/index.html",
+      "source": "gemmrigheim_gemeinde",
+      "city": "gemmrigheim",
+      "slug": "kibiwo-2027-04-01-gemm",
+      "weekdays": [
+        0,
+        4,
+        5,
+        6
+      ],
+      "scraped_at": "2026-12-17T20:33:52.348216+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": true,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Gemeinde Gemmrigheim",
+      "canonical_url": "https://www.rausgucken.de/gemmrigheim/events/kibiwo-2027-04-01-gemm/"
     }
   ]
 }
