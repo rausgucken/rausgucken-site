@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-16T02:14:48.066120+01:00",
+  "scraped_at": "2026-12-17T02:14:44.268593+01:00",
   "city": "ditzingen",
-  "event_count": 296,
+  "event_count": 292,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
@@ -9,21 +9,21 @@
     "ditzingen_treffpunkt_adler"
   ],
   "source_counts": {
-    "ditzingen_stadt": 132,
-    "ditzingen_treffpunkt_adler": 164
+    "ditzingen_stadt": 131,
+    "ditzingen_treffpunkt_adler": 161
   },
   "sources_failed": [],
-  "data_hash": "85c0a4e521444abe",
+  "data_hash": "0b989b0b637d16f8",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 16.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 17.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "ditzingen_stadt": 1.0,
     "ditzingen_treffpunkt_adler": 1.0
   },
   "source_event_counts": {
-    "ditzingen_stadt": 132,
-    "ditzingen_treffpunkt_adler": 164
+    "ditzingen_stadt": 131,
+    "ditzingen_treffpunkt_adler": 161
   },
   "count_drift_warnings": {},
   "quality_report": {
@@ -31,15 +31,15 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 31.5,
-    "runtime_delta_vs_baseline": -0.125,
+    "runtime_minutes": 23.5,
+    "runtime_delta_vs_baseline": -0.347,
     "source_health": {
       "ditzingen_stadt": 1.0,
       "ditzingen_treffpunkt_adler": 1.0
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
-    "status": "healthy",
-    "generated_at": "2026-12-16T02:32:20.051624+01:00"
+    "status": "warning",
+    "generated_at": "2026-12-17T02:24:19.750160+01:00"
   }
 }
