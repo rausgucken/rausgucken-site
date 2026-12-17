@@ -17,7 +17,7 @@ const dateFormatted = event?.date_start
     </div>
 
     <h3 class="featured-title">
-      <a href={"/ludwigsburg/events/" + event.slug}>{event.title}</a>
+      <a href={`/${event.city || 'ludwigsburg'}/events/${event.slug}/`}>{event.title}</a>
     </h3>
 
     {dateFormatted && (
@@ -30,7 +30,7 @@ const dateFormatted = event?.date_start
       <p class="featured-tip">{event.editorial_tip}</p>
     )}
 
-    <a href={"/ludwigsburg/events/" + event.slug} class="featured-cta">
+    <a href={`/${event.city || 'ludwigsburg'}/events/${event.slug}/`} class="featured-cta">
       Mehr erfahren →
     </a>
   </aside>
