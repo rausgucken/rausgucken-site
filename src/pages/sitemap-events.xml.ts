@@ -10,6 +10,8 @@ export async function GET() {
   const cutoff = new Date();
   cutoff.setDate(cutoff.getDate() - 30);
   const cutoffStr = cutoff.toISOString().slice(0, 10);
+  // RG-FIX-GSC: ongoing multi-day events stay; expired (end < today) are noindex -> excluded
+  const todayStr = new Date().toISOString().slice(0, 10);
 
   // Load covered cities from registry at build time
   const citiesPath = join(process.cwd(), "public", "data", "cities.json");
@@ -35,7 +37,7 @@ export async function GET() {
 
   const urls = cityEvents.flatMap(({ city, events }) =>
     events
-      .filter((ev) => !ev.date_start || ev.date_start >= cutoffStr)
+      .filter((ev) => !ev.date_start || (ev.date_end || ev.date_start) >= todayStr)
       .map((ev) => {
         const lastmod = ev.scraped_at
           ? ev.scraped_at.slice(0, 10)

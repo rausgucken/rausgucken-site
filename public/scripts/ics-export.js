@@ -99,7 +99,7 @@ function buildVEvent(ev) {
   }
 
   // URL — canonical rausgucken.de link
-  const url = ev.canonical_url || ev.url || (ev.slug && ev.city ? `https://www.rausgucken.de/${ev.city}/events/${ev.slug}` : null);
+  const url = ev.canonical_url || ev.url || (ev.slug && ev.city ? `https://www.rausgucken.de/${ev.city}/events/${ev.slug}/` : null);
   if (url) lines.push(foldLine(`URL:${url}`));
 
   // X-COST custom field

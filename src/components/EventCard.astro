@@ -60,7 +60,7 @@ const locShort    = ev.location ? ev.location.replace("Residenzschloss Ludwigsbu
   data-location={ev.location ?? ""}
 >
   <a
-    href={`/${city}/events/${ev.slug}`}
+    href={`/${city}/events/${ev.slug}/`}
     class="card-link"
   >
     {dateObj && <span class="rg-sr-only">{dateObj.full}. </span>}

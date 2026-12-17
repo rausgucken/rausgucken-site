@@ -143,7 +143,7 @@ function buildICS(ev) {
   if (ev.location)  lines.push(fold(`LOCATION:${escICS(ev.location)}`));
   // URL: points to rausgucken.de deep link (canonical_url set by manifest.py)
   // Original source URL is already in DESCRIPTION for user reference
-  const eventUrl = ev.canonical_url || `https://www.rausgucken.de/CITY_ID/events/${ev.slug}`;
+  const eventUrl = ev.canonical_url || `https://www.rausgucken.de/CITY_ID/events/${ev.slug}/`;
   lines.push(`URL:${eventUrl}`);
 
   lines.push(`ORGANIZER;CN=${escICS(orgName)}:mailto:noreply@rausgucken.de`);

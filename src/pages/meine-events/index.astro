@@ -844,7 +844,7 @@ import QRExportModal from "../../components/QRExportModal.astro";
     if (ev.location) lines.push(foldLine(`LOCATION:${escIcal(ev.location)}`));
     const desc = [ev.time, ev.description, ev.price ? `Preis: ${ev.price}` : null, ev.source_label ? `Quelle: ${ev.source_label}` : null].filter(Boolean).join('\n');
     if (desc) lines.push(foldLine(`DESCRIPTION:${escIcal(desc)}`));
-    const url = ev.canonical_url || ev.url || (ev.slug && ev.city ? `https://www.rausgucken.de/${ev.city}/events/${ev.slug}` : null);
+    const url = ev.canonical_url || ev.url || (ev.slug && ev.city ? `https://www.rausgucken.de/${ev.city}/events/${ev.slug}/` : null);
     if (url) lines.push(foldLine(`URL:${url}`));
     lines.push('END:VEVENT');
     return lines.join('\r\n');

@@ -102,7 +102,7 @@
       '<span class="rg-tag">' + (TAG_LABELS[t] || t) + '</span>'
     ).join('');
     const newBadge = ev.is_new ? '<span class="rg-tag rg-tag-new">Neu</span>' : '';
-    const url = BASE + '/' + (ev.city || city) + '/events/' + ev.slug;
+    const url = BASE + '/' + (ev.city || city) + '/events/' + ev.slug + '/';
     const dateRange = ongoing
       ? '<span class="rg-date-range">bis<br>' + formatDate(ev.date_end).day + '. ' + formatDate(ev.date_end).mon + '</span>'
       : '';

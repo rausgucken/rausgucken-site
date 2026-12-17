@@ -23,7 +23,6 @@ export async function GET() {
     // Landkreis Ludwigsburg umbrella
     { loc: `${siteUrl}/ludwigsburg/`,                  priority: "1.0", changefreq: "weekly"  },
     { loc: `${siteUrl}/ludwigsburg/stadt/`,            priority: "0.8", changefreq: "weekly"  },
-    { loc: `${siteUrl}/ludwigsburg/umkreis/`,          priority: "0.8", changefreq: "weekly"  },
     { loc: `${siteUrl}/ludwigsburg/erleben/`,          priority: "0.7", changefreq: "weekly"  },
   ];
 
@@ -35,8 +34,6 @@ export async function GET() {
 
   const staticFooter = [
     { loc: `${siteUrl}/about/`,                         priority: "0.5", changefreq: "monthly" },
-    { loc: `${siteUrl}/impressum/`,                     priority: "0.3", changefreq: "monthly" },
-    { loc: `${siteUrl}/datenschutz/`,                   priority: "0.3", changefreq: "monthly" },
   ];
 
   const pages = [...staticPages, ...cityPages, ...staticFooter];

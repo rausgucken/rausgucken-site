@@ -117,7 +117,7 @@ const faqSchema = faqItems.length > 0 ? {
                   <ul class="faq-event-list">
                     {todayTop3.map(e => (
                       <li>
-                        <a href={`/ludwigsburg/events/${e.slug}`} class="faq-event-link">
+                        <a href={`/${e.city || 'ludwigsburg'}/events/${e.slug}/`} class="faq-event-link">
                           {e.title}
                         </a>
                         {e.location && <span class="faq-event-meta"> · {e.location.split(",")[0]}</span>}
@@ -148,7 +148,7 @@ const faqSchema = faqItems.length > 0 ? {
               <ul class="faq-event-list">
                 {kinderTop3.map(e => (
                   <li>
-                    <a href={`/ludwigsburg/events/${e.slug}`} class="faq-event-link">
+                    <a href={`/${e.city || 'ludwigsburg'}/events/${e.slug}/`} class="faq-event-link">
                       {e.title}
                     </a>
                     {e.date_start && <span class="faq-event-meta"> · {formatShort(e.date_start)}</span>}
@@ -177,7 +177,7 @@ const faqSchema = faqItems.length > 0 ? {
               <ul class="faq-event-list">
                 {freeTop3.map(e => (
                   <li>
-                    <a href={`/ludwigsburg/events/${e.slug}`} class="faq-event-link">
+                    <a href={`/${e.city || 'ludwigsburg'}/events/${e.slug}/`} class="faq-event-link">
                       {e.title}
                     </a>
                     {e.date_start && <span class="faq-event-meta"> · {formatShort(e.date_start)}</span>}
