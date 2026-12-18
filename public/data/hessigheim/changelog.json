@@ -1,12 +1,32 @@
 {
-  "generated_at": "2026-12-17T20:42:27.754874+01:00",
+  "generated_at": "2026-12-18T02:15:23.961910+01:00",
   "city": "hessigheim",
   "sources": [
     "hessigheim_gemeinde"
   ],
-  "previous_run": "2026-12-17T02:18:18.559298+01:00",
-  "count_added": 0,
-  "count_removed": 0,
-  "added": [],
-  "removed": []
+  "previous_run": "2026-12-17T20:42:28.481780+01:00",
+  "count_added": 1,
+  "count_removed": 2,
+  "added": [
+    {
+      "id": "3aad6eeb43959b45",
+      "title": "exNicrum Weinstube",
+      "date_start": "2027-01-15",
+      "source": "hessigheim_gemeinde"
+    }
+  ],
+  "removed": [
+    {
+      "id": "8837cb9972200075",
+      "title": "Spielerweihnachtsfeier",
+      "date_start": "2026-12-17",
+      "source": "hessigheim_gemeinde"
+    },
+    {
+      "id": "121e3414f7213910",
+      "title": "exNicrum Weinstube",
+      "date_start": "2027-01-15",
+      "source": "hessigheim_gemeinde"
+    }
+  ]
 }

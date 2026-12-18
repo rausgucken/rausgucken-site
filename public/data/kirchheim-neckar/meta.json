@@ -1,25 +1,25 @@
 {
-  "scraped_at": "2026-12-17T20:46:26.712554+01:00",
+  "scraped_at": "2026-12-18T02:15:49.271399+01:00",
   "city": "kirchheim-neckar",
-  "event_count": 86,
+  "event_count": 84,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
     "kirchheim-neckar_gemeinde"
   ],
   "source_counts": {
-    "kirchheim-neckar_gemeinde": 86
+    "kirchheim-neckar_gemeinde": 84
   },
   "sources_failed": [],
-  "data_hash": "84101eff3d1f17f7",
+  "data_hash": "368bae6cf850f131",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 17.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 18.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "kirchheim-neckar_gemeinde": 0.93
   },
   "source_event_counts": {
-    "kirchheim-neckar_gemeinde": 86
+    "kirchheim-neckar_gemeinde": 84
   },
   "count_drift_warnings": {},
   "quality_report": {
@@ -27,14 +27,14 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 25.8,
-    "runtime_delta_vs_baseline": -0.283,
+    "runtime_minutes": 20.2,
+    "runtime_delta_vs_baseline": -0.439,
     "source_health": {
       "kirchheim-neckar_gemeinde": 0.93
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-17T20:50:53.543350+01:00"
+    "generated_at": "2026-12-18T02:21:08.616371+01:00"
   }
 }
