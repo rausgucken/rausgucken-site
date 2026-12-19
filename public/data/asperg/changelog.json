@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T02:12:35.895091+01:00",
+  "generated_at": "2026-12-19T02:13:34.771304+01:00",
   "city": "asperg",
   "sources": [
     "glasperlenspiel",
     "asperg_veranstaltungen"
   ],
-  "previous_run": "2026-12-17T20:36:50.864547+01:00",
-  "count_added": 9,
-  "count_removed": 0,
+  "previous_run": "2026-12-18T02:12:36.599882+01:00",
+  "count_added": 10,
+  "count_removed": 1,
   "added": [
     {
       "id": "0238795088f7808d",
@@ -62,7 +62,20 @@
       "title": "Ehepaar Lore und Harry",
       "date_start": "2026-12-13",
       "source": "glasperlenspiel"
+    },
+    {
+      "id": "cf99e5e6d9c54c5b",
+      "title": "Geschichte entdecken - Führung auf dem Hohenasperg",
+      "date_start": "2027-05-23",
+      "source": "asperg_veranstaltungen"
     }
   ],
-  "removed": []
+  "removed": [
+    {
+      "id": "4f16fa8049c6c792",
+      "title": "Musik - Laura Braun: Vom Weg ab",
+      "date_start": "2026-12-18",
+      "source": "asperg_veranstaltungen"
+    }
+  ]
 }

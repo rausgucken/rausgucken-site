@@ -1,13 +1,27 @@
 {
-  "generated_at": "2026-12-18T02:12:45.772225+01:00",
+  "generated_at": "2026-12-19T02:13:52.252133+01:00",
   "city": "remseck",
   "sources": [
-    "remseck_stadt",
-    "remseck_mediathek"
+    "remseck_mediathek",
+    "remseck_stadt"
   ],
-  "previous_run": "2026-12-17T20:37:05.828946+01:00",
-  "count_added": 0,
-  "count_removed": 0,
-  "added": [],
-  "removed": []
+  "previous_run": "2026-12-18T02:12:46.469398+01:00",
+  "count_added": 1,
+  "count_removed": 1,
+  "added": [
+    {
+      "id": "38213e41da3101ac",
+      "title": "Game Day",
+      "date_start": "2027-10-29",
+      "source": "remseck_mediathek"
+    }
+  ],
+  "removed": [
+    {
+      "id": "cc60a28c824e7622",
+      "title": "Game Day",
+      "date_start": "2026-12-18",
+      "source": "remseck_mediathek"
+    }
+  ]
 }
