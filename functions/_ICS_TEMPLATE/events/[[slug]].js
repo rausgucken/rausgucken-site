@@ -18,7 +18,7 @@
  * path. Verify after any Cloudflare Pages runtime update.
  */
 
-export async function onRequest(context) {
+async function _rgIcsInner(context) {
   const url = new URL(context.request.url);
 
   // Pass all non-.ics requests to the static Astro page
@@ -194,4 +194,18 @@ function isoDatePlusDays(iso, n) {
   const d = new Date(iso + 'T00:00:00Z');
   d.setUTCDate(d.getUTCDate() + n);
   return d.toISOString().slice(0, 10);
+}
+
+// RG-ICS-GUARD: events without date_start (standing events) used to throw -> Cloudflare 500.
+export async function onRequest(context) {
+  try {
+    return await _rgIcsInner(context);
+  } catch (err) {
+    const msg = String((err && err.message) || err);
+    const noDate = /null|undefined/i.test(msg);
+    return new Response(noDate ? 'No calendar export for events without a fixed date' : 'Calendar export failed', {
+      status: noDate ? 404 : 500,
+      headers: { 'Content-Type': 'text/plain; charset=utf-8', 'X-Robots-Tag': 'noindex' },
+    });
+  }
 }
