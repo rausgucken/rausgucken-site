@@ -8,5 +8,6 @@ Allow: /
 
 # Block raw data files
 Disallow: /data/
+Disallow: /*.ics$
 
 Sitemap: https://www.rausgucken.de/sitemap.xml
