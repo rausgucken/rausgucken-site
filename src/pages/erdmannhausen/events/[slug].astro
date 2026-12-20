@@ -473,6 +473,8 @@ const relatedEvents: any[] = isExpired
       </details>
 
       <!-- Calendar dropdown -->
+      {/* RG-CAL-GUARD: no calendar export for standing events */}
+      {ev.date_start && (
       <div class="cal-dropdown">
         <button class="btn-ics" aria-haspopup="true" aria-expanded="false" id="cal-btn">
           📅 Zum Kalender ▾
@@ -498,6 +500,7 @@ const relatedEvents: any[] = isExpired
           </li>
         </ul>
       </div>
+      )}
     </div>
 
     <!-- ── Related pages nav ───────────────────────────────────────────────── -->
