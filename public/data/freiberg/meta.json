@@ -1,25 +1,25 @@
 {
-  "scraped_at": "2026-12-19T02:13:30.064674+01:00",
+  "scraped_at": "2026-12-20T02:15:12.812003+01:00",
   "city": "freiberg",
-  "event_count": 230,
+  "event_count": 227,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
     "freiberg_veranstaltungen"
   ],
   "source_counts": {
-    "freiberg_veranstaltungen": 230
+    "freiberg_veranstaltungen": 227
   },
   "sources_failed": [],
-  "data_hash": "6e4c78482c0dc146",
+  "data_hash": "73bf0fd78c01b376",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 19.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 20.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "freiberg_veranstaltungen": 0.96
   },
   "source_event_counts": {
-    "freiberg_veranstaltungen": 230
+    "freiberg_veranstaltungen": 227
   },
   "count_drift_warnings": {},
   "quality_report": {
@@ -27,14 +27,14 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 18.5,
-    "runtime_delta_vs_baseline": -0.486,
+    "runtime_minutes": 20.2,
+    "runtime_delta_vs_baseline": -0.439,
     "source_health": {
       "freiberg_veranstaltungen": 0.96
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-19T02:18:58.534396+01:00"
+    "generated_at": "2026-12-20T02:20:41.207298+01:00"
   }
 }

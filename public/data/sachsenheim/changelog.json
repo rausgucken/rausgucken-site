@@ -1,32 +1,14 @@
 {
-  "generated_at": "2026-12-19T02:13:59.252777+01:00",
+  "generated_at": "2026-12-20T02:15:32.467416+01:00",
   "city": "sachsenheim",
   "sources": [
     "sachsenheim_kultur",
     "sachsenheim_museum"
   ],
-  "previous_run": "2026-12-18T02:12:56.436235+01:00",
-  "count_added": 6,
-  "count_removed": 0,
+  "previous_run": "2026-12-19T02:13:59.949824+01:00",
+  "count_added": 4,
+  "count_removed": 1,
   "added": [
-    {
-      "id": "3eb294da9b6bc776",
-      "title": "KleinstadtQueers",
-      "date_start": "2026-08-29",
-      "source": "sachsenheim_kultur"
-    },
-    {
-      "id": "d7fae7ecdd353b67",
-      "title": "KleinstadtQueers",
-      "date_start": "2026-09-26",
-      "source": "sachsenheim_kultur"
-    },
-    {
-      "id": "8b00a370d7920738",
-      "title": "KleinstadtQueers",
-      "date_start": "2026-10-31",
-      "source": "sachsenheim_kultur"
-    },
     {
       "id": "8116c6ee86cbbf8b",
       "title": "Gedenkfeier zum Volkstrauertag",
@@ -34,17 +16,30 @@
       "source": "sachsenheim_kultur"
     },
     {
-      "id": "fca1a255c2b03189",
-      "title": "KleinstadtQueers",
-      "date_start": "2026-11-28",
-      "source": "sachsenheim_kultur"
-    },
-    {
       "id": "6af26199839c1e28",
       "title": "Öffentliche Führung in der Sonderausstellung „Sachsenheim unterm Hakenkreuz“",
       "date_start": "2026-11-29",
       "source": "sachsenheim_kultur"
+    },
+    {
+      "id": "fdd8baee9fa2b097",
+      "title": "Laurent Leroi – Nouvelle Vibe",
+      "date_start": "2027-03-06",
+      "source": "sachsenheim_kultur"
+    },
+    {
+      "id": "b5f511cbfcf94bac",
+      "title": "Latin Spirit – Tanz trifft Live-Musik",
+      "date_start": "2027-04-03",
+      "source": "sachsenheim_kultur"
     }
   ],
-  "removed": []
+  "removed": [
+    {
+      "id": "6be16f288baad054",
+      "title": "KleinstadtQueers",
+      "date_start": "2026-12-19",
+      "source": "sachsenheim_kultur"
+    }
+  ]
 }

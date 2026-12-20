@@ -1,25 +1,25 @@
 {
-  "scraped_at": "2026-12-19T02:15:01.049499+01:00",
+  "scraped_at": "2026-12-20T02:17:16.261857+01:00",
   "city": "benningen",
-  "event_count": 128,
+  "event_count": 126,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
     "benningen_stadt"
   ],
   "source_counts": {
-    "benningen_stadt": 128
+    "benningen_stadt": 126
   },
   "sources_failed": [],
-  "data_hash": "8b3ff74b628a4d66",
+  "data_hash": "5b635a36632787b5",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 19.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 20.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "benningen_stadt": 1.0
   },
   "source_event_counts": {
-    "benningen_stadt": 128
+    "benningen_stadt": 126
   },
   "count_drift_warnings": {},
   "quality_report": {
@@ -27,14 +27,14 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 18.5,
-    "runtime_delta_vs_baseline": -0.486,
+    "runtime_minutes": 20.2,
+    "runtime_delta_vs_baseline": -0.439,
     "source_health": {
       "benningen_stadt": 1.0
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-19T02:18:52.911291+01:00"
+    "generated_at": "2026-12-20T02:20:35.513423+01:00"
   }
 }

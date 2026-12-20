@@ -1,38 +1,38 @@
 {
-  "scraped_at": "2026-12-19T02:13:35.470177+01:00",
+  "scraped_at": "2026-12-20T02:15:05.463763+01:00",
   "city": "asperg",
-  "event_count": 285,
+  "event_count": 280,
   "flagged_count": 0,
-  "expired_count": 10,
+  "expired_count": 11,
   "sources_scraped": [
     "asperg_veranstaltungen",
     "glasperlenspiel"
   ],
   "source_counts": {
-    "asperg_veranstaltungen": 212,
-    "glasperlenspiel": 73
+    "asperg_veranstaltungen": 208,
+    "glasperlenspiel": 72
   },
   "sources_failed": [],
-  "data_hash": "9e476342c2363dee",
+  "data_hash": "ed321d47ee19e84d",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 19.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 20.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "asperg_veranstaltungen": 1.0,
     "glasperlenspiel": 0.93
   },
   "source_event_counts": {
-    "asperg_veranstaltungen": 212,
-    "glasperlenspiel": 73
+    "asperg_veranstaltungen": 208,
+    "glasperlenspiel": 72
   },
   "count_drift_warnings": {},
   "quality_report": {
     "regression_pass_rate": 1.0,
-    "flagged_rate_current": 0.01,
+    "flagged_rate_current": 0.011,
     "flagged_rate_4week_avg": 0.01,
-    "trend": "stable",
-    "runtime_minutes": 18.5,
-    "runtime_delta_vs_baseline": -0.486,
+    "trend": "rising",
+    "runtime_minutes": 20.2,
+    "runtime_delta_vs_baseline": -0.439,
     "source_health": {
       "asperg_veranstaltungen": 1.0,
       "glasperlenspiel": 0.93
@@ -40,6 +40,6 @@
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-19T02:18:52.210877+01:00"
+    "generated_at": "2026-12-20T02:20:34.802903+01:00"
   }
 }

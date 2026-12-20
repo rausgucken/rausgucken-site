@@ -1,12 +1,32 @@
 {
-  "generated_at": "2026-12-19T02:15:54.216550+01:00",
+  "generated_at": "2026-12-20T02:18:14.259738+01:00",
   "city": "eberdingen",
   "sources": [
     "eberdingen_veranstaltungen"
   ],
-  "previous_run": "2026-12-18T02:14:51.319208+01:00",
-  "count_added": 0,
-  "count_removed": 0,
-  "added": [],
-  "removed": []
+  "previous_run": "2026-12-19T02:15:54.915173+01:00",
+  "count_added": 1,
+  "count_removed": 2,
+  "added": [
+    {
+      "id": "b4b3a36ccf5102a8",
+      "title": "Vortragsveranstaltung \"Bee Healthy\"",
+      "date_start": "2027-04-06",
+      "source": "eberdingen_veranstaltungen"
+    }
+  ],
+  "removed": [
+    {
+      "id": "826f8e90ecf4f65d",
+      "title": "Christbaumfest",
+      "date_start": "2026-12-19",
+      "source": "eberdingen_veranstaltungen"
+    },
+    {
+      "id": "d4755640f9977a63",
+      "title": "Bee Healthy",
+      "date_start": "2027-04-06",
+      "source": "eberdingen_veranstaltungen"
+    }
+  ]
 }

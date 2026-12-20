@@ -1,249 +1,503 @@
 {
-  "generated_at": "2026-12-19T02:17:44.901164+01:00",
+  "generated_at": "2026-12-20T02:18:59.413097+01:00",
   "city": "stuttgart",
   "sources": [
+    "stadtbibliothek_stuttgart",
     "schwarzer_keiler",
     "stuttgart_master_feed_index",
-    "stadtbibliothek_stuttgart",
     "linkes_zentrum_lilo_hermann",
     "werkstatthaus"
   ],
-  "previous_run": "2026-12-18T02:19:45.366617+01:00",
-  "count_added": 58,
-  "count_removed": 61,
+  "previous_run": "2026-12-19T02:17:45.639311+01:00",
+  "count_added": 37,
+  "count_removed": 47,
   "added": [
     {
-      "id": "2c80e34613c8a693",
-      "title": "Eltern-Baby-Zeit Gelassen ins Abenteuer Familie starten in Stuttgart Wangen",
-      "date_start": "2027-01-07",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "df456de57ad8b8a0",
-      "title": "Eltern-Baby-Zeit Gelassen ins Abenteuer Familie starten in Stuttgart Wangen",
-      "date_start": "2027-01-14",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "0190a38aa6a56dcb",
-      "title": "Eltern-Baby-Zeit Gelassen ins Abenteuer Familie starten in Stuttgart Wangen",
-      "date_start": "2027-01-21",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "a4defd8659227407",
-      "title": "Eltern-Baby-Zeit Gelassen ins Abenteuer Familie starten in Stuttgart Wangen",
-      "date_start": "2027-01-28",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "d415c49e88fb82b4",
-      "title": "Eltern-Baby-Zeit Gelassen ins Abenteuer Familie starten in Stuttgart Wangen",
-      "date_start": "2027-02-04",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "40a129de2ed87fc2",
-      "title": "Eltern-Baby-Zeit Gelassen ins Abenteuer Familie starten in Stuttgart Wangen",
+      "id": "bfd23f4efcc01075",
+      "title": "Cirque Du Soleil - Ovo",
       "date_start": "2027-02-11",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "15bfcc658fdbab61",
-      "title": "Wikipedia",
-      "date_start": "2027-01-08",
+      "id": "d59ce367d1e967a1",
+      "title": "Cirque Du Soleil - Ovo",
+      "date_start": "2027-02-13",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "cc17fb465b327897",
-      "title": "Wikipedia",
+      "id": "d24ac140705dca9b",
+      "title": "Offener Elterntreff Kaffee-Tee-Chai am Marienplatz 3",
+      "date_start": null,
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "ddd025bf20fc2e91",
+      "title": "Der wiedergefundene Freund",
+      "date_start": "2027-01-20",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "ce97a57ea3b137bc",
+      "title": "Der wiedergefundene Freund",
+      "date_start": "2027-01-21",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "fc2f761949c6f282",
+      "title": "Der wiedergefundene Freund",
+      "date_start": "2027-01-23",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "f6b5297d699e120b",
+      "title": "Der wiedergefundene Freund",
+      "date_start": "2027-02-04",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "0e2caed5feedb506",
+      "title": "Der wiedergefundene Freund",
+      "date_start": "2027-02-05",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "3e331ec4cf6e235c",
+      "title": "Berthold Brecht – Kleine Texte, große Gedanken",
+      "date_start": "2027-01-20",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "a81d16836fed179c",
+      "title": "Buchclub Zwei Seiten",
+      "date_start": "2027-01-22",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "3615210e4a1a6fb2",
+      "title": "Buchclub Zwei Seiten",
+      "date_start": "2027-02-25",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "512640992d975cc4",
+      "title": "Bibliothek und Ganztagesschule im Ländlichen Raum: Modelle für eine erfolgreiche Partnerschaft",
+      "date_start": "2027-01-25",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "5d762ade7d867d86",
+      "title": "Hinter den Kulissen",
+      "date_start": "2027-02-10",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "1624322a78b83d96",
+      "title": "Volkstanz - offener Gruppenabend",
+      "date_start": "2027-02-11",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "be47c992e1729ded",
+      "title": "Volkstanz - offener Gruppenabend",
+      "date_start": "2027-03-11",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "c6cd132819ddcebf",
+      "title": "Volkstanz - offener Gruppenabend",
+      "date_start": "2027-04-15",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "c54691595a4c5652",
+      "title": "GEE HYE LEE TRIO feat. Jakob Bänsch & Alexander Sandi Kuhn",
+      "date_start": "2027-02-11",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "6130d6c8dbd7c756",
+      "title": "Jazz Salon - Liederabend der HMDK",
+      "date_start": "2027-02-11",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "c0259784c5bbddab",
+      "title": "Sebastião Salgado: Amazônia",
+      "date_start": "2027-02-11",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "5dbac8db377aabf9",
+      "title": "Celesti Fiori",
       "date_start": "2027-02-12",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "fcb5ad1ae870d6d1",
-      "title": "Vorabendmesse",
-      "date_start": "2027-01-09",
+      "id": "17668e6d65b12aa7",
+      "title": "Anton will Prinzessin sein",
+      "date_start": "2027-02-12",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "98fd8ce3c5c0a6d3",
-      "title": "Vorabendmesse",
+      "id": "b54ca8076a2fe119",
+      "title": "ProgMotion: PURE REASON REVOLUTION | Support: t.b.a.",
       "date_start": "2027-02-13",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "861ca7f495b0d38a",
-      "title": "Vorabendmesse",
-      "date_start": "2027-03-13",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "549fc37af5edc931",
-      "title": "Livres! Bücher!",
-      "date_start": "2027-01-11",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "8d3ab739727f1d4f",
-      "title": "ADHS, Autismus und Co. in Bad Cannstatt",
-      "date_start": "2027-01-14",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "38461ce24f291ecf",
-      "title": "(Sexuelle) Grenzüberschreitungen im digitalen Raum – Der SchoolCrime-Podcast",
-      "date_start": "2027-01-14",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "184a6cfe8ac2b70a",
-      "title": "Lesekreis Zukunft",
-      "date_start": "2027-01-15",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "1a69a68340bd8d5c",
-      "title": "wiki:wo:men",
-      "date_start": "2027-01-15",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "649a9065b1cbe6e8",
-      "title": "wiki:wo:men",
-      "date_start": "2027-02-19",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "79c8e2e8d2fb0247",
-      "title": "Livres! Bücher! - Ein Workshop",
-      "date_start": "2027-01-16",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "fde644dd49185a48",
-      "title": "Filmwinter: Livres! Bücher! - Meet & Greet",
-      "date_start": "2027-01-16",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "1b8d0e24c41c3b17",
-      "title": "Vita Obscura - Out Of Sight",
-      "date_start": "2027-01-19",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "32721d6a0ee107b4",
-      "title": "Kindheit im Kalifat – zwischen Indoktrinierung und Überleben",
-      "date_start": "2027-01-26",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "a4f1c40a257dca8f",
-      "title": "Dagny",
-      "date_start": "2027-02-07",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "75327a3d6d2c1972",
-      "title": "Idomeneo",
-      "date_start": "2027-02-07",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "be023c165eb81fbb",
-      "title": "Idomeneo",
+      "id": "f47771ec266249ae",
+      "title": "Philosophisches Café x Prof. Dr. Wilfried Thaa: Vom (Parteien-)Pluralismus zur Führerdemokratie?",
       "date_start": "2027-02-13",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "9d2cfec8a94bfae1",
-      "title": "Idomeneo",
-      "date_start": "2027-02-21",
+      "id": "d33a0db518f901f7",
+      "title": "Gina & Glinda TOUR ´27",
+      "date_start": "2027-02-15",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "0831d45a367a2fbd",
-      "title": "Idomeneo",
-      "date_start": "2027-02-23",
+      "id": "0080d7e5eb1a5258",
+      "title": "On the Move: Migration and Cross-Cultural Encounters",
+      "date_start": "2027-02-15",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "7c59bbf6c472d92f",
-      "title": "Idomeneo",
-      "date_start": "2027-03-13",
+      "id": "f34c0173c9221b92",
+      "title": "On the Move: Migration and Cross-Cultural Encounters",
+      "date_start": "2027-02-15",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "2941e6e71f25252c",
-      "title": "Salvator - So. Narrenmesse mit Reimpredigt",
-      "date_start": "2027-02-07",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "d01bb7e5bda467bb",
-      "title": "2 Legenden – 1 Konzert: A Tribute to ABBA & Udo Jürgens",
-      "date_start": "2027-02-08",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "09efe5b91bc921b9",
-      "title": "Conga für Anfänger & Fortgeschrittene - Rhythmen des Candomblése",
-      "date_start": "2027-02-09",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "1f16dfb8c3f7db15",
-      "title": "Conga für Anfänger & Fortgeschrittene - Rhythmen des Candomblése",
+      "id": "628f7954438058ab",
+      "title": "On the Move: Migration and Cross-Cultural Encounters",
       "date_start": "2027-02-16",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "7ab1e5c920268437",
-      "title": "Conga für Anfänger & Fortgeschrittene - Rhythmen des Candomblése",
-      "date_start": "2027-02-23",
+      "id": "23573885b23b1e4a",
+      "title": "On the Move: Migration and Cross-Cultural Encounters",
+      "date_start": "2027-02-16",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "53b9e73215c3c7ff",
-      "title": "Blick hinter die Kulissen im Projekt „Smart City“ der Stadt Stuttgart",
-      "date_start": "2027-02-09",
+      "id": "e45bb738df275c4a",
+      "title": "On the Move: Migration and Cross-Cultural Encounters",
+      "date_start": "2027-02-17",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "86e30a484e79f47a",
-      "title": "Marriage Material",
-      "date_start": "2027-02-10",
+      "id": "81d7d5add04e9365",
+      "title": "On the Move: Migration and Cross-Cultural Encounters",
+      "date_start": "2027-02-17",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "8b434b922c85d22f",
-      "title": "Cirque Du Soleil - Ovo",
-      "date_start": "2027-02-10",
+      "id": "c76f1ff52532a4c9",
+      "title": "On the Move: Migration and Cross-Cultural Encounters",
+      "date_start": "2027-02-18",
       "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "cf395ad5062df394",
+      "title": "On the Move: Migration and Cross-Cultural Encounters",
+      "date_start": "2027-02-18",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "9a59367b4ded2dfc",
+      "title": "Wärmepumpen-Infotag",
+      "date_start": "2027-02-15",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "91c03b627acc64bf",
+      "title": "Grundlagen Schauspiel – Die Gestalter*In in sich entdecken",
+      "date_start": null,
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "6e518d6726c93893",
+      "title": "Pippa und der wundersame Garten",
+      "date_start": "2027-02-16",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "7c4f78f870bc3ab0",
+      "title": "Pippa und der wundersame Garten",
+      "date_start": "2027-02-16",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "cc7c7fddbf2d6e2c",
+      "title": "Pippa und der wundersame Garten",
+      "date_start": "2027-02-17",
+      "source": "stuttgart_master_feed_index"
+    }
+  ],
+  "removed": [
+    {
+      "id": "432d6bb057582af8",
+      "title": "monochro - konkret",
+      "date_start": "2026-11-13",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "83cfb7ef960fd7f7",
+      "title": "Schwimmsport: 14. DI Swim Trophy",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "81c1639b600d93b5",
+      "title": "Weihnachtswerkstatt: Weihnachtskarten basteln",
+      "date_start": "2026-12-19",
+      "source": "stadtbibliothek_stuttgart"
+    },
+    {
+      "id": "e6127949d82f3b19",
+      "title": "Smai Tawi - African Yoga",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "0d43d0c24af76c06",
+      "title": "Weihnachtsoratorium für Kinder",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "877abef00faeb7d5",
+      "title": "Leseohren aufgeklappt: una storia solo per te!",
+      "date_start": "2026-12-19",
+      "source": "stadtbibliothek_stuttgart"
+    },
+    {
+      "id": "4277c6810c4a5a9a",
+      "title": "Leseohren aufgeklappt: una storia solo per te!",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "34510653e15fc94d",
+      "title": "Lego-Treff für Kinder und Jugendliche",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "81156c563ff53b2a",
+      "title": "Das Geheimnis der Papierrakete",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "0f4f4434a588843f",
+      "title": "Weihnachten bei Pettersson und Findus",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "f95278c129d09dab",
+      "title": "Das Schokoladenschiff",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "3599df106c1f3f1d",
+      "title": "Aktzeichnen – Lange Session am Samstag | M5126 ALS",
+      "date_start": "2026-12-19",
+      "source": "werkstatthaus"
+    },
+    {
+      "id": "1c6474cb99f0c3c4",
+      "title": "Der Stern von Bethlehem",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "7c9a99d473ecd1da",
+      "title": "Die Drei von der Tankstelle",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "691b44ec3912d1c5",
+      "title": "Ziemlich beste Freunde",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "b53dd0614c48f5fd",
+      "title": "Der Weihnachtsstern - ein himmlisches Zeichen?",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "bc79be448737d46d",
+      "title": "Charismatisches Gebet",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "c9db05536fdafced",
+      "title": "Cembaloklänge im Kerzenschein",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "606b9a617231002f",
+      "title": "Queen Heaven - The Original",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "ae33bc3491edc541",
+      "title": "75 Jahre Motettenchor - Adventskonzert",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "aa0bd2ee5a61597b",
+      "title": "Adventskonzert – DRESDNER RESIDENZ ORCHESTER",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "5981fc2e613ffcc2",
+      "title": "Hänsel und Gretel",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "51188cd29d9fb977",
+      "title": "Cembaloklänge im Kerzenschein",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "dc004ec80ec75f6d",
+      "title": "Volxküche",
+      "date_start": "2026-12-19",
+      "source": "linkes_zentrum_lilo_hermann"
+    },
+    {
+      "id": "71973e4725c29603",
+      "title": "Sturm (von William Shakespeare)",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "5a6f96292b815e54",
+      "title": "Winnetou oder Mein Schatz im Silbersee",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "49da1d98bda79cfc",
+      "title": "Der Sonnengesang",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "21f9e368f17115d2",
+      "title": "Die Drei von der Tankstelle",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "8c09e3b3a2adf589",
+      "title": "Ziemlich beste Freunde",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "5e91c4eea514d33b",
+      "title": "SKIP TRACK",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "5f044f81320eba70",
+      "title": "voXXclub",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "919202c20281acee",
+      "title": "Wintersonnwendfeier mit Uusikuu",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "0e9b40d5c6077ca7",
+      "title": "Goldroger",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "e101da1341a911be",
+      "title": "Kevin Tarte & Band - A Christmas Celebration",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "348ee5b5d033f67c",
+      "title": "Improvisationstheater Stuttgart - die legendäre Adventskalender-Improshow",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "025487b0c5e3cb21",
+      "title": "Halsweh und Heiterkeit",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "66eb2882eaab3216",
+      "title": "Die kleinen Dinge des Lebens",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "7948f79d8559407c",
+      "title": "Revolutionstrilogie von Esteve Soler",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "5df04c34f91bc7b4",
+      "title": "\"HAUTNAH II - Surreale Welten\"",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "5408742956a284ba",
+      "title": "Die Wunderwerker 3.0",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "94dad0132bffe4a6",
+      "title": "The Marvels // 60s Soul at it’s best",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "f338c689f6138001",
+      "title": "Disrupted",
+      "date_start": "2026-12-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "851d230530b84516",
+      "title": "Too hot to sleep",
+      "date_start": "2026-12-19",
+      "source": "schwarzer_keiler"
     },
     {
       "id": "f051e8acda0de2bd",
       "title": "Cirque Du Soleil - Ovo",
       "date_start": "2027-02-11",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "28e8fe619832b5fb",
-      "title": "Cirque Du Soleil - Ovo",
-      "date_start": "2027-02-12",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "70ca28ea20009a41",
-      "title": "Cirque Du Soleil - Ovo",
-      "date_start": "2027-02-12",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "967be59786380d2e",
-      "title": "Cirque Du Soleil - Ovo",
-      "date_start": "2027-02-13",
       "source": "stuttgart_master_feed_index"
     },
     {
@@ -253,479 +507,15 @@
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "0893ef1eb1b68b42",
-      "title": "Cirque Du Soleil - Ovo",
-      "date_start": "2027-02-13",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "da014525a1ae3ba4",
-      "title": "Cirque Du Soleil - Ovo",
-      "date_start": "2027-02-14",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "6d403b83c403e2e4",
-      "title": "Cirque Du Soleil - Ovo",
-      "date_start": "2027-02-14",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "d3c03788067dc6ce",
-      "title": "Powertrip † † † Heavy Rock Club Party",
-      "date_start": "2027-01-09",
-      "source": "schwarzer_keiler"
-    },
-    {
-      "id": "374ca7f835f1fd38",
-      "title": "Metal Karaoke Massacre † Schwarzer Keiler Stuttgart",
-      "date_start": "2027-01-14",
-      "source": "schwarzer_keiler"
-    },
-    {
-      "id": "c4d09c41a7825603",
-      "title": "Buchclub Lauchhau-Lauchäcker",
-      "date_start": "2027-01-12",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "8a022f161b1d51b8",
-      "title": "Buchclub Mönchfeld",
-      "date_start": "2027-01-13",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "dba8355e6caecd2d",
-      "title": "Lernlounge",
-      "date_start": "2027-01-13",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "fbe26c8b7d3f8a66",
-      "title": "Der Löwe in dir",
-      "date_start": "2027-01-14",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "2a60a81020f7668e",
-      "title": "Lernlounge",
-      "date_start": "2027-01-20",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "6e9fc38bf0034240",
-      "title": "Lernlounge",
-      "date_start": "2027-01-27",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "840be1af995a7ef3",
-      "title": "Karneval im Hühnerstall",
-      "date_start": "2027-01-28",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "1c8646f3630620dc",
-      "title": "Lernlounge",
-      "date_start": "2027-02-03",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "e30684e43dcba6c2",
-      "title": "Kinderyoga: Der kleine Yuma",
-      "date_start": "2027-02-04",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "1e0e2aa9c2cf3727",
-      "title": "Meine Superkraft: Vorlesen",
-      "date_start": "2027-02-17",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "bd3f9d541f834881",
-      "title": "Lernlounge",
-      "date_start": "2027-02-17",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "7182047c97c849ce",
-      "title": "Warum haben wir keinen König? – Kinderfragen zur Demokratie verständlich erklärt",
-      "date_start": "2027-02-18",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "b678dd6dd6dc4ce2",
-      "title": "Lernlounge",
-      "date_start": "2027-02-24",
-      "source": "stadtbibliothek_stuttgart"
-    }
-  ],
-  "removed": [
-    {
-      "id": "49fd8f8ff5efb7cb",
-      "title": "Aufbruch in neue Zeiten",
-      "date_start": "2026-11-03",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "8719671858c080c7",
-      "title": "St. Theresia - Fr. Frühschicht, gestaltet durch die Jugend",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "a1ff95de75eab70c",
-      "title": "Die Weihnachtsgeschichte - ein Mitmachtheater",
-      "date_start": "2026-12-18",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "cc6fb7308a67e3fe",
-      "title": "Leseohren aufgeklappt: Eine Geschichte nur für dich!",
-      "date_start": "2026-12-18",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "666b1d689731ce79",
-      "title": "Planeten - Expedition ins Sonnensystem",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "8ddb663d80e1cb1f",
-      "title": "Lokale KI – Künstliche Intelligenz auf dem eigenen Gerät",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "2b9c21982aa8a815",
-      "title": "Die Weihnachtsgeschichte - ein Mitmachtheater",
-      "date_start": "2026-12-18",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "c34d3a27d18b9fe0",
-      "title": "Der Miesepups",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "8a4f83bc1a076cd8",
-      "title": "Armstrong - Die abenteuerliche Reise einer Maus zum Mond",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "79dc3c1ce5459898",
-      "title": "Klicken mit Durchblick",
-      "date_start": "2026-12-18",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "6b755924acfc346e",
-      "title": "Buchclub AWO Dürrlewang",
-      "date_start": "2026-12-18",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "a829ee91a76692a9",
-      "title": "Kommunionfeier",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "010afcbbd2599df2",
-      "title": "wiki:wo:men",
-      "date_start": "2026-12-18",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "261c363522bb81b1",
-      "title": "Auroras - Lichter des Nordens",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "d8fa701bedc36a0e",
-      "title": "Kommunionfeier",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "c0f387c24962d8f0",
-      "title": "Stunde der Barmherzigkeit",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "a3e1cf20388e47c5",
-      "title": "wiki:wo:men",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "f8a717d4c5034de3",
-      "title": "Henri und Henriette feiern Weihnachten",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "fc78d0988df2f6c5",
-      "title": "Henri und Henriette feiern Weihnachten",
-      "date_start": "2026-12-18",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "b8cc958a1e8dea3c",
-      "title": "\"W\" wie Werkstatt der Buchkinder Stuttgart",
-      "date_start": "2026-12-18",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "2fafb507bf3a50cd",
-      "title": "Leseohren aufgeklappt: Eine Geschichte nur für dich!",
-      "date_start": "2026-12-18",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "450f4fdc6fe6cb3b",
-      "title": "Hilfe! Hausaufgaben!",
-      "date_start": "2026-12-18",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "089a8cc5e85478ac",
-      "title": "W wie Werkstatt der Buchkinder Stuttgart",
-      "date_start": "2026-12-18",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "8dae67bf599d9870",
-      "title": "Leonie Lass „Tender Shell, everything inside eventually comes out“",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "3fe1a387cc0d9626",
-      "title": "Abend der Versöhnung",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "a054ded2ab651334",
-      "title": "Explore! - Mit Kepler ins All",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "25fceebade218a8f",
-      "title": "Piano Jam",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "a2c69d70d5ecb4da",
-      "title": "Kneipe „Cafe Südstern“",
-      "date_start": "2026-12-18",
-      "source": "linkes_zentrum_lilo_hermann"
-    },
-    {
-      "id": "06f5bf50c6a0ec4b",
-      "title": "Spielen zwischen Büchern: Brettspielabend",
-      "date_start": "2026-12-18",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "6a7f7ed6302f8f77",
-      "title": "T wie Teenstreff der Buchkinder Stuttgart",
-      "date_start": "2026-12-18",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "c9083ca28b8da5c4",
-      "title": "CaféZeitGeist",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "6a8cdbc57d84faef",
-      "title": "Spielen zwischen Büchern - Brettspielabend",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "7b0fef789900c78e",
-      "title": "Stadtteilkino Fasanenhof",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "1fff6536307bcc92",
-      "title": "Kammerchor der Hochschule für Musik Franz Liszt Weimar / Jürgen Puschbeck",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "e3d56eedd192c086",
-      "title": "Oper légère: Der Liebestrank von Gaetano Donizetti",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "0bc1d25fb4fdb045",
-      "title": "Station Paradiso",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "7166dc93685a8d02",
-      "title": "GEBÄRDEN DER GESCHICHTE",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "459f9808c87a5c6c",
-      "title": "Adventsliedersingen im ORTO",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "69cf69caa2ce954f",
-      "title": "Buchclub Zwei Seiten",
-      "date_start": "2026-12-18",
-      "source": "stadtbibliothek_stuttgart"
-    },
-    {
-      "id": "22d6938cf776371d",
+      "id": "c8ba335cf7ba236e",
       "title": "Sturm (von William Shakespeare)",
-      "date_start": "2026-12-18",
+      "date_start": "2027-02-26",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "7de277e51a436bf1",
-      "title": "German Gents",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "0f4a11106223a302",
-      "title": "Außerirdische Zivilisationen und die Zukunft der Menschheit",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "f8df0cf7fbfccc9a",
-      "title": "Die Drei von der Tankstelle",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "277195f61163d54c",
-      "title": "Ziemlich beste Freunde",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "c2cc3ff995bcd073",
-      "title": "„Hear Me Talkin!“To Ya……“ Memories & Melodies of the Kings of Swing",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "9cb9ddcec626cc16",
-      "title": "Kevin Tarte & Band - A Christmas Celebration",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "a8d504d977d8ce05",
-      "title": "Die kleinen Dinge des Lebens",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "22851a6488c0b98c",
-      "title": "Flamenco-Abend",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "d5009bec304ea5de",
-      "title": "Halsweh und Heiterkeit",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "7ef8c367d3d84be0",
-      "title": "Tannen, Töne, Turbulenzen - Vorweihnachtliche Impro-Comedy mit Musik",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "81b07a3f5b5ad6b8",
-      "title": "Pink Floyd - The Dark Side of the Moon",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "1517a390021b2ec2",
-      "title": "Dichterdämmerung - Eine Komödie von Friedrich Dürrenmatt",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "82030af5a6590659",
-      "title": "SingAlong – Das große Mitsingevent",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "5726b825350f7628",
-      "title": "HAUTNAH IV - Rätselhafte Spiele",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "2e72dc7c8e7defde",
-      "title": "Die Maßschneiderei",
-      "date_start": "2026-12-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "6b33a05332320447",
-      "title": "Modern Metal † Metalcore Party",
-      "date_start": "2026-12-18",
-      "source": "schwarzer_keiler"
-    },
-    {
-      "id": "cd634ef3ea44a7f3",
-      "title": "ADHS, Autismus und Co. (Kopie)",
-      "date_start": "2027-01-14",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "28e04cad7b1519ca",
-      "title": "Leseohren aufgeklappt: Eine Geschichte nur für dich!",
-      "date_start": null,
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "9a6ae1052efda162",
-      "title": "Offene Solar-Sprechstunde der SolarScouts Stuttgart Mitte",
-      "date_start": null,
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "9337c43b5bdea7d4",
-      "title": "Internetschein: Klicken mit Durchblick (Neugereut)",
-      "date_start": null,
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "189202def75aac18",
-      "title": "Webinar: Digitale Barrierefreiheit Was Unternehmen jetzt wissen müssen!",
-      "date_start": null,
+      "id": "b70b7369f0764f09",
+      "title": "Sturm (von William Shakespeare)",
+      "date_start": "2027-02-27",
       "source": "stuttgart_master_feed_index"
     }
   ]
