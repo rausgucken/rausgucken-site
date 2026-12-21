@@ -1,244 +1,24 @@
 {
-  "generated_at": "2026-12-20T02:20:04.176574+01:00",
+  "generated_at": "2026-12-21T02:16:43.758589+01:00",
   "city": "ludwigsburg",
   "sources": [
-    "musikhalle_lb",
-    "kunstverein_ausstellungen",
-    "kunstverein_veranstaltungen",
-    "karlskaserne_veranstaltungen",
-    "schloss",
-    "garnisonmuseum",
-    "blueba",
-    "ludwigsburg_stadt",
     "demokratisches_zentrum",
-    "museum",
-    "karlskaserne_ausstellungen",
     "forum_schlosspark",
+    "stabi",
+    "karlskaserne_veranstaltungen",
+    "museum",
     "labyrinth",
-    "stabi"
+    "schloss",
+    "musikhalle_lb",
+    "ludwigsburg_stadt",
+    "karlskaserne_ausstellungen",
+    "blueba",
+    "garnisonmuseum"
   ],
-  "previous_run": "2026-12-19T02:18:22.677706+01:00",
-  "count_added": 17,
-  "count_removed": 24,
+  "previous_run": "2026-12-20T02:20:04.900328+01:00",
+  "count_added": 8,
+  "count_removed": 18,
   "added": [
-    {
-      "id": "e4b28f17a92d5c42",
-      "title": "Pfingstferienworkshop: Geheimnisvolle Zauberwelt ab 6 Jahren in Ludwigsburg",
-      "date_start": "2027-05-18",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "800c27016ef674d7",
-      "title": "Pfingstferienworkshop: Luftakrobatik-Ferienwerkstatt für Fortgeschrittene von 9-16 Jahren in Ludwigsburg",
-      "date_start": "2027-05-18",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "50c21533490faace",
-      "title": "Pfingstferienworkshop: Abenteuer Manege! für Kinder von 9-12 Jahren in Ludwigsburg",
-      "date_start": "2027-05-18",
-      "source": "labyrinth"
-    },
-    {
-      "id": "43c25cb8d3cbd5d2",
-      "title": "Dinner for One - Express",
-      "date_start": "2026-12-30",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "a27d11cd68c095b0",
-      "title": "Faschingsferienworkshop: Ein Pferd aus Holz gebaut ab 8 Jahren in Bietigheim-Bissingen",
-      "date_start": "2027-02-08",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "02e5bd4af781e248",
-      "title": "Wohnprojekt-Plattform Ludwigsburg",
-      "date_start": "2027-01-17",
-      "source": "demokratisches_zentrum"
-    },
-    {
-      "id": "d1f6fd5f4c73a0c6",
-      "title": "Dinner for One - Express",
-      "date_start": "2026-12-31",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "07ffbc3c6954ce8b",
-      "title": "Das Silvesterkonzert der Berliner Philharmoniker",
-      "date_start": "2026-12-31",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "26a52d9d88a06a3a",
-      "title": "Silvesterkonzert der Berliner Philharmoniker live im Kino",
-      "date_start": "2026-12-31",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "b4a6e23f242d6056",
-      "title": "Dinner for One - Express",
-      "date_start": "2026-12-31",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "7b2dce11d1408307",
-      "title": "Dinner for One - Express",
-      "date_start": "2026-12-31",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "0d68fe6b8755e956",
-      "title": "Geschichtsführung: Ludwigsburg auf einen Blick",
-      "date_start": "2027-01-02",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "4d9f88aa79a4a23c",
-      "title": "Kinderkino: Mein Freund Barry",
-      "date_start": "2027-01-02",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "1cd2790733de9474",
-      "title": "MHP RIESEN vs. RASTA Vechta",
-      "date_start": "2027-01-02",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "cb1caeb465248480",
-      "title": "The Royal Ballet: Der Nussknacker",
-      "date_start": "2027-01-03",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "351f5c49722b135a",
-      "title": "Kinderkino: Mein Freund Barry",
-      "date_start": "2027-01-03",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "6b8af9b159e71ab4",
-      "title": "Turngala",
-      "date_start": "2027-01-03",
-      "source": "ludwigsburg_stadt"
-    }
-  ],
-  "removed": [
-    {
-      "id": "366ab7b5f0f5320c",
-      "title": "PRIDE Lesetipps & Kreativ",
-      "date_start": "2026-12-19",
-      "source": "stabi"
-    },
-    {
-      "id": "9fde1fca33449215",
-      "title": "PRIDE Lesetipps & Kreativ",
-      "date_start": "2026-12-19",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "9a8b568720c45283",
-      "title": "Bilderbuchsamstag in der Stadtbibliothek",
-      "date_start": "2026-12-19",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "7546929f3df6db5a",
-      "title": "Die Diebin",
-      "date_start": "2026-12-19",
-      "source": "schloss"
-    },
-    {
-      "id": "0174ae71690aa6fd",
-      "title": "Bilderbuchsamstag - Weihnachts-Special",
-      "date_start": "2026-12-19",
-      "source": "stabi"
-    },
-    {
-      "id": "41dc19f903451641",
-      "title": "Kinderkino: Mission Mäusejagd - Chaos unterm Weihnachtsbaum",
-      "date_start": "2026-12-19",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "b67e377d1798a5cd",
-      "title": "Geschichtsführung: Ludwigsburg auf einen Blick",
-      "date_start": "2026-12-19",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "689e236042e96f55",
-      "title": "Tauschaktion: Bargeld gegen Gutscheine",
-      "date_start": "2026-12-19",
-      "source": "demokratisches_zentrum"
-    },
-    {
-      "id": "424e359f069a919f",
-      "title": "Etikette und Intrigen",
-      "date_start": "2026-12-19",
-      "source": "schloss"
-    },
-    {
-      "id": "a1e62a85ac0864e8",
-      "title": "European Outdoor Film Tour 26/27 - EOFT",
-      "date_start": "2026-12-19",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "78bcdfdbad0caca8",
-      "title": "Die rote Zora",
-      "date_start": "2026-12-19",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "4f60b36ed70984da",
-      "title": "Geschichtsführung: Ludwigsburg zur Weihnachtszeit",
-      "date_start": "2026-12-19",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "557bad33dd004968",
-      "title": "WEIHNACHTEN MIT MOZART – GAECHINGER CANTOREY",
-      "date_start": "2026-12-19",
-      "source": "forum_schlosspark"
-    },
-    {
-      "id": "d0f91dc233070913",
-      "title": "Schaurig schön",
-      "date_start": "2026-12-19",
-      "source": "schloss"
-    },
-    {
-      "id": "6a10588acd2c5bad",
-      "title": "Weihnachtskonzert",
-      "date_start": "2026-12-19",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "ff27e1da5e3a87ff",
-      "title": "3D Krimidinner - La Petite Détective",
-      "date_start": "2026-12-19",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "3588267358445c0b",
-      "title": "European Outdoor Film Tour 26/27 - EOFT",
-      "date_start": "2026-12-19",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "e3e1370fc14a2817",
-      "title": "Worship Symphony",
-      "date_start": "2026-12-19",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "86167d798da8ad3a",
-      "title": "Biyon Kattilathu",
-      "date_start": "2026-12-19",
-      "source": "ludwigsburg_stadt"
-    },
     {
       "id": "6e1c2187786ed91f",
       "title": "Dinner for One - Express",
@@ -246,28 +26,156 @@
       "source": "karlskaserne_veranstaltungen"
     },
     {
-      "id": "4cb66bbadbf049cc",
-      "title": "Faschingsferienworkshop: Hip-Hop Streetdance für Kinder ab 10 Jahren in Bietigheim-Bissingen",
+      "id": "ecfe11cfad6e2610",
+      "title": "Osterferienworkshop: Kreativ in der Linoldruckwerkstatt für Jugendliche von 10-14 Jahren in Ludwigsburg",
+      "date_start": "2027-03-30",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "4c259732c1d42f73",
+      "title": "Osterferienworkshop: Dampflokomotive für Kinder ab 6 Jahren in Bietigheim-Bissingen",
+      "date_start": "2027-03-30",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "8088b419b5193235",
+      "title": "Naturführung: Der Lieblingswald Favoritepark",
+      "date_start": "2027-01-06",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "609b60073251f5ef",
+      "title": "Chinesischer Nationalcircus",
+      "date_start": "2027-01-07",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "09f14efe48dda0de",
+      "title": "Nappydancers© Tanzen für die Kleinsten",
+      "date_start": "2027-01-09",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "aff764f0f1d41e4a",
+      "title": "Bilderbuchsamstag in der Stadtbibliothek",
+      "date_start": "2027-01-09",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "48041aec51e0cf53",
+      "title": "Geschichtsführung: Ludwigsburg auf einen Blick",
+      "date_start": "2027-01-09",
+      "source": "ludwigsburg_stadt"
+    }
+  ],
+  "removed": [
+    {
+      "id": "bd347dcc60e761d0",
+      "title": "Studierende der AbK Stuttgart",
+      "date_start": "2026-12-12",
+      "source": "kunstverein_ausstellungen"
+    },
+    {
+      "id": "9df92cde783f0657",
+      "title": "Adventssauna",
+      "date_start": "2026-12-20",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "eed6bc16185af3b4",
+      "title": "Technik in der Unterwelt",
+      "date_start": "2026-12-20",
+      "source": "schloss"
+    },
+    {
+      "id": "47170efbb9200e79",
+      "title": "Kinderkino: Mission Mäusejagd - Chaos unterm Weihnachtsbaum",
+      "date_start": "2026-12-20",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "873519c2ec98a0da",
+      "title": "Freifrau von Schwarzenfels",
+      "date_start": "2026-12-20",
+      "source": "schloss"
+    },
+    {
+      "id": "fd15884044bdfc09",
+      "title": "Zusammen wohnen – Gemeinschaft leben: Offenes Treffen",
+      "date_start": "2026-12-20",
+      "source": "demokratisches_zentrum"
+    },
+    {
+      "id": "0c1eb95416e95798",
+      "title": "Etikette und Intrigen",
+      "date_start": "2026-12-20",
+      "source": "schloss"
+    },
+    {
+      "id": "fd6b45fe4f1e04f8",
+      "title": "Die rote Zora",
+      "date_start": "2026-12-20",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "8d13fc9eb170771b",
+      "title": "KLEOPATRAS TOD – DEUTSCHE RADIO PHILHARMONIE",
+      "date_start": "2026-12-20",
+      "source": "forum_schlosspark"
+    },
+    {
+      "id": "f20e5ce77eb78d3c",
+      "title": "Mitsingkonzert - Weihnachtslieder",
+      "date_start": "2026-12-20",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "fd66a494e2f804cd",
+      "title": "Geschichtsführung: Ludwigsburg zur Weihnachtszeit",
+      "date_start": "2026-12-20",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "551bd9cdbcb700f1",
+      "title": "3D Krimidinner - La Petite Détective",
+      "date_start": "2026-12-20",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "3dd01c59d2931884",
+      "title": "Adventsmarkt in Weststadt (Ludwigsburg)",
+      "date_start": "2026-12-20",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "c731440e049d325d",
+      "title": "ABBA Dinner",
+      "date_start": "2026-12-20",
+      "source": "ludwigsburg_stadt"
+    },
+    {
+      "id": "4d9d409c9a568fa8",
+      "title": "20.12.2026 - 18:30 Uhr Finissage in Whitespace und Salon Studierende der AbK Stuttgart – DYSTOPIA AS UTOPIA Der Eintritt ist frei.",
+      "date_start": "2026-12-20",
+      "source": "kunstverein_veranstaltungen"
+    },
+    {
+      "id": "52dc8f2456211dd5",
+      "title": "Faschingsferienworkshop: Ein verwunschener Feuerdrache für Kinder ab 6 Jahren in Bietigheim-Bissingen",
       "date_start": "2027-02-08",
       "source": "karlskaserne_veranstaltungen"
     },
     {
-      "id": "ca7cf6b08a23d4db",
-      "title": "Pfingstferienworkshop: Geheimnisvolle Zauberwelt ab 6 Jahren in Ludwigsburg",
-      "date_start": "2027-05-18",
+      "id": "235cdf88bb58087d",
+      "title": "Osterferienworkshop: Kreativ in der Linoldruckwerkstatt für Jugendliche von 10-14 Jahren in Ludwigsburg",
+      "date_start": "2027-03-30",
       "source": "labyrinth"
     },
     {
-      "id": "b9201331b5f7fcf4",
-      "title": "Pfingstferienworkshop: Luftakrobatik-Ferienwerkstatt für Fortgeschrittene von 9-16 Jahren in Ludwigsburg",
-      "date_start": "2027-05-18",
-      "source": "labyrinth"
-    },
-    {
-      "id": "4e3abbe09f7fb016",
-      "title": "Pfingstferienworkshop: Abenteuer Manege! für Kinder von 9-12 Jahren in Ludwigsburg",
-      "date_start": "2027-05-18",
-      "source": "labyrinth"
+      "id": "e005e8d4d106589d",
+      "title": "Workshop: Gummirose, Kleisterkaktus Plastisches für Kinder ab 7 Jahren in Bietigheim-Bissingen",
+      "date_start": "2027-04-24",
+      "source": "karlskaserne_veranstaltungen"
     }
   ]
 }

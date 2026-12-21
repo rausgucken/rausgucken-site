@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T02:17:31.007032+01:00",
+  "generated_at": "2026-12-21T02:14:04.659420+01:00",
   "city": "schwieberdingen",
   "sources": [
     "schwieberdingen_gemeinde"
   ],
-  "previous_run": "2026-12-19T02:15:17.474296+01:00",
+  "previous_run": "2026-12-20T02:17:31.700935+01:00",
   "count_added": 1,
-  "count_removed": 0,
+  "count_removed": 1,
   "added": [
     {
       "id": "9e820ec72fb28cd4",
@@ -15,5 +15,12 @@
       "source": "schwieberdingen_gemeinde"
     }
   ],
-  "removed": []
+  "removed": [
+    {
+      "id": "01f0944ab29075b0",
+      "title": "Kurrende",
+      "date_start": "2026-12-20",
+      "source": "schwieberdingen_gemeinde"
+    }
+  ]
 }

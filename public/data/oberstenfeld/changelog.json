@@ -1,19 +1,13 @@
 {
-  "generated_at": "2026-12-20T02:17:45.930803+01:00",
+  "generated_at": "2026-12-21T02:14:19.509050+01:00",
   "city": "oberstenfeld",
   "sources": [
     "oberstenfeld_veranstaltungen"
   ],
-  "previous_run": "2026-12-19T02:15:34.111225+01:00",
-  "count_added": 7,
-  "count_removed": 0,
+  "previous_run": "2026-12-20T02:17:46.642691+01:00",
+  "count_added": 3,
+  "count_removed": 3,
   "added": [
-    {
-      "id": "2230a64b10c416cb",
-      "title": "Singen unter dem Baum",
-      "date_start": "2025-12-21",
-      "source": "oberstenfeld_veranstaltungen"
-    },
     {
       "id": "efaac15d629e3374",
       "title": "DRK - Blutspenden in Gronau",
@@ -27,29 +21,30 @@
       "source": "oberstenfeld_veranstaltungen"
     },
     {
-      "id": "04c8a87236ea2e6b",
-      "title": "Christbaummarkt Prevorst",
-      "date_start": "2026-12-06",
-      "source": "oberstenfeld_veranstaltungen"
-    },
-    {
       "id": "e44b1598d04d8c60",
       "title": "Das GroMusle ist geöffnet",
       "date_start": "2026-12-06",
       "source": "oberstenfeld_veranstaltungen"
-    },
-    {
-      "id": "0d77af36664898f7",
-      "title": "Christbaummarkt Prevorst",
-      "date_start": "2026-12-12",
-      "source": "oberstenfeld_veranstaltungen"
-    },
-    {
-      "id": "358b64f405ae08aa",
-      "title": "Christbaummarkt Prevorst",
-      "date_start": "2026-12-13",
-      "source": "oberstenfeld_veranstaltungen"
     }
   ],
-  "removed": []
+  "removed": [
+    {
+      "id": "ca58f0d7c7038067",
+      "title": "Christbaummarkt Prevorst",
+      "date_start": "2026-12-20",
+      "source": "oberstenfeld_veranstaltungen"
+    },
+    {
+      "id": "5a37bfde9dafdb32",
+      "title": "Krippenspiel der KIKI",
+      "date_start": "2026-12-20",
+      "source": "oberstenfeld_veranstaltungen"
+    },
+    {
+      "id": "c7b8ddf06821a51b",
+      "title": "Singen unter dem Baum",
+      "date_start": "2026-12-20",
+      "source": "oberstenfeld_veranstaltungen"
+    }
+  ]
 }
