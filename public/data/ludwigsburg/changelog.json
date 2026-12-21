@@ -1,181 +1,85 @@
 {
-  "generated_at": "2026-12-21T02:16:43.758589+01:00",
+  "generated_at": "2026-12-21T05:12:36.676241+01:00",
   "city": "ludwigsburg",
   "sources": [
-    "demokratisches_zentrum",
     "forum_schlosspark",
-    "stabi",
-    "karlskaserne_veranstaltungen",
-    "museum",
-    "labyrinth",
     "schloss",
-    "musikhalle_lb",
+    "demokratisches_zentrum",
     "ludwigsburg_stadt",
+    "musikhalle_lb",
+    "stabi",
+    "museum",
+    "garnisonmuseum",
+    "labyrinth",
     "karlskaserne_ausstellungen",
     "blueba",
-    "garnisonmuseum"
+    "karlskaserne_veranstaltungen"
   ],
-  "previous_run": "2026-12-20T02:20:04.900328+01:00",
-  "count_added": 8,
-  "count_removed": 18,
+  "previous_run": "2026-12-21T02:16:44.473262+01:00",
+  "count_added": 5,
+  "count_removed": 5,
   "added": [
     {
-      "id": "6e1c2187786ed91f",
-      "title": "Dinner for One - Express",
-      "date_start": "2026-12-31",
+      "id": "b740ec7b121c99cd",
+      "title": "Osterferienworkshop: Contemporary Dance für Kinder und Jugendliche von 10-14 Jahren in Ludwigsburg",
+      "date_start": "2027-03-24",
       "source": "karlskaserne_veranstaltungen"
     },
     {
-      "id": "ecfe11cfad6e2610",
-      "title": "Osterferienworkshop: Kreativ in der Linoldruckwerkstatt für Jugendliche von 10-14 Jahren in Ludwigsburg",
-      "date_start": "2027-03-30",
+      "id": "d90db2eaa223704c",
+      "title": "Pfingstferienworkshop: Abenteuer Manege! für Kinder von 9-12 Jahren in Ludwigsburg",
+      "date_start": "2027-05-18",
       "source": "karlskaserne_veranstaltungen"
     },
     {
-      "id": "4c259732c1d42f73",
-      "title": "Osterferienworkshop: Dampflokomotive für Kinder ab 6 Jahren in Bietigheim-Bissingen",
-      "date_start": "2027-03-30",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "8088b419b5193235",
-      "title": "Naturführung: Der Lieblingswald Favoritepark",
-      "date_start": "2027-01-06",
+      "id": "79c1b17c1b27e787",
+      "title": "Candlelight: Taylor Swift",
+      "date_start": "2027-01-08",
       "source": "ludwigsburg_stadt"
     },
     {
-      "id": "609b60073251f5ef",
-      "title": "Chinesischer Nationalcircus",
-      "date_start": "2027-01-07",
+      "id": "a279be2d81624f90",
+      "title": "Candlelight: Rock Klassiker",
+      "date_start": "2027-01-08",
       "source": "ludwigsburg_stadt"
     },
     {
-      "id": "09f14efe48dda0de",
-      "title": "Nappydancers© Tanzen für die Kleinsten",
-      "date_start": "2027-01-09",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "aff764f0f1d41e4a",
-      "title": "Bilderbuchsamstag in der Stadtbibliothek",
-      "date_start": "2027-01-09",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "48041aec51e0cf53",
-      "title": "Geschichtsführung: Ludwigsburg auf einen Blick",
+      "id": "24d485f30914c9bb",
+      "title": "Candlelight: Tribut an Metallica",
       "date_start": "2027-01-09",
       "source": "ludwigsburg_stadt"
     }
   ],
   "removed": [
     {
-      "id": "bd347dcc60e761d0",
-      "title": "Studierende der AbK Stuttgart",
-      "date_start": "2026-12-12",
-      "source": "kunstverein_ausstellungen"
+      "id": "f3c664fcd7b87af6",
+      "title": "Candlelight: Taylor Swift",
+      "date_start": "2027-01-08",
+      "source": "musikhalle_lb"
     },
     {
-      "id": "9df92cde783f0657",
-      "title": "Adventssauna",
-      "date_start": "2026-12-20",
-      "source": "ludwigsburg_stadt"
+      "id": "90a39dcd489bf354",
+      "title": "Candlelight: Rock Klassiker",
+      "date_start": "2027-01-08",
+      "source": "musikhalle_lb"
     },
     {
-      "id": "eed6bc16185af3b4",
-      "title": "Technik in der Unterwelt",
-      "date_start": "2026-12-20",
-      "source": "schloss"
+      "id": "2764304dfbe2c6f3",
+      "title": "Candlelight: Tribut an Metallica",
+      "date_start": "2027-01-09",
+      "source": "musikhalle_lb"
     },
     {
-      "id": "47170efbb9200e79",
-      "title": "Kinderkino: Mission Mäusejagd - Chaos unterm Weihnachtsbaum",
-      "date_start": "2026-12-20",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "873519c2ec98a0da",
-      "title": "Freifrau von Schwarzenfels",
-      "date_start": "2026-12-20",
-      "source": "schloss"
-    },
-    {
-      "id": "fd15884044bdfc09",
-      "title": "Zusammen wohnen – Gemeinschaft leben: Offenes Treffen",
-      "date_start": "2026-12-20",
-      "source": "demokratisches_zentrum"
-    },
-    {
-      "id": "0c1eb95416e95798",
-      "title": "Etikette und Intrigen",
-      "date_start": "2026-12-20",
-      "source": "schloss"
-    },
-    {
-      "id": "fd6b45fe4f1e04f8",
-      "title": "Die rote Zora",
-      "date_start": "2026-12-20",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "8d13fc9eb170771b",
-      "title": "KLEOPATRAS TOD – DEUTSCHE RADIO PHILHARMONIE",
-      "date_start": "2026-12-20",
-      "source": "forum_schlosspark"
-    },
-    {
-      "id": "f20e5ce77eb78d3c",
-      "title": "Mitsingkonzert - Weihnachtslieder",
-      "date_start": "2026-12-20",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "fd66a494e2f804cd",
-      "title": "Geschichtsführung: Ludwigsburg zur Weihnachtszeit",
-      "date_start": "2026-12-20",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "551bd9cdbcb700f1",
-      "title": "3D Krimidinner - La Petite Détective",
-      "date_start": "2026-12-20",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "3dd01c59d2931884",
-      "title": "Adventsmarkt in Weststadt (Ludwigsburg)",
-      "date_start": "2026-12-20",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "c731440e049d325d",
-      "title": "ABBA Dinner",
-      "date_start": "2026-12-20",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "4d9d409c9a568fa8",
-      "title": "20.12.2026 - 18:30 Uhr Finissage in Whitespace und Salon Studierende der AbK Stuttgart – DYSTOPIA AS UTOPIA Der Eintritt ist frei.",
-      "date_start": "2026-12-20",
-      "source": "kunstverein_veranstaltungen"
-    },
-    {
-      "id": "52dc8f2456211dd5",
-      "title": "Faschingsferienworkshop: Ein verwunschener Feuerdrache für Kinder ab 6 Jahren in Bietigheim-Bissingen",
-      "date_start": "2027-02-08",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "235cdf88bb58087d",
-      "title": "Osterferienworkshop: Kreativ in der Linoldruckwerkstatt für Jugendliche von 10-14 Jahren in Ludwigsburg",
-      "date_start": "2027-03-30",
+      "id": "f3cfba5e68e67486",
+      "title": "Osterferienworkshop: Contemporary Dance für Kinder und Jugendliche von 10-14 Jahren in Ludwigsburg",
+      "date_start": "2027-03-24",
       "source": "labyrinth"
     },
     {
-      "id": "e005e8d4d106589d",
-      "title": "Workshop: Gummirose, Kleisterkaktus Plastisches für Kinder ab 7 Jahren in Bietigheim-Bissingen",
-      "date_start": "2027-04-24",
-      "source": "karlskaserne_veranstaltungen"
+      "id": "50c21533490faace",
+      "title": "Pfingstferienworkshop: Abenteuer Manege! für Kinder von 9-12 Jahren in Ludwigsburg",
+      "date_start": "2027-05-18",
+      "source": "labyrinth"
     }
   ]
 }
