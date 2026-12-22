@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-22T02:16:00.820470+01:00",
+  "scraped_at": "2026-12-22T05:08:21.743478+01:00",
   "city": "ludwigsburg",
   "event_count": 577,
   "flagged_count": 0,
@@ -33,7 +33,7 @@
     "labyrinth": 42
   },
   "sources_failed": [],
-  "data_hash": "fe0b83feb72fde34",
+  "data_hash": "31a30d8abdb1f726",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
   "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 22.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
@@ -66,15 +66,15 @@
     "labyrinth": 42
   },
   "count_drift_warnings": {
-    "schloss": "Count drift: 24 vs historical avg 438"
+    "schloss": "Count drift: 24 vs historical avg 333"
   },
   "quality_report": {
     "regression_pass_rate": 1.0,
     "flagged_rate_current": 0.0,
-    "flagged_rate_4week_avg": 0.001,
+    "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 18.6,
-    "runtime_delta_vs_baseline": -0.483,
+    "runtime_minutes": 8.4,
+    "runtime_delta_vs_baseline": -0.767,
     "source_health": {
       "ludwigsburg_stadt": 1.0,
       "museum": 1.0,
@@ -90,10 +90,10 @@
       "labyrinth": 1.0
     },
     "count_drift_warnings": {
-      "schloss": "Count drift: 24 vs historical avg 438"
+      "schloss": "Count drift: 24 vs historical avg 333"
     },
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-22T02:19:15.158838+01:00"
+    "generated_at": "2026-12-22T05:08:59.541537+01:00"
   }
 }
