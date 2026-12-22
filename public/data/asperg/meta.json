@@ -1,45 +1,50 @@
 {
-  "scraped_at": "2026-12-21T02:12:35.266043+01:00",
+  "scraped_at": "2026-12-22T02:13:32.338443+01:00",
   "city": "asperg",
-  "event_count": 278,
+  "event_count": 282,
   "flagged_count": 0,
   "expired_count": 12,
   "sources_scraped": [
     "asperg_veranstaltungen",
-    "glasperlenspiel"
+    "glasperlenspiel",
+    "schwaben_buehne"
   ],
   "source_counts": {
     "asperg_veranstaltungen": 207,
-    "glasperlenspiel": 71
+    "glasperlenspiel": 71,
+    "schwaben_buehne": 4
   },
   "sources_failed": [],
-  "data_hash": "477852e33a37b57e",
+  "data_hash": "796b6924ef8180f0",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 21.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 22.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "asperg_veranstaltungen": 1.0,
-    "glasperlenspiel": 0.93
+    "glasperlenspiel": 0.93,
+    "schwaben_buehne": 0.98
   },
   "source_event_counts": {
     "asperg_veranstaltungen": 207,
-    "glasperlenspiel": 71
+    "glasperlenspiel": 71,
+    "schwaben_buehne": 4
   },
   "count_drift_warnings": {},
   "quality_report": {
     "regression_pass_rate": 1.0,
-    "flagged_rate_current": 0.011,
+    "flagged_rate_current": 0.014,
     "flagged_rate_4week_avg": 0.01,
-    "trend": "stable",
-    "runtime_minutes": 12.6,
-    "runtime_delta_vs_baseline": -0.65,
+    "trend": "rising",
+    "runtime_minutes": 18.6,
+    "runtime_delta_vs_baseline": -0.483,
     "source_health": {
       "asperg_veranstaltungen": 1.0,
-      "glasperlenspiel": 0.93
+      "glasperlenspiel": 0.93,
+      "schwaben_buehne": 0.98
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-21T05:13:00.807453+01:00"
+    "generated_at": "2026-12-22T02:19:00.429441+01:00"
   }
 }

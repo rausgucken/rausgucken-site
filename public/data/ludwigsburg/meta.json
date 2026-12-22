@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-21T05:12:37.409581+01:00",
+  "scraped_at": "2026-12-22T02:16:00.820470+01:00",
   "city": "ludwigsburg",
-  "event_count": 973,
+  "event_count": 577,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
@@ -19,13 +19,13 @@
     "stabi"
   ],
   "source_counts": {
-    "ludwigsburg_stadt": 44,
+    "ludwigsburg_stadt": 43,
     "museum": 50,
     "demokratisches_zentrum": 10,
     "blueba": 10,
-    "stabi": 185,
+    "stabi": 199,
     "forum_schlosspark": 34,
-    "schloss": 433,
+    "schloss": 24,
     "karlskaserne_veranstaltungen": 114,
     "musikhalle_lb": 44,
     "garnisonmuseum": 6,
@@ -33,9 +33,9 @@
     "labyrinth": 42
   },
   "sources_failed": [],
-  "data_hash": "254a1654202b4515",
+  "data_hash": "fe0b83feb72fde34",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 21.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 22.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "ludwigsburg_stadt": 1.0,
@@ -44,7 +44,7 @@
     "blueba": 1.0,
     "stabi": 1.0,
     "forum_schlosspark": 1.0,
-    "schloss": 1.0,
+    "schloss": 0.97,
     "karlskaserne_veranstaltungen": 1.0,
     "musikhalle_lb": 1.0,
     "garnisonmuseum": 1.0,
@@ -52,27 +52,29 @@
     "labyrinth": 1.0
   },
   "source_event_counts": {
-    "ludwigsburg_stadt": 44,
+    "ludwigsburg_stadt": 43,
     "museum": 50,
     "demokratisches_zentrum": 10,
     "blueba": 10,
-    "stabi": 185,
+    "stabi": 199,
     "forum_schlosspark": 34,
-    "schloss": 433,
+    "schloss": 24,
     "karlskaserne_veranstaltungen": 114,
     "musikhalle_lb": 44,
     "garnisonmuseum": 6,
     "karlskaserne_ausstellungen": 1,
     "labyrinth": 42
   },
-  "count_drift_warnings": {},
+  "count_drift_warnings": {
+    "schloss": "Count drift: 24 vs historical avg 438"
+  },
   "quality_report": {
     "regression_pass_rate": 1.0,
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.001,
     "trend": "stable",
-    "runtime_minutes": 12.6,
-    "runtime_delta_vs_baseline": -0.65,
+    "runtime_minutes": 18.6,
+    "runtime_delta_vs_baseline": -0.483,
     "source_health": {
       "ludwigsburg_stadt": 1.0,
       "museum": 1.0,
@@ -80,16 +82,18 @@
       "blueba": 1.0,
       "stabi": 1.0,
       "forum_schlosspark": 1.0,
-      "schloss": 1.0,
+      "schloss": 0.97,
       "karlskaserne_veranstaltungen": 1.0,
       "musikhalle_lb": 1.0,
       "garnisonmuseum": 1.0,
       "karlskaserne_ausstellungen": 0.8,
       "labyrinth": 1.0
     },
-    "count_drift_warnings": {},
+    "count_drift_warnings": {
+      "schloss": "Count drift: 24 vs historical avg 438"
+    },
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-21T05:13:15.528655+01:00"
+    "generated_at": "2026-12-22T02:19:15.158838+01:00"
   }
 }

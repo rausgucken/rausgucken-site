@@ -1,25 +1,25 @@
 {
-  "scraped_at": "2026-12-21T02:15:40.601416+01:00",
+  "scraped_at": "2026-12-22T02:17:54.389024+01:00",
   "city": "korntal-muenchingen",
-  "event_count": 70,
+  "event_count": 77,
   "flagged_count": 0,
   "expired_count": 1,
   "sources_scraped": [
     "korntal_muenchingen"
   ],
   "source_counts": {
-    "korntal_muenchingen": 70
+    "korntal_muenchingen": 77
   },
   "sources_failed": [],
-  "data_hash": "53484ca810df243b",
+  "data_hash": "c1ab73ffa71dafe8",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 21.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 22.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "korntal_muenchingen": 0.95
   },
   "source_event_counts": {
-    "korntal_muenchingen": 70
+    "korntal_muenchingen": 77
   },
   "count_drift_warnings": {},
   "quality_report": {
@@ -27,14 +27,14 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 12.6,
-    "runtime_delta_vs_baseline": -0.65,
+    "runtime_minutes": 18.6,
+    "runtime_delta_vs_baseline": -0.483,
     "source_health": {
       "korntal_muenchingen": 0.95
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-21T05:13:13.414268+01:00"
+    "generated_at": "2026-12-22T02:19:13.050909+01:00"
   }
 }
