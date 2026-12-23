@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-22T02:18:31.575240+01:00",
+  "scraped_at": "2026-12-23T02:19:10.540747+01:00",
   "city": "stuttgart",
-  "event_count": 1741,
+  "event_count": 1763,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
@@ -12,16 +12,16 @@
     "werkstatthaus"
   ],
   "source_counts": {
-    "stuttgart_master_feed_index": 1309,
+    "stuttgart_master_feed_index": 1331,
     "stadtbibliothek_stuttgart": 359,
     "schwarzer_keiler": 19,
     "linkes_zentrum_lilo_hermann": 10,
     "werkstatthaus": 44
   },
   "sources_failed": [],
-  "data_hash": "da148bfb7029eb88",
+  "data_hash": "12bbadc0c6bf89ba",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 22.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 23.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "stuttgart_master_feed_index": 0.99,
@@ -31,7 +31,7 @@
     "werkstatthaus": 0.91
   },
   "source_event_counts": {
-    "stuttgart_master_feed_index": 1309,
+    "stuttgart_master_feed_index": 1331,
     "stadtbibliothek_stuttgart": 359,
     "schwarzer_keiler": 19,
     "linkes_zentrum_lilo_hermann": 10,
@@ -39,12 +39,12 @@
   },
   "count_drift_warnings": {},
   "quality_report": {
-    "regression_pass_rate": 1.0,
+    "regression_pass_rate": 0.0,
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 8.4,
-    "runtime_delta_vs_baseline": -0.767,
+    "runtime_minutes": 19.3,
+    "runtime_delta_vs_baseline": -0.464,
     "source_health": {
       "stuttgart_master_feed_index": 0.99,
       "stadtbibliothek_stuttgart": 1.0,
@@ -54,7 +54,7 @@
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
-    "status": "warning",
-    "generated_at": "2026-12-22T05:09:09.323519+01:00"
+    "status": "critical",
+    "generated_at": "2026-12-23T02:20:05.524209+01:00"
   }
 }

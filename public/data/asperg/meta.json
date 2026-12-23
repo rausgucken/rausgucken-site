@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-22T02:13:32.338443+01:00",
+  "scraped_at": "2026-12-23T02:14:07.170328+01:00",
   "city": "asperg",
   "event_count": 282,
   "flagged_count": 0,
@@ -15,9 +15,9 @@
     "schwaben_buehne": 4
   },
   "sources_failed": [],
-  "data_hash": "796b6924ef8180f0",
+  "data_hash": "95ac565c85bfe61a",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 22.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 23.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "asperg_veranstaltungen": 1.0,
@@ -31,12 +31,12 @@
   },
   "count_drift_warnings": {},
   "quality_report": {
-    "regression_pass_rate": 1.0,
+    "regression_pass_rate": 0.0,
     "flagged_rate_current": 0.014,
     "flagged_rate_4week_avg": 0.011,
     "trend": "rising",
-    "runtime_minutes": 8.4,
-    "runtime_delta_vs_baseline": -0.767,
+    "runtime_minutes": 19.3,
+    "runtime_delta_vs_baseline": -0.464,
     "source_health": {
       "asperg_veranstaltungen": 1.0,
       "glasperlenspiel": 0.93,
@@ -44,7 +44,7 @@
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
-    "status": "warning",
-    "generated_at": "2026-12-22T05:08:44.794630+01:00"
+    "status": "critical",
+    "generated_at": "2026-12-23T02:19:40.988870+01:00"
   }
 }
