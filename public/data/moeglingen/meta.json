@@ -1,25 +1,25 @@
 {
-  "scraped_at": "2026-12-23T02:14:17.111908+01:00",
+  "scraped_at": "2026-12-24T02:12:37.824332+01:00",
   "city": "moeglingen",
-  "event_count": 4,
+  "event_count": 18,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
     "moeglingen"
   ],
   "source_counts": {
-    "moeglingen": 4
+    "moeglingen": 18
   },
   "sources_failed": [],
-  "data_hash": "42a342e2b0dd9a36",
+  "data_hash": "1cfaa6c43c647ffd",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 23.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 24.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
-    "moeglingen": 0.91
+    "moeglingen": 0.99
   },
   "source_event_counts": {
-    "moeglingen": 4
+    "moeglingen": 18
   },
   "count_drift_warnings": {},
   "quality_report": {
@@ -27,14 +27,14 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 8.1,
-    "runtime_delta_vs_baseline": -0.775,
+    "runtime_minutes": 16.7,
+    "runtime_delta_vs_baseline": -0.536,
     "source_health": {
-      "moeglingen": 0.91
+      "moeglingen": 0.99
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-23T05:08:43.956052+01:00"
+    "generated_at": "2026-12-24T02:17:22.548074+01:00"
   }
 }

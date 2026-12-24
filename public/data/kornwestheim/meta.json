@@ -1,25 +1,25 @@
 {
-  "scraped_at": "2026-12-23T02:15:51.127818+01:00",
+  "scraped_at": "2026-12-24T02:13:54.731238+01:00",
   "city": "kornwestheim",
-  "event_count": 199,
+  "event_count": 200,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
     "kornwestheim"
   ],
   "source_counts": {
-    "kornwestheim": 199
+    "kornwestheim": 200
   },
   "sources_failed": [],
-  "data_hash": "ea1d6692a494bc5b",
+  "data_hash": "7e0e67b302285196",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 23.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 24.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "kornwestheim": 1.0
   },
   "source_event_counts": {
-    "kornwestheim": 199
+    "kornwestheim": 200
   },
   "count_drift_warnings": {},
   "quality_report": {
@@ -27,14 +27,14 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 8.1,
-    "runtime_delta_vs_baseline": -0.775,
+    "runtime_minutes": 16.7,
+    "runtime_delta_vs_baseline": -0.536,
     "source_health": {
       "kornwestheim": 1.0
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-23T05:08:40.424325+01:00"
+    "generated_at": "2026-12-24T02:17:19.020623+01:00"
   }
 }

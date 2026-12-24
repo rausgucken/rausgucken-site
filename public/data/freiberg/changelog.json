@@ -1,12 +1,38 @@
 {
-  "generated_at": "2026-12-23T02:14:11.500544+01:00",
+  "generated_at": "2026-12-24T02:11:56.172560+01:00",
   "city": "freiberg",
   "sources": [
     "freiberg_veranstaltungen"
   ],
-  "previous_run": "2026-12-22T02:13:18.857349+01:00",
-  "count_added": 0,
-  "count_removed": 0,
-  "added": [],
-  "removed": []
+  "previous_run": "2026-12-23T02:14:12.200899+01:00",
+  "count_added": 2,
+  "count_removed": 2,
+  "added": [
+    {
+      "id": "7fc2bac49d3468bf",
+      "title": "Freiberger Wochenmarkt",
+      "date_start": "2027-07-24",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "845844d984e0f60b",
+      "title": "Textil-Reparaturwerkstatt Kittelflickerei",
+      "date_start": "2027-07-24",
+      "source": "freiberg_veranstaltungen"
+    }
+  ],
+  "removed": [
+    {
+      "id": "11095b21f9fa9522",
+      "title": "Freiberger Wochenmarkt",
+      "date_start": "2026-12-23",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "7bde1ae66fc82b23",
+      "title": "Heimat-Tour: Nils Wanderer",
+      "date_start": "2026-12-23",
+      "source": "freiberg_veranstaltungen"
+    }
+  ]
 }
