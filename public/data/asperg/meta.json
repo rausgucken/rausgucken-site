@@ -1,50 +1,50 @@
 {
-  "scraped_at": "2026-12-24T02:11:47.809024+01:00",
+  "scraped_at": "2026-12-25T02:12:28.583755+01:00",
   "city": "asperg",
-  "event_count": 282,
+  "event_count": 280,
   "flagged_count": 0,
-  "expired_count": 12,
+  "expired_count": 13,
   "sources_scraped": [
     "asperg_veranstaltungen",
     "glasperlenspiel",
     "schwaben_buehne"
   ],
   "source_counts": {
-    "asperg_veranstaltungen": 207,
-    "glasperlenspiel": 71,
+    "asperg_veranstaltungen": 206,
+    "glasperlenspiel": 70,
     "schwaben_buehne": 4
   },
   "sources_failed": [],
-  "data_hash": "c20913703792a177",
+  "data_hash": "001ab47a6aa9f86c",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 24.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 25.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "asperg_veranstaltungen": 1.0,
-    "glasperlenspiel": 0.93,
+    "glasperlenspiel": 0.92,
     "schwaben_buehne": 0.98
   },
   "source_event_counts": {
-    "asperg_veranstaltungen": 207,
-    "glasperlenspiel": 71,
+    "asperg_veranstaltungen": 206,
+    "glasperlenspiel": 70,
     "schwaben_buehne": 4
   },
   "count_drift_warnings": {},
   "quality_report": {
-    "regression_pass_rate": 1.0,
+    "regression_pass_rate": 0.0,
     "flagged_rate_current": 0.014,
     "flagged_rate_4week_avg": 0.013,
     "trend": "stable",
-    "runtime_minutes": 16.7,
-    "runtime_delta_vs_baseline": -0.536,
+    "runtime_minutes": 17.6,
+    "runtime_delta_vs_baseline": -0.511,
     "source_health": {
       "asperg_veranstaltungen": 1.0,
-      "glasperlenspiel": 0.93,
+      "glasperlenspiel": 0.92,
       "schwaben_buehne": 0.98
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
-    "status": "warning",
-    "generated_at": "2026-12-24T02:17:05.710097+01:00"
+    "status": "critical",
+    "generated_at": "2026-12-25T02:17:55.589764+01:00"
   }
 }

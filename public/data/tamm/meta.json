@@ -25,12 +25,12 @@
     "tamm": "Count drift: 1 vs historical avg 4"
   },
   "quality_report": {
-    "regression_pass_rate": 1.0,
+    "regression_pass_rate": 0.0,
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 16.7,
-    "runtime_delta_vs_baseline": -0.536,
+    "runtime_minutes": 17.6,
+    "runtime_delta_vs_baseline": -0.511,
     "source_health": {
       "tamm": 0.68
     },
@@ -38,7 +38,7 @@
       "tamm": "Count drift: 1 vs historical avg 4"
     },
     "quarantined_sources": [],
-    "status": "warning",
-    "generated_at": "2026-12-24T02:17:30.973913+01:00"
+    "status": "critical",
+    "generated_at": "2026-12-25T02:18:21.088571+01:00"
   }
 }

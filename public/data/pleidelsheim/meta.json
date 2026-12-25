@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-24T02:16:18.849470+01:00",
+  "scraped_at": "2026-12-25T02:15:47.166290+01:00",
   "city": "pleidelsheim",
   "event_count": 123,
   "flagged_count": 0,
@@ -11,9 +11,9 @@
     "pleidelsheim": 123
   },
   "sources_failed": [],
-  "data_hash": "6f8eb78f74ed4564",
+  "data_hash": "c7ea47073d7cdd75",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 24.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 25.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "pleidelsheim": 1.0
@@ -23,18 +23,18 @@
   },
   "count_drift_warnings": {},
   "quality_report": {
-    "regression_pass_rate": 1.0,
+    "regression_pass_rate": 0.0,
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 16.7,
-    "runtime_delta_vs_baseline": -0.536,
+    "runtime_minutes": 17.6,
+    "runtime_delta_vs_baseline": -0.511,
     "source_health": {
       "pleidelsheim": 1.0
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
-    "status": "warning",
-    "generated_at": "2026-12-24T02:17:26.028083+01:00"
+    "status": "critical",
+    "generated_at": "2026-12-25T02:18:16.104040+01:00"
   }
 }

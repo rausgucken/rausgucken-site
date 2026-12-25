@@ -1,40 +1,40 @@
 {
-  "scraped_at": "2026-12-24T02:14:09.595124+01:00",
+  "scraped_at": "2026-12-25T02:13:40.476902+01:00",
   "city": "marbach",
-  "event_count": 24,
+  "event_count": 21,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
     "marbach_stadt"
   ],
   "source_counts": {
-    "marbach_stadt": 24
+    "marbach_stadt": 21
   },
   "sources_failed": [],
-  "data_hash": "a554432632142556",
+  "data_hash": "d74c9a3e5b1ab76e",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 24.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 25.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "marbach_stadt": 1.0
   },
   "source_event_counts": {
-    "marbach_stadt": 24
+    "marbach_stadt": 21
   },
   "count_drift_warnings": {},
   "quality_report": {
-    "regression_pass_rate": 1.0,
+    "regression_pass_rate": 0.0,
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 16.7,
-    "runtime_delta_vs_baseline": -0.536,
+    "runtime_minutes": 17.6,
+    "runtime_delta_vs_baseline": -0.511,
     "source_health": {
       "marbach_stadt": 1.0
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
-    "status": "warning",
-    "generated_at": "2026-12-24T02:17:21.142242+01:00"
+    "status": "critical",
+    "generated_at": "2026-12-25T02:18:11.170752+01:00"
   }
 }

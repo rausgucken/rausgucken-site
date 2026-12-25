@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T02:14:18.868390+01:00",
+  "generated_at": "2026-12-25T02:13:49.820694+01:00",
   "city": "schwieberdingen",
   "sources": [
     "schwieberdingen_gemeinde"
   ],
-  "previous_run": "2026-12-23T02:16:50.471746+01:00",
+  "previous_run": "2026-12-24T02:14:19.563543+01:00",
   "count_added": 1,
-  "count_removed": 0,
+  "count_removed": 3,
   "added": [
     {
       "id": "9e820ec72fb28cd4",
@@ -15,5 +15,24 @@
       "source": "schwieberdingen_gemeinde"
     }
   ],
-  "removed": []
+  "removed": [
+    {
+      "id": "cadfff330143ef0b",
+      "title": "Gottesdienst für Groß und Klein mit Krippenspiel der Kinderkirche",
+      "date_start": "2026-12-24",
+      "source": "schwieberdingen_gemeinde"
+    },
+    {
+      "id": "0c9cb292c6976171",
+      "title": "Christvesper-Gottesdienst mit Prädikant Frank Jutz",
+      "date_start": "2026-12-24",
+      "source": "schwieberdingen_gemeinde"
+    },
+    {
+      "id": "a6791517a8479d0b",
+      "title": "Kerzen-Gottesdienst",
+      "date_start": "2026-12-24",
+      "source": "schwieberdingen_gemeinde"
+    }
+  ]
 }

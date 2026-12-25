@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-24T02:12:54.019553+01:00",
+  "generated_at": "2026-12-25T02:12:47.929851+01:00",
   "city": "sachsenheim",
   "sources": [
-    "sachsenheim_kultur",
-    "sachsenheim_museum"
+    "sachsenheim_museum",
+    "sachsenheim_kultur"
   ],
-  "previous_run": "2026-12-23T02:14:26.990806+01:00",
-  "count_added": 5,
-  "count_removed": 1,
+  "previous_run": "2026-12-24T02:12:54.718453+01:00",
+  "count_added": 4,
+  "count_removed": 3,
   "added": [
     {
       "id": "742bb91abff8c0bd",
@@ -32,18 +32,24 @@
       "title": "Öffentliche Führung in der Sonderausstellung „Sachsenheim unterm Hakenkreuz“",
       "date_start": "2026-11-29",
       "source": "sachsenheim_kultur"
-    },
-    {
-      "id": "2c0091d212237eb0",
-      "title": "Konzerte an Heiligabend in Großsachsenheim",
-      "date_start": "2026-12-24",
-      "source": "sachsenheim_kultur"
     }
   ],
   "removed": [
     {
-      "id": "a18987941d3811e5",
-      "title": "Konzerte an Heiligabend",
+      "id": "3eb6819d4f6504bb",
+      "title": "Weihnachtsgrillen",
+      "date_start": "2026-12-24",
+      "source": "sachsenheim_kultur"
+    },
+    {
+      "id": "52a5c53521f30dcc",
+      "title": "Konzerte an Heiligabend in Kleinsachsenheim",
+      "date_start": "2026-12-24",
+      "source": "sachsenheim_kultur"
+    },
+    {
+      "id": "2c0091d212237eb0",
+      "title": "Konzerte an Heiligabend in Großsachsenheim",
       "date_start": "2026-12-24",
       "source": "sachsenheim_kultur"
     }

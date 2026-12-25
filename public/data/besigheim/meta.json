@@ -1,40 +1,40 @@
 {
-  "scraped_at": "2026-12-24T02:13:23.734967+01:00",
+  "scraped_at": "2026-12-25T02:12:58.709504+01:00",
   "city": "besigheim",
-  "event_count": 41,
+  "event_count": 37,
   "flagged_count": 0,
-  "expired_count": 1,
+  "expired_count": 0,
   "sources_scraped": [
     "besigheim_stadt"
   ],
   "source_counts": {
-    "besigheim_stadt": 41
+    "besigheim_stadt": 37
   },
   "sources_failed": [],
-  "data_hash": "c1ea3d1474b2bef3",
+  "data_hash": "aee9d78355118e15",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 24.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 25.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "besigheim_stadt": 0.98
   },
   "source_event_counts": {
-    "besigheim_stadt": 41
+    "besigheim_stadt": 37
   },
   "count_drift_warnings": {},
   "quality_report": {
-    "regression_pass_rate": 1.0,
+    "regression_pass_rate": 0.0,
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 16.7,
-    "runtime_delta_vs_baseline": -0.536,
+    "runtime_minutes": 17.6,
+    "runtime_delta_vs_baseline": -0.511,
     "source_health": {
       "besigheim_stadt": 0.98
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
-    "status": "warning",
-    "generated_at": "2026-12-24T02:17:07.114086+01:00"
+    "status": "critical",
+    "generated_at": "2026-12-25T02:17:56.996464+01:00"
   }
 }

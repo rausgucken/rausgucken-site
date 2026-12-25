@@ -1,40 +1,40 @@
 {
-  "scraped_at": "2026-12-24T02:14:51.687508+01:00",
+  "scraped_at": "2026-12-25T02:14:10.662782+01:00",
   "city": "steinheim",
-  "event_count": 52,
+  "event_count": 51,
   "flagged_count": 0,
   "expired_count": 5,
   "sources_scraped": [
     "steinheim_stadt"
   ],
   "source_counts": {
-    "steinheim_stadt": 52
+    "steinheim_stadt": 51
   },
   "sources_failed": [],
-  "data_hash": "d9a826beab3cd832",
+  "data_hash": "e41787b842e4fe85",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 24.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 25.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "steinheim_stadt": 0.93
   },
   "source_event_counts": {
-    "steinheim_stadt": 52
+    "steinheim_stadt": 51
   },
   "count_drift_warnings": {},
   "quality_report": {
-    "regression_pass_rate": 1.0,
+    "regression_pass_rate": 0.0,
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 16.7,
-    "runtime_delta_vs_baseline": -0.536,
+    "runtime_minutes": 17.6,
+    "runtime_delta_vs_baseline": -0.511,
     "source_health": {
       "steinheim_stadt": 0.93
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
-    "status": "warning",
-    "generated_at": "2026-12-24T02:17:29.557138+01:00"
+    "status": "critical",
+    "generated_at": "2026-12-25T02:18:19.656505+01:00"
   }
 }
