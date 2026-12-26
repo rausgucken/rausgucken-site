@@ -1,79 +1,29 @@
 {
-  "generated_at": "2026-12-25T02:14:22.354583+01:00",
+  "generated_at": "2026-12-26T02:35:27.573268+01:00",
   "city": "ludwigsburg",
   "sources": [
-    "musikhalle_lb",
     "museum",
     "forum_schlosspark",
-    "karlskaserne_veranstaltungen",
-    "blueba",
-    "garnisonmuseum",
-    "ludwigsburg_stadt",
     "stabi",
+    "ludwigsburg_stadt",
     "demokratisches_zentrum",
+    "garnisonmuseum",
+    "schloss",
+    "blueba",
     "labyrinth",
+    "karlskaserne_veranstaltungen",
     "karlskaserne_ausstellungen",
-    "schloss"
+    "musikhalle_lb"
   ],
-  "previous_run": "2026-12-24T02:14:41.739421+01:00",
-  "count_added": 8,
-  "count_removed": 8,
+  "previous_run": "2026-12-25T02:14:23.070966+01:00",
+  "count_added": 14,
+  "count_removed": 19,
   "added": [
     {
-      "id": "b2cbf023997a5bfa",
-      "title": "Faschingsferienworkshop: Eine bunte Tier-Maskerade für Kinder von 6-10 Jahren in Ludwigsburg",
-      "date_start": "2027-02-08",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "618a922e5cacebb7",
-      "title": "Zwischen List und Lust",
-      "date_start": "2026-12-26",
-      "source": "schloss"
-    },
-    {
-      "id": "864f308631d99e2f",
-      "title": "Nachts im Schloss",
-      "date_start": "2027-10-08",
-      "source": "schloss"
-    },
-    {
-      "id": "756c01c098320b0c",
-      "title": "Vom Alltag einer herzoglichen Hofdame",
-      "date_start": "2027-10-09",
-      "source": "schloss"
-    },
-    {
-      "id": "c7bde7c88bce8422",
-      "title": "Mythos Mätresse",
-      "date_start": "2027-10-09",
-      "source": "schloss"
-    },
-    {
-      "id": "d165c1371cad69f6",
-      "title": "Schaurig schön",
-      "date_start": "2027-10-09",
-      "source": "schloss"
-    },
-    {
-      "id": "73e3f30502296903",
-      "title": "Etikette und Intrigen",
-      "date_start": "2027-10-10",
-      "source": "schloss"
-    },
-    {
-      "id": "9cd3eeda4659de02",
-      "title": "Portugiesischsprachige Spielgruppe / Grupo de Brincadeiras em Português",
-      "date_start": "2027-01-12",
-      "source": "ludwigsburg_stadt"
-    }
-  ],
-  "removed": [
-    {
-      "id": "5a1166dd27b8004d",
-      "title": "Waldweihnacht",
-      "date_start": "2026-12-24",
-      "source": "ludwigsburg_stadt"
+      "id": "9b2f7fdcac58738d",
+      "title": "Workshop: Zirkus- und Stelzenlaufwerkstatt für Kinder von 5-7 Jahren in Ludwigsburg",
+      "date_start": "2027-03-06",
+      "source": "labyrinth"
     },
     {
       "id": "cfd2f42f578d48c3",
@@ -82,39 +32,191 @@
       "source": "labyrinth"
     },
     {
-      "id": "cdd3e0f8ec3ff042",
-      "title": "Zwischen List und Lust",
-      "date_start": "2027-10-02",
+      "id": "529b894ad5b1fed0",
+      "title": "Workshop: Luftakrobatik-Werkstatt für Anfänger von 9-16 Jahren in Ludwigsburg",
+      "date_start": "2027-03-16",
+      "source": "labyrinth"
+    },
+    {
+      "id": "c0f57410e1a6de9f",
+      "title": "Workshop: Luftakrobatik-Werkstatt für Fortgeschrittene von 9-16 Jahren",
+      "date_start": "2027-03-16",
+      "source": "labyrinth"
+    },
+    {
+      "id": "7ab35b37f1b244c9",
+      "title": "Workshop: Raku in der Tonwerkstatt ab 18 Jahren Ludwigsburg",
+      "date_start": "2027-03-13",
+      "source": "labyrinth"
+    },
+    {
+      "id": "b95f0760c502e1bb",
+      "title": "Workshop: Raku in der Tonwerkstatt ab 18 Jahren Ludwigsburg",
+      "date_start": "2027-03-13",
+      "source": "labyrinth"
+    },
+    {
+      "id": "752f7ee2ce3279e7",
+      "title": "Workshop: Zeichnen macht Spaß ab 18 Jahren in Ludwigsburg",
+      "date_start": "2027-03-13",
+      "source": "labyrinth"
+    },
+    {
+      "id": "fea4cd7ac87ed8e8",
+      "title": "Workshop: Raku in der Tonwerkstatt ab 18 Jahren Ludwigsburg",
+      "date_start": "2027-03-14",
+      "source": "labyrinth"
+    },
+    {
+      "id": "a82447820117e1e9",
+      "title": "Die Diebin",
+      "date_start": "2026-12-26",
       "source": "schloss"
     },
     {
-      "id": "060051643fb98003",
-      "title": "Freifrau von Schwarzenfels",
-      "date_start": "2027-10-02",
+      "id": "de58f4082e238eb7",
+      "title": "Festliche Schlossweihnacht in der Schlosskirche Ludwigsburg",
+      "date_start": "2026-12-26",
       "source": "schloss"
     },
     {
-      "id": "97d0e4248e533510",
-      "title": "Zwischen List und Lust",
-      "date_start": "2027-10-02",
+      "id": "2b9367d789df59df",
+      "title": "Revolution im Kleiderschrank",
+      "date_start": "2027-10-10",
       "source": "schloss"
     },
     {
-      "id": "2bdfe9bf8a4fd32c",
-      "title": "Schaurig schön",
-      "date_start": "2027-10-02",
+      "id": "48df7615b9d9c496",
+      "title": "Die Diebin",
+      "date_start": "2027-10-10",
       "source": "schloss"
     },
     {
-      "id": "b391a2793d3df4aa",
-      "title": "Geisterjagd im Schloss",
-      "date_start": "2027-10-02",
+      "id": "d64a9148c9eba98f",
+      "title": "Nachts im Schloss",
+      "date_start": "2027-10-15",
       "source": "schloss"
     },
     {
-      "id": "e86fd3d6ef51d7cf",
-      "title": "Klassische Schlossführung „Herzogin“ in englischer Sprache",
-      "date_start": null,
+      "id": "4cb66bbadbf049cc",
+      "title": "Faschingsferienworkshop: Hip-Hop Streetdance für Kinder ab 10 Jahren in Bietigheim-Bissingen",
+      "date_start": "2027-02-08",
+      "source": "karlskaserne_veranstaltungen"
+    }
+  ],
+  "removed": [
+    {
+      "id": "32fc9d1e6f95d3c2",
+      "title": "Von weißer Wäsche und bunten Geschichten",
+      "date_start": "2026-12-25",
+      "source": "schloss"
+    },
+    {
+      "id": "c33a0ce87d913b46",
+      "title": "Kleidung, die verführt",
+      "date_start": "2026-12-25",
+      "source": "schloss"
+    },
+    {
+      "id": "b2cbf023997a5bfa",
+      "title": "Faschingsferienworkshop: Eine bunte Tier-Maskerade für Kinder von 6-10 Jahren in Ludwigsburg",
+      "date_start": "2027-02-08",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "2b8affccdc4adac0",
+      "title": "Alice im Wunderland",
+      "date_start": "2027-03-04",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "3bebb45d490ae46a",
+      "title": "Workshop: Zirkus- und Stelzenlaufwerkstatt für Kinder von 5-7 Jahren in Ludwigsburg",
+      "date_start": "2027-03-06",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "19c419cc881d956b",
+      "title": "Workshop: Raku in der Tonwerkstatt ab 18 Jahren Ludwigsburg",
+      "date_start": "2027-03-13",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "be50365222eedafd",
+      "title": "Workshop: Modelliere dein Tier! ab 5 Jahren in Bietigheim-Bissingen",
+      "date_start": "2027-03-13",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "69a6e01307b65d2b",
+      "title": "Workshop: Zeichnen macht Spaß ab 18 Jahren in Ludwigsburg",
+      "date_start": "2027-03-13",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "5cc5e6e2983e797c",
+      "title": "Workshop: Raku in der Tonwerkstatt ab 18 Jahren Ludwigsburg",
+      "date_start": "2027-03-13",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "004bb52c21079e01",
+      "title": "Workshop: Raku in der Tonwerkstatt ab 18 Jahren Ludwigsburg",
+      "date_start": "2027-03-14",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "6e0a39198dd477d3",
+      "title": "Alle seine Entlein",
+      "date_start": "2027-03-14",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "a206230887f1c216",
+      "title": "Alle seine Entlein",
+      "date_start": "2027-03-15",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "27ad689d05a9d5e1",
+      "title": "Alle seine Entlein",
+      "date_start": "2027-03-15",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "c34ea72ae84c24dc",
+      "title": "Workshop: Luftakrobatik-Werkstatt für Anfänger von 9-16 Jahren in Ludwigsburg",
+      "date_start": "2027-03-16",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "cab5e2fdb1599e2a",
+      "title": "Workshop: Luftakrobatik-Werkstatt für Fortgeschrittene von 9-16 Jahren",
+      "date_start": "2027-03-16",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "ebd5fddf5e06bd11",
+      "title": "Osterferienworkshop: Endlich Frühling! Malen und Gestalten für Kinder ab 6 Jahren in Bietigheim-Bissingen",
+      "date_start": "2027-03-24",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "777313ef5d999983",
+      "title": "Meine erste Schlossführung",
+      "date_start": "2027-10-03",
+      "source": "schloss"
+    },
+    {
+      "id": "1cc28cbb90c082c5",
+      "title": "Von weißer Wäsche und bunten Geschichten",
+      "date_start": "2027-10-03",
+      "source": "schloss"
+    },
+    {
+      "id": "41673e2d34b73acc",
+      "title": "Dem Herzog zu Diensten",
+      "date_start": "2027-10-03",
       "source": "schloss"
     }
   ]

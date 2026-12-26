@@ -1,44 +1,44 @@
 {
-  "scraped_at": "2026-12-25T02:15:22.189979+01:00",
+  "scraped_at": "2026-12-26T02:35:53.683577+01:00",
   "city": "hemmingen",
-  "event_count": 3,
+  "event_count": 2,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
     "hemmingen_gemeinde"
   ],
   "source_counts": {
-    "hemmingen_gemeinde": 3
+    "hemmingen_gemeinde": 2
   },
   "sources_failed": [],
-  "data_hash": "0398befbf11d2f75",
+  "data_hash": "d3a39f2dc722e7f9",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 25.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 26.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
-    "hemmingen_gemeinde": 0.72
+    "hemmingen_gemeinde": 0.68
   },
   "source_event_counts": {
-    "hemmingen_gemeinde": 3
+    "hemmingen_gemeinde": 2
   },
   "count_drift_warnings": {
-    "hemmingen_gemeinde": "Count drift: 3 vs historical avg 9"
+    "hemmingen_gemeinde": "Count drift: 2 vs historical avg 8"
   },
   "quality_report": {
     "regression_pass_rate": 0.0,
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 17.6,
-    "runtime_delta_vs_baseline": -0.511,
+    "runtime_minutes": 78.5,
+    "runtime_delta_vs_baseline": 1.181,
     "source_health": {
-      "hemmingen_gemeinde": 0.72
+      "hemmingen_gemeinde": 0.68
     },
     "count_drift_warnings": {
-      "hemmingen_gemeinde": "Count drift: 3 vs historical avg 9"
+      "hemmingen_gemeinde": "Count drift: 2 vs historical avg 8"
     },
     "quarantined_sources": [],
     "status": "critical",
-    "generated_at": "2026-12-25T02:18:05.505125+01:00"
+    "generated_at": "2026-12-26T03:30:41.535296+01:00"
   }
 }

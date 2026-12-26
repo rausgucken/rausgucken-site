@@ -1,892 +1,538 @@
 {
-  "generated_at": "2026-12-25T02:17:30.982953+01:00",
+  "generated_at": "2026-12-26T03:18:28.383441+01:00",
   "city": "stuttgart",
   "sources": [
+    "werkstatthaus",
     "stadtbibliothek_stuttgart",
     "stuttgart_master_feed_index",
     "linkes_zentrum_lilo_hermann",
-    "werkstatthaus",
     "schwarzer_keiler"
   ],
-  "previous_run": "2026-12-24T02:16:39.197775+01:00",
-  "count_added": 133,
-  "count_removed": 13,
+  "previous_run": "2026-12-25T02:17:31.722228+01:00",
+  "count_added": 69,
+  "count_removed": 18,
   "added": [
     {
-      "id": "cf0ccdba35ac9d4d",
-      "title": "Zombies – die Ursprünge",
-      "date_start": null,
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "a2f6dfe2690e3d41",
-      "title": "Was ist deine Superkraft?",
-      "date_start": null,
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "fd3b8148d1e107a9",
-      "title": "Neujahr in Japan",
-      "date_start": "2027-01-03",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "60faa51214a2719c",
-      "title": "Gemeinsam fantastisch!",
-      "date_start": "2027-01-10",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "c6e4aacf2eefb6fc",
-      "title": "Gemeinsam fantastisch!",
-      "date_start": "2027-01-31",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "540c1a864de15c2e",
-      "title": "Gemeinsam fantastisch!",
-      "date_start": "2027-02-28",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "b2058081cbdcb96a",
-      "title": "Ein Geschenk für den König Von Heinz Janisch und Silke Leffler",
-      "date_start": "2027-01-11",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "28e04cad7b1519ca",
-      "title": "Leseohren aufgeklappt: Eine Geschichte nur für dich!",
-      "date_start": null,
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "af082cd360640957",
-      "title": "Der Megatrend „Globale Urbanisierung“: Erdbeobachtung als Wegweiser für nachhaltige Städte",
-      "date_start": "2027-01-15",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "d0e9a6970e3eeda4",
-      "title": "Die lange Zombie-Nacht beim 40. Stuttgarter Filmwinter",
-      "date_start": "2027-01-16",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "23aaac5ddff62b51",
-      "title": "Schwanengesänge",
-      "date_start": "2027-01-17",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "444a34b22baef2cd",
-      "title": "Superkräfte zum Zuhören",
-      "date_start": "2027-01-17",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "0f3e9e21b3610cf8",
-      "title": "Superkräfte zum Zuhören",
-      "date_start": "2027-02-14",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "e87e43ed7c373cba",
-      "title": "Japanische Malerei des 19. Jahrhunderts",
-      "date_start": "2027-01-17",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "af84bbf357944f9e",
-      "title": "Lippenstift & Punchlines - Stand-Up-Comedy trifft auf Improtheater",
-      "date_start": "2027-01-19",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "652588593f36d67d",
-      "title": "Lippenstift & Punchlines - Stand-Up-Comedy trifft auf Improtheater",
-      "date_start": "2027-03-23",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "10f828e70776cf08",
-      "title": "Lippenstift & Punchlines - Stand-Up-Comedy trifft auf Improtheater",
-      "date_start": "2027-05-11",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "0a3438a810b471b8",
-      "title": "Lippenstift & Punchlines - Stand-Up-Comedy trifft auf Improtheater",
-      "date_start": "2027-07-21",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "cb963e383bd90ce4",
-      "title": "Zum Nachtisch noch ein Buch",
-      "date_start": "2027-01-20",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "717d9e7266979c7b",
-      "title": "Zum Nachtisch noch ein Buch",
-      "date_start": "2027-02-17",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "9021768035ad1c49",
-      "title": "Zum Nachtisch noch ein Buch",
-      "date_start": "2027-04-07",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "a3a29b45e6ec389f",
-      "title": "Zum Nachtisch noch ein Buch",
-      "date_start": "2027-05-05",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "9c2ce16467df88bf",
-      "title": "Zum Nachtisch noch ein Buch",
-      "date_start": "2027-06-16",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "61651ab7d7794ccf",
-      "title": "Zum Nachtisch noch ein Buch",
-      "date_start": "2027-07-14",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "9c8e34d04ec9d914",
-      "title": "Zum Nachtisch noch ein Buch",
-      "date_start": "2027-08-25",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "b859ed6548481c80",
-      "title": "Zum Nachtisch noch ein Buch",
-      "date_start": "2027-09-22",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "0522f1cc33a2c170",
-      "title": "Kunstvoll nah: zweisprachig erzählt - Französisch!",
-      "date_start": "2027-01-21",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "b814be8ddc6fd70d",
-      "title": "Women’s March im alten Indien? Frauen im frühen Buddhismus",
-      "date_start": "2027-01-21",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "4a16a1b556b9b8ff",
-      "title": "Die Hamburger Südsee-Expedition von 1908 bis 1910 und ihr (schwieriges) Erbe",
-      "date_start": "2027-01-22",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "2bec3cd8fd2691b2",
-      "title": "Nachtwache: Bis es hell wird",
-      "date_start": "2027-01-23",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "79380a50352d08c9",
-      "title": "Zombies – die Ursprünge",
-      "date_start": "2027-01-23",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "b62d38685e3ef501",
-      "title": "Zombies – die Ursprünge",
+      "id": "1392e271c6b69722",
+      "title": "Philosophisches Café x Jonathan Lübke: Situation und Konstellation - vom Verschwinden des Spielraums",
       "date_start": "2027-02-27",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "683311cd1aff89ec",
-      "title": "Meditation und Qi Gong",
-      "date_start": "2027-01-24",
+      "id": "161d0edc2db78660",
+      "title": "Resident LiMu",
+      "date_start": "2027-02-27",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "d604c2b072e14bd6",
-      "title": "Meditation und Qi Gong",
+      "id": "5e8f8a7b177113cf",
+      "title": "Beyond the Colonial Binary. Queere Spuren im Linden-Museum",
+      "date_start": "2027-02-27",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "8a4f759175641adf",
+      "title": "Beyond the Colonial Binary. Queere Spuren im Linden-Museum",
+      "date_start": "2027-02-27",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "a98da89064ae1a23",
+      "title": "Orgelmesse \"Guilain\" und deutscher Liturgiegesang",
+      "date_start": "2027-02-27",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "561879fcd0ede1d0",
+      "title": "Schüler*innen musizieren für Schüler*innen",
       "date_start": "2027-02-28",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "7229caa228d30224",
-      "title": "Meditation und Qi Gong",
-      "date_start": "2027-04-25",
+      "id": "3f1a3bcac53e0c47",
+      "title": "Duo SophieAmrei & friends - Four Seasons aus Buenos Aires",
+      "date_start": "2027-02-28",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "7d58dc8e4febb924",
-      "title": "Meditation und Qi Gong",
-      "date_start": "2027-06-20",
+      "id": "1de001899f41e9fa",
+      "title": "hora caecilia: Nordlichter",
+      "date_start": "2027-02-28",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "0de21f774a1209c3",
-      "title": "Meditation und Qi Gong",
-      "date_start": "2027-07-18",
+      "id": "6b4a14297370a4ae",
+      "title": "Die Meistersinger von Nürnberg",
+      "date_start": "2027-02-28",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "3823a7e418161f16",
-      "title": "Meditation und Qi Gong",
-      "date_start": "2027-09-26",
+      "id": "3b5db2f179f8c0e1",
+      "title": "Die Meistersinger von Nürnberg",
+      "date_start": "2027-03-07",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "111024d05722d6ae",
-      "title": "Meditation und Qi Gong",
-      "date_start": "2027-10-24",
+      "id": "ddf0592f8f3c76ea",
+      "title": "Die Meistersinger von Nürnberg",
+      "date_start": "2027-03-14",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "952a0926264ce85f",
-      "title": "Meditation und Qi Gong",
-      "date_start": "2027-11-21",
+      "id": "945ce70a4682ac5c",
+      "title": "Die Meistersinger von Nürnberg",
+      "date_start": "2027-03-27",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "b929f4dbdf702b70",
-      "title": "Die Welt der kleinen und der vielen Inseln",
-      "date_start": "2027-01-24",
+      "id": "39cdb2a532b66cdd",
+      "title": "Die Meistersinger von Nürnberg",
+      "date_start": "2027-04-03",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "b5355be2ddc6e29d",
-      "title": "Treffpunkt Literatur: Workshop - Kreatives Schreiben",
-      "date_start": "2027-01-26",
+      "id": "100af1c39685e49d",
+      "title": "Stäffelestour mit Zacke und Seilbahn",
+      "date_start": "2027-02-28",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "80ff0ab9ccd8f620",
-      "title": "Treffpunkt Literatur: Workshop - Kreatives Schreiben",
-      "date_start": "2027-02-23",
+      "id": "9117a1f55de41169",
+      "title": "Galaktisch bunt - Gestalte dein eigenes Universum auf Textil",
+      "date_start": "2027-03-01",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "cbd08307be32222c",
-      "title": "Treffpunkt Literatur: Workshop - Kreatives Schreiben",
-      "date_start": "2027-03-23",
+      "id": "bd1214b08a847213",
+      "title": "Shorties #27",
+      "date_start": "2027-03-02",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "7449b4815dec27f4",
-      "title": "Treffpunkt Literatur: Workshop - Kreatives Schreiben",
-      "date_start": "2027-04-27",
+      "id": "0a2f983bec6ce67e",
+      "title": "Bruno Frey Nascimento • presented by IG Jazz",
+      "date_start": "2027-03-03",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "38daf979b13dba4a",
-      "title": "Nuggets",
-      "date_start": "2027-01-27",
+      "id": "acb982e323c44254",
+      "title": "LABYRINTH Supper Club | Kochabend Chile",
+      "date_start": "2027-03-03",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "2ebdd852a19681b7",
-      "title": "Ding.",
-      "date_start": "2027-01-27",
+      "id": "83ae4c631bfdb2ba",
+      "title": "LABYRINTH Supper Club | Kochabend Chile",
+      "date_start": "2027-03-10",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "a1d0a25cd13cfe9c",
-      "title": "Ding.",
-      "date_start": "2027-01-28",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "41a71fe875e34a4d",
-      "title": "La Manékine / Das Mädchen ohne Hände",
-      "date_start": "2027-01-27",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "9835070597050afa",
-      "title": "La Manékine / Das Mädchen ohne Hände",
-      "date_start": "2027-01-28",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "84816c61abee88ba",
-      "title": "À la carte",
-      "date_start": "2027-01-28",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "98c9e8431eb1b132",
-      "title": "À la carte",
-      "date_start": "2027-01-29",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "85144bad442264b3",
-      "title": "TAKEN FROM NONE",
-      "date_start": "2027-01-29",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "a1a1ca7b9cd59a36",
-      "title": "Götz Widmann | Feierabendkonzert",
-      "date_start": "2027-01-29",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "2779fd636b94dd02",
-      "title": "Ma p'tite dame / Meine kleine Dame",
-      "date_start": "2027-01-29",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "88507200c9a06380",
-      "title": "Ma p'tite dame / Meine kleine Dame",
-      "date_start": "2027-01-30",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "255094f7f24ab2c7",
-      "title": "WhatAZoo",
-      "date_start": "2027-01-29",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "69772295b2a61a9f",
-      "title": "WhatAZoo",
-      "date_start": "2027-01-30",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "e7bdbcf76d4e0b47",
-      "title": "WhatAZoo",
-      "date_start": "2027-01-31",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "48d8442de51ed5f7",
-      "title": "„Die Karte der Schönheit“: Vom Umgang mit Landschaft in der Planung",
-      "date_start": "2027-01-29",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "a9a07fe2780b1a6d",
-      "title": "The story of Larry & Fly with u",
-      "date_start": "2027-01-30",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "9cd9693e9a1fe333",
-      "title": "The story of Larry & Fly with u",
-      "date_start": "2027-01-30",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "1f987f2b5282f643",
-      "title": "The story of Larry & Fly with u",
-      "date_start": "2027-01-31",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "11b5bcc20768f78c",
-      "title": "The story of Larry & Fly with u",
-      "date_start": "2027-01-31",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "2efb23a95e2c1326",
-      "title": "Zea Mays",
-      "date_start": "2027-01-30",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "650cfb5c8c1e18cc",
-      "title": "Zea Mays",
-      "date_start": "2027-01-31",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "3cf42b0bfae06bd6",
-      "title": "Yuki Kihara – Dresstories",
-      "date_start": "2027-01-31",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "47a9e33195b68fb9",
-      "title": "Aysanabee in Concert",
-      "date_start": "2027-02-02",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "4508b55e4997e6bc",
-      "title": "Filmmaking as Contemporary Indigenous Storytelling",
-      "date_start": "2027-02-03",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "ecfbcc8e74d6b952",
-      "title": "Indigene Nordamerikas im Gespräch",
-      "date_start": "2027-02-03",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "4507c2b9b34bb9b2",
-      "title": "Pontypool",
-      "date_start": "2027-02-03",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "12dbd883c8deed9a",
-      "title": "HIP HOP Party",
-      "date_start": "2027-02-05",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "d4915e90d0eee193",
-      "title": "Windelflitzer zwischen Büchern",
-      "date_start": "2027-02-05",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "88e15588c884d123",
-      "title": "Windelflitzer zwischen Büchern",
-      "date_start": "2027-03-05",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "e9faede849e2e048",
-      "title": "Windelflitzer zwischen Büchern",
-      "date_start": "2027-04-02",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "4a71efdd99b5ad43",
-      "title": "Windelflitzer zwischen Büchern",
-      "date_start": "2027-05-07",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "be9ebcc2e4a8e6a2",
-      "title": "Windelflitzer zwischen Büchern",
-      "date_start": "2027-06-04",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "fe1b97bb8e928d42",
-      "title": "Windelflitzer zwischen Büchern",
-      "date_start": "2027-07-02",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "a8c48f582a74e249",
-      "title": "Chinesische Malerei",
-      "date_start": "2027-02-06",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "4b5d7f0b3ad21c09",
-      "title": "Chinesische Malerei",
-      "date_start": "2027-07-24",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "02ceb8e8d3c89f69",
-      "title": "Chinesische Malerei",
-      "date_start": "2027-09-11",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "2dcfe35818601763",
-      "title": "Chinesische Malerei",
-      "date_start": "2027-11-27",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "3377392e45cb17df",
-      "title": "Wer ist hier eigentlich der Zombie?",
-      "date_start": "2027-02-07",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "7a8b603add092bab",
-      "title": "Erzählungen aus Kairo – die bunten Laternen des Ramadan",
-      "date_start": "2027-02-07",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "318a1701355c34d2",
-      "title": "Neujahr 2027 in Ostasien – Willkommen im Jahr des Schafs",
-      "date_start": "2027-02-10",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "47bed9910138aea0",
-      "title": "Unlösbare Knoten",
-      "date_start": "2027-02-10",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "c11c403f39554545",
-      "title": "Unlösbare Knoten",
-      "date_start": "2027-02-11",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "458c7e2328131291",
-      "title": "Unlösbare Knoten",
-      "date_start": "2027-02-12",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "519d2082f0586e72",
-      "title": "Unlösbare Knoten",
-      "date_start": "2027-02-13",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "95ffcf4572cfb650",
-      "title": "Unlösbare Knoten",
-      "date_start": "2027-02-14",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "110aaf341fb63719",
-      "title": "Quintette",
-      "date_start": "2027-02-14",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "087bfbc0b415e2d2",
-      "title": "Warum ein Haus ein Körper ist: Versammlungshäuser in Ozeanien",
-      "date_start": "2027-02-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "9f816fa6b2730d52",
-      "title": "China-Kompetenz",
-      "date_start": "2027-02-19",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "47b5a8fc88f764e3",
-      "title": "Mais, Bohnen und Bison",
-      "date_start": "2027-02-21",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "486a9e64ae70189e",
-      "title": "Indigene Vielfalt in Nordamerika",
-      "date_start": "2027-02-21",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "8453827d982d0b0c",
-      "title": "Stolz und Vorurteil* (*oder so) (von Isobel McArthur)",
-      "date_start": "2027-02-23",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "149b0cc1d22a118b",
-      "title": "Stolz und Vorurteil* (*oder so) (von Isobel McArthur)",
-      "date_start": "2027-02-24",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "f4dd732f70149a8a",
-      "title": "Stolz und Vorurteil* (*oder so) (von Isobel McArthur)",
-      "date_start": "2027-02-25",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "b704459073f98ca4",
-      "title": "Mina Gampel: Meine vier Leben - Weißrussland, Polen, Israel und Deutschland",
-      "date_start": "2027-02-23",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "4e69e1e15f28b633",
-      "title": "Demokratie ist nicht gleich Demokratie - Ein Blick in die Vielfalt politischer Systeme",
-      "date_start": "2027-02-23",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "b455a5d5c333209a",
-      "title": "Impuls vhs & Bibliothek: Demokratie ist nicht gleich Demokratie",
-      "date_start": "2027-02-23",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "56a5123774e293a0",
-      "title": "Faschisierung. Fluchtlinie des Digitalen",
-      "date_start": "2027-02-23",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "536798576bda51d6",
-      "title": "Inklusives Konzert",
-      "date_start": "2027-02-24",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "f989956740bb2dbe",
-      "title": "Abtasten",
-      "date_start": "2027-02-24",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "e870aa2f3ad54f14",
-      "title": "LABYRINTH Supper Club | Kochabend Senegal",
-      "date_start": "2027-02-24",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "1db43903ee62c8f7",
-      "title": "Was ist meine Immobilie wert?",
-      "date_start": "2027-02-24",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "6535f9263c9ca1ff",
-      "title": "Blick hinter die Kulissen bei Hitachi Rail",
-      "date_start": "2027-02-24",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "14e813beac3cd2ea",
-      "title": "Die Abfallwirtschaft Stuttgart (AWS) – mehr als die Müllabfuhr",
-      "date_start": "2027-02-24",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "2a66a0d37288fadc",
-      "title": "Synagogenführung",
-      "date_start": "2027-02-24",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "e760599a798a030d",
-      "title": "Taizé - Gebet",
-      "date_start": "2027-02-24",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "92a2ceb69b32ac72",
-      "title": "Samba - Trommeln für AnfängerInnen mit und ohne Vorkenntnisse",
-      "date_start": "2027-02-25",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "9a543de23895fe0e",
-      "title": "Samba - Trommeln für AnfängerInnen mit und ohne Vorkenntnisse",
+      "id": "2919eda513d50cbf",
+      "title": "Mitten im Orchester #4",
       "date_start": "2027-03-04",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "e227ed8f10554d33",
-      "title": "Samba - Trommeln für AnfängerInnen mit und ohne Vorkenntnisse",
+      "id": "2a3b00bec5fd3b2f",
+      "title": "Levka",
+      "date_start": "2027-03-04",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "df3bbdbd3791fc7d",
+      "title": "5. Liedkonzert",
+      "date_start": "2027-03-04",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "72bc759501beccc4",
+      "title": "Intervals of Emptiness",
+      "date_start": "2027-03-04",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "e8c5723eb1d14ab2",
+      "title": "Intervals of Emptiness",
+      "date_start": "2027-03-05",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "d6e4469c2f8fdb85",
+      "title": "Intervals of Emptiness",
+      "date_start": "2027-03-06",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "71579f70865b043b",
+      "title": "SINFONISCHE HORIZONTE - Musikmetropolen - HAMBURG",
+      "date_start": "2027-03-05",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "53aa5ff7bebfcb30",
+      "title": "Eröffnung: Dresdner Kammerchor & Rademann",
+      "date_start": "2027-03-05",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "52fe582ff18c7cc5",
+      "title": "#1 Dresdener Kammerchor / Hans-Christoph Rademann",
+      "date_start": "2027-03-05",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "fd414f06760dad2a",
+      "title": "BIX TIPP • Laura Kipp & Jens Loh feat. BalQeis",
+      "date_start": "2027-03-05",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "359942310b4d7387",
+      "title": "Chaos",
+      "date_start": "2027-03-05",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "0550568b70f324b3",
+      "title": "Chaos",
+      "date_start": "2027-03-09",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "634dbff65cdc6945",
+      "title": "Chaos",
+      "date_start": "2027-03-10",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "9c5d4e15dc213c1c",
+      "title": "Chaos",
+      "date_start": "2027-03-15",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "16a3dbef2910be5c",
+      "title": "Chaos",
+      "date_start": "2027-03-17",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "571ae2786afc458a",
+      "title": "Familie Anschlag – Das Leben als Andere",
+      "date_start": "2027-03-05",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "ffb06a4ee58ca41f",
+      "title": "Familie Anschlag – Das Leben als Andere",
+      "date_start": "2027-03-06",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "b3bb267ef2b7cccb",
+      "title": "Familie Anschlag – Das Leben als Andere",
+      "date_start": "2027-03-07",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "e66b607aec9a5ed5",
+      "title": "Familie Anschlag – Das Leben als Andere",
+      "date_start": "2027-03-11",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "16624a1d4e8bc44c",
+      "title": "Familie Anschlag – Das Leben als Andere",
+      "date_start": "2027-03-13",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "20d095aeb793674f",
+      "title": "Familie Anschlag – Das Leben als Andere",
       "date_start": "2027-03-18",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "b81a047ab6398ac6",
-      "title": "Claus Raible Quartet feat. Tony Lakatos The Music of Thelonious Monk",
-      "date_start": "2027-02-25",
+      "id": "e4c59d76f19cb08a",
+      "title": "Familie Anschlag – Das Leben als Andere",
+      "date_start": "2027-03-19",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "5088070c8cdf7b48",
-      "title": "Premiere am Neckar: Thrillerautor Niko Mahle präsentiert neuen Roman „160 Gramm“",
-      "date_start": "2027-02-25",
+      "id": "b089e2b6a59d9195",
+      "title": "Familie Anschlag – Das Leben als Andere",
+      "date_start": "2027-03-20",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "3f08ef31785e9384",
-      "title": "Saatzeit 2027: Deine Ziele und warum sie so wichtig sind",
-      "date_start": "2027-02-25",
+      "id": "dfe3b7d6c3c6a9bb",
+      "title": "Familie Anschlag – Das Leben als Andere",
+      "date_start": "2027-03-21",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "b22e3be1fa48015b",
-      "title": "Nachtschwärmerkonzert - Doppel-Quartettnacht",
-      "date_start": "2027-02-26",
+      "id": "179d845676b613ff",
+      "title": "Familie Anschlag – Das Leben als Andere",
+      "date_start": "2027-03-23",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "1b06df70738eeb15",
-      "title": "Orgelkonzert Kay Johannsen",
-      "date_start": "2027-02-26",
+      "id": "b4867661e5c83ce4",
+      "title": "Familie Anschlag – Das Leben als Andere",
+      "date_start": "2027-03-24",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "0f46c85c623b6021",
-      "title": "Schwoof im intus",
-      "date_start": "2027-02-26",
+      "id": "0e91a97f8ef18813",
+      "title": "Familie Anschlag – Das Leben als Andere",
+      "date_start": "2027-03-25",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "d4fd08372bbd84be",
-      "title": "Schwoof im intus",
-      "date_start": "2027-04-30",
+      "id": "7f8c5eb27ca54505",
+      "title": "Hotel Disparu",
+      "date_start": "2027-03-05",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "0751bb9b19403c63",
-      "title": "Schwoof im intus",
-      "date_start": "2027-09-24",
+      "id": "357f598a06081316",
+      "title": "Hotel Disparu",
+      "date_start": "2027-03-06",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "1e6b6f5512ac38b0",
-      "title": "Schwoof im intus",
-      "date_start": "2027-11-12",
+      "id": "0046bf24713a4738",
+      "title": "Hotel Disparu",
+      "date_start": "2027-03-07",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "e492215f8219e02e",
-      "title": "Bric-à- Brac",
-      "date_start": "2027-02-26",
+      "id": "464531efdd3c906b",
+      "title": "Hotel Disparu",
+      "date_start": "2027-03-19",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "e83145cad330475c",
-      "title": "MOTION SICKNESS",
-      "date_start": "2027-02-26",
+      "id": "870d7c36c284a02e",
+      "title": "Hotel Disparu",
+      "date_start": "2027-03-20",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "655cd59329f57389",
-      "title": "Sonnenlinie",
-      "date_start": "2027-02-26",
+      "id": "aec160e03a0d7d53",
+      "title": "Hotel Disparu",
+      "date_start": "2027-03-21",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "98b7a36df4afa3fa",
-      "title": "Sonnenlinie",
-      "date_start": "2027-02-27",
+      "id": "f1ca55eee0be2a40",
+      "title": "Haiti in der Welt – zwischen Krise und Souveränität",
+      "date_start": "2027-03-05",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "c8ba335cf7ba236e",
-      "title": "Sturm (von William Shakespeare)",
-      "date_start": "2027-02-26",
+      "id": "4fd32e8b77a519e5",
+      "title": "Cassini/Huygens: Eine 13-jährige Reise im Saturnsystem",
+      "date_start": "2027-03-05",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "b70b7369f0764f09",
-      "title": "Sturm (von William Shakespeare)",
-      "date_start": "2027-02-27",
+      "id": "d590f524a874d54d",
+      "title": "Porsche Big Band \"Rhythmus der bewegt - Hilfe die ankommt\"",
+      "date_start": "2027-03-06",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "f94d27429b579d59",
-      "title": "Fear and Fascination: How Anthropology Visualized Haitian Vodou in the 20th Century",
-      "date_start": "2027-02-26",
+      "id": "5e9613487f65eb92",
+      "title": "THE JITTERBUG BITES",
+      "date_start": "2027-03-06",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "e5b9fc29b6cb1abd",
-      "title": "1x1 der Geldanlage",
-      "date_start": "2027-02-26",
+      "id": "0952ff7f913c1d6d",
+      "title": "Bach Orgel Nacht",
+      "date_start": "2027-03-06",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "aacd2092407f4329",
-      "title": "Gestört aber GeiL",
-      "date_start": "2027-02-27",
+      "id": "a9fd3a4858ac14ca",
+      "title": "Urban Brass",
+      "date_start": "2027-03-06",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "d6c2b5c24d375b65",
-      "title": "Alone",
-      "date_start": "2027-02-27",
+      "id": "970a69817fb09003",
+      "title": "ausgefuchst",
+      "date_start": "2027-03-06",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "fab0ce0fa7e24de7",
-      "title": "Alone",
-      "date_start": "2027-02-28",
+      "id": "6a8699ea0636eaf9",
+      "title": "ausgefuchst",
+      "date_start": "2027-03-07",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "138195043bacc93b",
+      "title": "ausgefuchst",
+      "date_start": "2027-03-08",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "cd70c59ce9010c50",
+      "title": "ausgefuchst",
+      "date_start": "2027-07-13",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "2fe6bed56f55caf6",
+      "title": "ausgefuchst",
+      "date_start": "2027-07-14",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "75d2c77291617779",
+      "title": "ausgefuchst",
+      "date_start": "2027-07-15",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "fde48376e0c4e068",
+      "title": "Philosophisches Café x Prof. Dr. Anton Friedrich Koch: Analytische Erläuterungen zu Heidegger",
+      "date_start": "2027-03-06",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "8350dc88c2cbeec3",
+      "title": "Brahms-Requiem – TROST FÜR ALLE!",
+      "date_start": "2027-03-07",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "f8da766a4d3a851a",
+      "title": "Das Vaterunser",
+      "date_start": "2027-03-07",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "54b2457478ab22d1",
+      "title": "Kantatengottesdienst",
+      "date_start": "2027-03-07",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "064d25c2819bed87",
+      "title": "Bach unter Sternen",
+      "date_start": "2027-03-07",
       "source": "stuttgart_master_feed_index"
     }
   ],
   "removed": [
     {
-      "id": "bc7d9e3287825f82",
-      "title": "Hilfe! Hausaufgaben!",
-      "date_start": "2026-11-03",
+      "id": "91484368e0a73ee1",
+      "title": "Weihnachten in der kroatischen Gemeinde",
+      "date_start": "2026-12-25",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "2c990195cf7f41de",
-      "title": "Bazar",
-      "date_start": "2026-11-26",
+      "id": "91531eb7a684cea7",
+      "title": "Weihnachen - Hochfest der Geburt Jesu",
+      "date_start": "2026-12-25",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "5a1a175634783df6",
-      "title": "Christbaumloben | Degerlocher Weihnachtswochen",
-      "date_start": "2026-12-01",
+      "id": "88d2435007485c6f",
+      "title": "Weihnachten in St. Elisabeth",
+      "date_start": "2026-12-25",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "d9c4742c20992b16",
-      "title": "Weihnachtsliedersingen in Sankt Nikolaus",
-      "date_start": "2026-12-24",
+      "id": "d914f81f24f45949",
+      "title": "Weihnachten in St. Fidelis",
+      "date_start": "2026-12-25",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "7fed6ac833d882ae",
-      "title": "Krippenspiel",
-      "date_start": "2026-12-24",
+      "id": "2b0fb8aca22753f6",
+      "title": "Weihnachtliche Concerti und Pastoralen",
+      "date_start": "2026-12-25",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "d3ab94310af90dfc",
-      "title": "Krippenspiel",
-      "date_start": "2026-12-24",
+      "id": "a1311bc1eaf5b01c",
+      "title": "Weihnachten in St. Clemens",
+      "date_start": "2026-12-25",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "c87ec832007eceb9",
-      "title": "Krippenspiel",
-      "date_start": "2026-12-24",
+      "id": "dffa8b7a3ef08f32",
+      "title": "Weihnachten in der kroatischen Gemeinde",
+      "date_start": "2026-12-25",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "96931b4ae49361ef",
-      "title": "Krippenspiel",
-      "date_start": "2026-12-24",
+      "id": "7b7995dac95dda1b",
+      "title": "Die kleine Hexe",
+      "date_start": "2026-12-25",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "c3e393e2db884268",
-      "title": "Krippenspiel im Freien",
-      "date_start": "2026-12-24",
+      "id": "861483b8aaff6dd0",
+      "title": "Die kleine Hexe",
+      "date_start": "2026-12-25",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "80b5aeeffa7ad7ca",
-      "title": "Heiligabend in der kroatischen Gemeinde",
-      "date_start": "2026-12-24",
+      "id": "7fbce5e792353cb4",
+      "title": "Ungarisches Weihnachtsfest",
+      "date_start": "2026-12-25",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "043a62ef2cd997c0",
-      "title": "Heiligabend in der kroatischen Gemeinde",
-      "date_start": "2026-12-24",
+      "id": "a83366d1705ff8cb",
+      "title": "Kneipe „Cafe Südstern“",
+      "date_start": "2026-12-25",
+      "source": "linkes_zentrum_lilo_hermann"
+    },
+    {
+      "id": "cfadd8fbb294eb90",
+      "title": "Die Drei von der Tankstelle",
+      "date_start": "2026-12-25",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "99cdf0ee5da11695",
-      "title": "Gospelmette",
-      "date_start": "2026-12-24",
+      "id": "4d033fc711f69537",
+      "title": "Ziemlich beste Freunde",
+      "date_start": "2026-12-25",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "729a12bc2030aa89",
-      "title": "Linden-Museum Stuttgart - Dauerausstellung",
+      "id": "558686b0a889edc2",
+      "title": "Andrew Andrews and The Sophisticated Orchestra - A Sophisticated Winter Wonderland",
+      "date_start": "2026-12-25",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "db80401a633f5719",
+      "title": "\"HAUTNAH II - Surreale Welten\"",
+      "date_start": "2026-12-25",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "85cd6f16739fbbe2",
+      "title": "Die kleine Hexe",
+      "date_start": "2027-05-11",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "1c1add7c80b9bfd0",
+      "title": "Die kleine Hexe",
+      "date_start": "2027-05-14",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "87d99f590c64c123",
+      "title": "Speis & Trank",
       "date_start": null,
       "source": "stuttgart_master_feed_index"
     }
