@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-26T02:28:14.289213+01:00",
+  "scraped_at": "2026-12-27T02:12:10.075368+01:00",
   "city": "bietigheim",
   "event_count": 232,
   "flagged_count": 0,
@@ -13,9 +13,9 @@
     "bietigheim_galerie": 9
   },
   "sources_failed": [],
-  "data_hash": "c9cb73bd3fce8334",
+  "data_hash": "fa84874d3238b797",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 26.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 27.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "bietigheim": 1.0,
@@ -27,19 +27,19 @@
   },
   "count_drift_warnings": {},
   "quality_report": {
-    "regression_pass_rate": 0.0,
+    "regression_pass_rate": 1.0,
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 78.5,
-    "runtime_delta_vs_baseline": 1.181,
+    "runtime_minutes": 16.1,
+    "runtime_delta_vs_baseline": -0.329,
     "source_health": {
       "bietigheim": 1.0,
       "bietigheim_galerie": 0.8
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
-    "status": "critical",
-    "generated_at": "2026-12-26T03:30:33.763063+01:00"
+    "status": "warning",
+    "generated_at": "2026-12-27T02:16:41.602660+01:00"
   }
 }

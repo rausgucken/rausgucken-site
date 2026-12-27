@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-26T02:35:48.740036+01:00",
+  "scraped_at": "2026-12-27T02:14:20.093932+01:00",
   "city": "murr",
   "event_count": 45,
   "flagged_count": 0,
@@ -11,9 +11,9 @@
     "murr_gemeinde": 45
   },
   "sources_failed": [],
-  "data_hash": "d9f722a06bd6c3d6",
+  "data_hash": "17596a01cde9bede",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 26.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 27.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "murr_gemeinde": 0.98
@@ -23,18 +23,18 @@
   },
   "count_drift_warnings": {},
   "quality_report": {
-    "regression_pass_rate": 0.0,
+    "regression_pass_rate": 1.0,
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 78.5,
-    "runtime_delta_vs_baseline": 1.181,
+    "runtime_minutes": 16.1,
+    "runtime_delta_vs_baseline": -0.329,
     "source_health": {
       "murr_gemeinde": 0.98
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
-    "status": "critical",
-    "generated_at": "2026-12-26T03:30:49.968691+01:00"
+    "status": "warning",
+    "generated_at": "2026-12-27T02:16:57.910093+01:00"
   }
 }

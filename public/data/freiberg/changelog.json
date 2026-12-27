@@ -1,12 +1,32 @@
 {
-  "generated_at": "2026-12-26T02:13:28.201194+01:00",
+  "generated_at": "2026-12-27T02:11:41.575830+01:00",
   "city": "freiberg",
   "sources": [
     "freiberg_veranstaltungen"
   ],
-  "previous_run": "2026-12-25T02:12:33.666571+01:00",
-  "count_added": 0,
-  "count_removed": 0,
-  "added": [],
-  "removed": []
+  "previous_run": "2026-12-26T02:13:28.907724+01:00",
+  "count_added": 2,
+  "count_removed": 1,
+  "added": [
+    {
+      "id": "4f73132abca51ee5",
+      "title": "Handarbeitstreff",
+      "date_start": "2027-07-26",
+      "source": "freiberg_veranstaltungen"
+    },
+    {
+      "id": "535246264532691b",
+      "title": "Bürger-Café",
+      "date_start": "2027-07-27",
+      "source": "freiberg_veranstaltungen"
+    }
+  ],
+  "removed": [
+    {
+      "id": "7637589093f7a9d5",
+      "title": "Freiberger Wochenmarkt",
+      "date_start": "2026-12-26",
+      "source": "freiberg_veranstaltungen"
+    }
+  ]
 }

@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-26T02:35:28.291797+01:00",
+  "scraped_at": "2026-12-27T02:13:59.627568+01:00",
   "city": "ludwigsburg",
-  "event_count": 575,
+  "event_count": 579,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
@@ -25,17 +25,17 @@
     "blueba": 10,
     "schloss": 24,
     "forum_schlosspark": 33,
-    "karlskaserne_veranstaltungen": 101,
+    "karlskaserne_veranstaltungen": 111,
     "stabi": 200,
     "musikhalle_lb": 45,
     "garnisonmuseum": 6,
     "karlskaserne_ausstellungen": 1,
-    "labyrinth": 51
+    "labyrinth": 45
   },
   "sources_failed": [],
-  "data_hash": "8dc74a4a895407ca",
+  "data_hash": "5a1a0ecbda644d32",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 26.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 27.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "ludwigsburg_stadt": 1.0,
@@ -58,21 +58,21 @@
     "blueba": 10,
     "schloss": 24,
     "forum_schlosspark": 33,
-    "karlskaserne_veranstaltungen": 101,
+    "karlskaserne_veranstaltungen": 111,
     "stabi": 200,
     "musikhalle_lb": 45,
     "garnisonmuseum": 6,
     "karlskaserne_ausstellungen": 1,
-    "labyrinth": 51
+    "labyrinth": 45
   },
   "count_drift_warnings": {},
   "quality_report": {
-    "regression_pass_rate": 0.0,
+    "regression_pass_rate": 1.0,
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 78.5,
-    "runtime_delta_vs_baseline": 1.181,
+    "runtime_minutes": 16.1,
+    "runtime_delta_vs_baseline": -0.329,
     "source_health": {
       "ludwigsburg_stadt": 1.0,
       "museum": 1.0,
@@ -89,7 +89,7 @@
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
-    "status": "critical",
-    "generated_at": "2026-12-26T03:30:46.459466+01:00"
+    "status": "warning",
+    "generated_at": "2026-12-27T02:16:54.371944+01:00"
   }
 }

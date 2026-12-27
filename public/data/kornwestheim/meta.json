@@ -23,18 +23,18 @@
   },
   "count_drift_warnings": {},
   "quality_report": {
-    "regression_pass_rate": 0.0,
+    "regression_pass_rate": 1.0,
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 78.5,
-    "runtime_delta_vs_baseline": 1.181,
+    "runtime_minutes": 16.1,
+    "runtime_delta_vs_baseline": -0.329,
     "source_health": {
       "kornwestheim": 1.0
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
-    "status": "critical",
-    "generated_at": "2026-12-26T03:30:45.043465+01:00"
+    "status": "warning",
+    "generated_at": "2026-12-27T02:16:52.958306+01:00"
   }
 }
