@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-28T02:19:02.774096+01:00",
+  "scraped_at": "2026-12-28T05:08:39.481656+01:00",
   "city": "ludwigsburg",
-  "event_count": 522,
+  "event_count": 580,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
@@ -13,30 +13,33 @@
     "karlskaserne_veranstaltungen",
     "labyrinth",
     "ludwigsburg_stadt",
+    "museum",
     "musikhalle_lb",
     "schloss",
     "stabi"
   ],
   "source_counts": {
     "ludwigsburg_stadt": 45,
+    "museum": 50,
     "demokratisches_zentrum": 10,
     "blueba": 10,
     "schloss": 24,
     "forum_schlosspark": 32,
-    "karlskaserne_veranstaltungen": 79,
+    "karlskaserne_veranstaltungen": 105,
     "stabi": 200,
     "musikhalle_lb": 45,
     "garnisonmuseum": 6,
     "karlskaserne_ausstellungen": 1,
-    "labyrinth": 70
+    "labyrinth": 52
   },
   "sources_failed": [],
-  "data_hash": "59c1ba087c3f81db",
+  "data_hash": "81adcfb5069b0b31",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
   "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 28.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "ludwigsburg_stadt": 1.0,
+    "museum": 1.0,
     "demokratisches_zentrum": 0.92,
     "blueba": 1.0,
     "schloss": 0.98,
@@ -50,16 +53,17 @@
   },
   "source_event_counts": {
     "ludwigsburg_stadt": 45,
+    "museum": 50,
     "demokratisches_zentrum": 10,
     "blueba": 10,
     "schloss": 24,
     "forum_schlosspark": 32,
-    "karlskaserne_veranstaltungen": 79,
+    "karlskaserne_veranstaltungen": 105,
     "stabi": 200,
     "musikhalle_lb": 45,
     "garnisonmuseum": 6,
     "karlskaserne_ausstellungen": 1,
-    "labyrinth": 70
+    "labyrinth": 52
   },
   "count_drift_warnings": {},
   "quality_report": {
@@ -67,10 +71,11 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 20.4,
-    "runtime_delta_vs_baseline": -0.15,
+    "runtime_minutes": 8.7,
+    "runtime_delta_vs_baseline": -0.638,
     "source_health": {
       "ludwigsburg_stadt": 1.0,
+      "museum": 1.0,
       "demokratisches_zentrum": 0.92,
       "blueba": 1.0,
       "schloss": 0.98,
@@ -85,6 +90,6 @@
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-28T02:21:17.635815+01:00"
+    "generated_at": "2026-12-28T05:09:40.189130+01:00"
   }
 }
