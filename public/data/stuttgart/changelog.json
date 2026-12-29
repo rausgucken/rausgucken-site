@@ -1,21 +1,257 @@
 {
-  "generated_at": "2026-12-28T02:20:19.158505+01:00",
+  "generated_at": "2026-12-29T02:20:25.427665+01:00",
   "city": "stuttgart",
   "sources": [
-    "stadtbibliothek_stuttgart",
-    "stuttgart_master_feed_index",
-    "werkstatthaus",
     "schwarzer_keiler",
-    "linkes_zentrum_lilo_hermann"
+    "stuttgart_master_feed_index",
+    "stadtbibliothek_stuttgart",
+    "linkes_zentrum_lilo_hermann",
+    "werkstatthaus"
   ],
-  "previous_run": "2026-12-27T02:15:58.287128+01:00",
-  "count_added": 8,
-  "count_removed": 12,
+  "previous_run": "2026-12-28T02:20:19.904096+01:00",
+  "count_added": 34,
+  "count_removed": 23,
   "added": [
     {
-      "id": "83ab8422df2641d1",
-      "title": "Leben mit Ruinen. Vom Planen der Stadt in einer beschädigten Welt",
+      "id": "5e130eba7bca2318",
+      "title": "Stuttgarter Stadtgeschichten - Ständige Ausstellung",
+      "date_start": "2026-12-01",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "2ea0aaadd4a2b571",
+      "title": "Theodor-Heuss-Haus - Dauerausstellung",
+      "date_start": "2026-12-01",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "edd61c71d6dc54ee",
+      "title": "Landesgeschichte(n) - Dauerausstellung im Haus der Geschichte",
+      "date_start": "2026-12-01",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "ed60049fbd6b25ef",
+      "title": "Museum Hegel-Haus - Dauerausstellung",
+      "date_start": "2026-12-01",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "796366dfda41dfb7",
+      "title": "Staatsgalerie Stuttgart - Dauerausstellung",
+      "date_start": "2026-12-01",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "5d72fd530e505428",
+      "title": "Staatliches Museum für Naturkunde - Museum Schloss Rosenstein - Dauerausstellung",
+      "date_start": "2026-12-01",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "21c324ddc21e415c",
+      "title": "Porsche Museum - Dauerausstellung",
+      "date_start": "2026-12-01",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "ddb891d4eaa9b623",
+      "title": "Staatliches Museum für Naturkunde - Museum am Löwentor - Dauerausstellung",
+      "date_start": "2026-12-01",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "f59970fad70c3d75",
+      "title": "Mercedes-Benz-Museum - Dauerausstellung",
+      "date_start": "2026-12-01",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "756d3123067c3225",
+      "title": "Stadtmuseum Bad Cannstatt - Dauerausstellung",
+      "date_start": "2026-12-01",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "05f8ad119bfb9a18",
+      "title": "Heimatmuseum Plieningen - Dauerausstellung",
+      "date_start": "2026-12-01",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "d28fa4a60638b6d0",
+      "title": "Heimatmuseum Möhringen (Spitalhof Möhringen) - Dauerausstellung",
+      "date_start": "2026-12-01",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "555091b7fd1336f2",
+      "title": "1×1 – Meditationskurs für Einsteiger",
+      "date_start": "2027-01-10",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "0e85ee81cee960bf",
+      "title": "Es klopft bei Wanja in der Nacht von Reinhard Michl",
+      "date_start": "2027-01-12",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "3e655720e551d3ef",
+      "title": "Peter Lehel Quartett // Generations of Jazz",
+      "date_start": "2027-01-20",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "45e35434ebebc58c",
+      "title": "Lieselotte macht nicht mit von Alexander Steffensmeier",
+      "date_start": "2027-01-26",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "a9f6cde89f618f68",
+      "title": "Mit Einsamkeit klar kommen – Verbunden sein",
+      "date_start": "2027-01-31",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "d720e0ccb31082a7",
+      "title": "Heilix Spässle Improtheater",
+      "date_start": "2027-02-12",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "5cbeea57803b8d8d",
+      "title": "Heilix Spässle Improtheater",
+      "date_start": "2027-04-02",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "f6cb8f1af48c7a41",
+      "title": "Käse, Kotze, Kunstblutbeutel",
+      "date_start": "2027-02-14",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "59e330180055150a",
+      "title": "Zwei wie Bonnie & Clyde",
+      "date_start": "2027-02-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "ede8fc78dcd41bf6",
+      "title": "Zwei wie Bonnie & Clyde",
+      "date_start": "2027-02-20",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "088af02ed9ff067b",
+      "title": "Zwei wie Bonnie & Clyde",
+      "date_start": "2027-02-21",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "386740c2a7b36d4c",
+      "title": "Zwei wie Bonnie & Clyde",
+      "date_start": "2027-02-26",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "c5434686b295d035",
+      "title": "Zwei wie Bonnie & Clyde",
+      "date_start": "2027-02-27",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "c2592791befc3bc8",
+      "title": "Sarah Hanahan & Joan Fort Quartet feat. Frederik Villmow and Philip Lewin",
+      "date_start": "2027-02-24",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "c9c6510fda01694b",
+      "title": "Die Maßschneiderei",
+      "date_start": "2027-03-05",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "1afb84fbc8521868",
+      "title": "Die Maßschneiderei",
+      "date_start": "2027-05-28",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "879277cfe6aa01bc",
+      "title": "Harry Allen & Martin Sasse Quartet // Gipfeltreﬀen der Swingmeister",
+      "date_start": "2027-03-10",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "70b807da850b95ed",
+      "title": "Die Therapie",
       "date_start": "2027-03-12",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "fa2b07168eff43f5",
+      "title": "Die Therapie",
+      "date_start": "2027-03-13",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "f8a64855be334832",
+      "title": "Die Therapie",
+      "date_start": "2027-03-14",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "b360909130d7f809",
+      "title": "Die Therapie",
+      "date_start": "2027-03-19",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "e501ea1a6bafbbac",
+      "title": "Die Therapie",
+      "date_start": "2027-03-20",
+      "source": "stuttgart_master_feed_index"
+    }
+  ],
+  "removed": [
+    {
+      "id": "711f58d7784ffcdc",
+      "title": "Alles fliesst",
+      "date_start": "2026-12-28",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "d5c0d3da774c532f",
+      "title": "WeRoll im StadtPalais",
+      "date_start": "2026-12-28",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "4bc56b617b220b8f",
+      "title": "Das SpongeBob Musical",
+      "date_start": "2026-12-28",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "83497c608b9d8d55",
+      "title": "\"HAUTNAH V - Der Weg des Magiers\"",
+      "date_start": "2026-12-28",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "4c6ef5c33c6c9ee3",
+      "title": "Nicole Herzog Quartet feat. Tony Lakatos",
+      "date_start": "2026-12-28",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "e5db10a699a5740c",
+      "title": "Zufrieden sein – Wünsche, Träume und Ziele im 2027 umsetzen!",
+      "date_start": "2026-12-31",
       "source": "stuttgart_master_feed_index"
     },
     {
@@ -31,8 +267,8 @@
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "0df261c90fe8b3e9",
-      "title": "Rugby: Stuttgarter Rugby-Club - Rugby-Club Rottweil",
+      "id": "28b1660fcc525b3e",
+      "title": "Doppelkonzert mit dem Bosch Jazz Orchestra",
       "date_start": "2027-03-13",
       "source": "stuttgart_master_feed_index"
     },
@@ -43,8 +279,8 @@
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "28b1660fcc525b3e",
-      "title": "Doppelkonzert mit dem Bosch Jazz Orchestra",
+      "id": "0df261c90fe8b3e9",
+      "title": "Rugby: Stuttgarter Rugby-Club - Rugby-Club Rottweil",
       "date_start": "2027-03-13",
       "source": "stuttgart_master_feed_index"
     },
@@ -59,78 +295,64 @@
       "title": "Opium fürs Volk - Die Toten Hosen Tribute Band",
       "date_start": "2027-03-13",
       "source": "stuttgart_master_feed_index"
-    }
-  ],
-  "removed": [
-    {
-      "id": "38de420160e8a7e0",
-      "title": "Häusliche Weihnachtslieder",
-      "date_start": "2026-12-27",
-      "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "0f242dd7aa1b6977",
-      "title": "Plötzlich Astronaut",
-      "date_start": "2026-12-27",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "b8a6e0fe596b545c",
-      "title": "Der Stern von Bethlehem",
-      "date_start": "2026-12-27",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "02d669cb0fc1b094",
-      "title": "Der Weihnachtsstern - ein himmlisches Zeichen?",
-      "date_start": "2026-12-27",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "374d1e2c8a471f22",
-      "title": "Homecoming Concert",
-      "date_start": "2026-12-27",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "1d7ea1ede7bbdb9b",
-      "title": "Pink Floyd - The Dark Side of the Moon",
-      "date_start": "2026-12-27",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "6b0d2457c1a1b751",
-      "title": "Holy Mass",
-      "date_start": "2026-12-27",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "507422f9fc31146a",
-      "title": "Ziemlich beste Freunde",
-      "date_start": "2026-12-27",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "857b282611091708",
-      "title": "DIE-GROSSE-ZWISCHEN-WEIHNACHTEN-UND-SILVESTER-SHOW",
-      "date_start": "2026-12-27",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "b46bb2709ebab4aa",
-      "title": "HAUTNAH IV - Rätselhafte Spiele",
-      "date_start": "2026-12-27",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "d1d96a997ad59403",
-      "title": "Heimatmuseum Möhringen (Spitalhof Möhringen) - Dauerausstellung",
+      "id": "811590a904cd35d2",
+      "title": "Museum Hegel-Haus - Dauerausstellung",
       "date_start": null,
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "948d2896fc67277c",
-      "title": "Heimatmuseum Plieningen - Dauerausstellung",
+      "id": "fa8b34f7efff6e0d",
+      "title": "Landesgeschichte(n) - Dauerausstellung im Haus der Geschichte",
+      "date_start": null,
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "117a741b708ce50e",
+      "title": "Stuttgarter Stadtgeschichten - Ständige Ausstellung",
+      "date_start": null,
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "ea2a8d94670080b7",
+      "title": "Theodor-Heuss-Haus - Dauerausstellung",
+      "date_start": null,
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "c2d1eb864d565a31",
+      "title": "Staatsgalerie Stuttgart - Dauerausstellung",
+      "date_start": null,
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "2d3b0647ebd8a312",
+      "title": "Staatliches Museum für Naturkunde - Museum am Löwentor - Dauerausstellung",
+      "date_start": null,
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "ad840cced82c7a0f",
+      "title": "Mercedes-Benz-Museum - Dauerausstellung",
+      "date_start": null,
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "3d733af5411d19af",
+      "title": "Porsche Museum - Dauerausstellung",
+      "date_start": null,
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "ab558831c98ba8b6",
+      "title": "Staatliches Museum für Naturkunde - Museum Schloss Rosenstein - Dauerausstellung",
+      "date_start": null,
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "ffcc611367df516a",
+      "title": "Stadtmuseum Bad Cannstatt - Dauerausstellung",
       "date_start": null,
       "source": "stuttgart_master_feed_index"
     }

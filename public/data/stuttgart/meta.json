@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-28T02:20:19.904096+01:00",
+  "scraped_at": "2026-12-29T02:20:26.168444+01:00",
   "city": "stuttgart",
-  "event_count": 1936,
+  "event_count": 1947,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
@@ -12,16 +12,16 @@
     "werkstatthaus"
   ],
   "source_counts": {
-    "stuttgart_master_feed_index": 1508,
+    "stuttgart_master_feed_index": 1519,
     "schwarzer_keiler": 17,
     "linkes_zentrum_lilo_hermann": 8,
     "stadtbibliothek_stuttgart": 359,
     "werkstatthaus": 44
   },
   "sources_failed": [],
-  "data_hash": "90415ed4942f9ea0",
+  "data_hash": "d8037d6764f2defe",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 28.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 29.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "stuttgart_master_feed_index": 0.99,
@@ -31,7 +31,7 @@
     "werkstatthaus": 0.91
   },
   "source_event_counts": {
-    "stuttgart_master_feed_index": 1508,
+    "stuttgart_master_feed_index": 1519,
     "schwarzer_keiler": 17,
     "linkes_zentrum_lilo_hermann": 8,
     "stadtbibliothek_stuttgart": 359,
@@ -43,8 +43,8 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 8.7,
-    "runtime_delta_vs_baseline": -0.638,
+    "runtime_minutes": 20.5,
+    "runtime_delta_vs_baseline": -0.146,
     "source_health": {
       "stuttgart_master_feed_index": 0.99,
       "schwarzer_keiler": 1.0,
@@ -55,6 +55,6 @@
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-28T05:09:50.138440+01:00"
+    "generated_at": "2026-12-29T02:21:30.056964+01:00"
   }
 }

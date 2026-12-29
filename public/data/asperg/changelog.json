@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-28T02:11:22.597441+01:00",
+  "generated_at": "2026-12-29T02:11:56.405786+01:00",
   "city": "asperg",
   "sources": [
-    "glasperlenspiel",
+    "asperg_veranstaltungen",
     "schwaben_buehne",
-    "asperg_veranstaltungen"
+    "glasperlenspiel"
   ],
-  "previous_run": "2026-12-27T02:11:31.847187+01:00",
-  "count_added": 13,
-  "count_removed": 1,
+  "previous_run": "2026-12-28T02:11:23.313944+01:00",
+  "count_added": 14,
+  "count_removed": 5,
   "added": [
     {
       "id": "0238795088f7808d",
@@ -83,6 +83,12 @@
       "source": "glasperlenspiel"
     },
     {
+      "id": "24650732b17427b8",
+      "title": "Tauchgang nach versunkenen Sätzen",
+      "date_start": "2026-12-27",
+      "source": "glasperlenspiel"
+    },
+    {
       "id": "0b1f1d7d1c33925a",
       "title": "Weihnachts-Mix mit Frl. Wommy Wonder",
       "date_start": "2026-12-24",
@@ -91,9 +97,33 @@
   ],
   "removed": [
     {
-      "id": "507bd505f6af8712",
-      "title": "Kabarett - Stefan Waghubinger: Versunkene Sätze",
-      "date_start": "2026-12-27",
+      "id": "b8dc50b5011e2833",
+      "title": "Kabarett - Fräulein Wommy Wonder: Weihnachts-Spezial 2026",
+      "date_start": "2026-12-28",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "f5bc55e33acd36ed",
+      "title": "Asperger Weihnachtsmarkt",
+      "date_start": "2027-11-28",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "5a291b8c7953b97f",
+      "title": "Treffpunkt Miki - Treffpunkt für Alle",
+      "date_start": "2027-12-02",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "fbd7adb9f11b9713",
+      "title": "Seniorennachmittag",
+      "date_start": "2027-12-08",
+      "source": "asperg_veranstaltungen"
+    },
+    {
+      "id": "e21523dd697ac59f",
+      "title": "DRK-Café",
+      "date_start": "2027-12-12",
       "source": "asperg_veranstaltungen"
     }
   ]

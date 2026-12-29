@@ -1,132 +1,144 @@
 {
-  "generated_at": "2026-12-28T05:08:38.770350+01:00",
+  "generated_at": "2026-12-29T02:16:36.883462+01:00",
   "city": "ludwigsburg",
   "sources": [
-    "stabi",
-    "demokratisches_zentrum",
-    "musikhalle_lb",
-    "museum",
-    "karlskaserne_ausstellungen",
-    "karlskaserne_veranstaltungen",
-    "labyrinth",
-    "schloss",
-    "forum_schlosspark",
     "garnisonmuseum",
+    "demokratisches_zentrum",
+    "blueba",
+    "forum_schlosspark",
     "ludwigsburg_stadt",
-    "blueba"
+    "stabi",
+    "musikhalle_lb",
+    "schloss",
+    "karlskaserne_veranstaltungen",
+    "labyrinth"
   ],
-  "previous_run": "2026-12-28T02:19:02.774096+01:00",
-  "count_added": 76,
-  "count_removed": 18,
+  "previous_run": "2026-12-28T05:08:39.481656+01:00",
+  "count_added": 20,
+  "count_removed": 78,
   "added": [
     {
-      "id": "d5d68b2943c28122",
-      "title": "Pfingstferienworkshop: Hip-Hop Streetdance Kids für Kinder von 8-9 Jahren in Ludwigsburg",
-      "date_start": "2027-05-18",
+      "id": "45fa4f357720505e",
+      "title": "Ausstellung: Wirklichkeit: sanft, hart, zerbrechlich",
+      "date_start": "2027-01-24",
       "source": "karlskaserne_veranstaltungen"
     },
     {
-      "id": "e795d2583af00b7e",
-      "title": "Workshop: Ein Feldhase aus Ton Keramikworkshop für Kinder ab 7 Jahren in Ludwigsburg",
+      "id": "3bebb45d490ae46a",
+      "title": "Workshop: Zirkus- und Stelzenlaufwerkstatt für Kinder von 5-7 Jahren in Ludwigsburg",
+      "date_start": "2027-03-06",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "26136330590e54ee",
+      "title": "Workshop: Zirkus- und Stelzenlaufwerkstatt für Kinder von 8-12 Jahren in Ludwigsburg",
       "date_start": "2027-03-20",
       "source": "karlskaserne_veranstaltungen"
     },
     {
-      "id": "1753454914e0aaba",
-      "title": "Osterferienworkshop: Das geheime Haus des Hasen für Kinder ab 6 Jahren in Ludwigsburg",
+      "id": "bf1f67bf56a8fdf5",
+      "title": "Osterferienworkshop: Kunst ist Spiel und Spiel ist Kunst! für Kinder von 6-10 Jahren in Ludwigsburg",
       "date_start": "2027-03-24",
       "source": "karlskaserne_veranstaltungen"
     },
     {
-      "id": "d9a6c40563a35ed4",
-      "title": "Osterferienworkshop: Der Zufall malt Gesichter für Kinder ab 6 Jahren in Ludwigsburg",
+      "id": "b740ec7b121c99cd",
+      "title": "Osterferienworkshop: Contemporary Dance für Kinder und Jugendliche von 10-14 Jahren in Ludwigsburg",
+      "date_start": "2027-03-24",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "6e061bca686b4ed4",
+      "title": "Osterferienworkshop: Stelzenlauf-Ferienwerkstatt für Kinder und Jugendliche von 7-12 Jahren in Ludwigsburg",
+      "date_start": "2027-03-24",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "e4bce9bdef3c2923",
+      "title": "Osterferienworkshop: Mein eigenes Puppentheater für Kinder von 8-10 Jahren in Ludwigsburg",
       "date_start": "2027-03-30",
       "source": "karlskaserne_veranstaltungen"
     },
     {
-      "id": "61f93ae3143d29a3",
-      "title": "Osterferienworkshop: Mensch ärgere dich nicht! für Kinder ab 7 Jahren in Ludwigsburg",
+      "id": "ecfe11cfad6e2610",
+      "title": "Osterferienworkshop: Kreativ in der Linoldruckwerkstatt für Jugendliche von 10-14 Jahren in Ludwigsburg",
       "date_start": "2027-03-30",
       "source": "karlskaserne_veranstaltungen"
     },
     {
-      "id": "c34ea72ae84c24dc",
-      "title": "Workshop: Luftakrobatik-Werkstatt für Anfänger von 9-16 Jahren in Ludwigsburg",
-      "date_start": "2027-03-16",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "cab5e2fdb1599e2a",
-      "title": "Workshop: Luftakrobatik-Werkstatt für Fortgeschrittene von 9-16 Jahren",
-      "date_start": "2027-03-16",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "70ebaa57335d9636",
-      "title": "Osterferienworkshop: Zauberhafte Wundertiere für Kinder ab 8 Jahren in Ludwigsburg",
-      "date_start": "2027-03-24",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "58683210ce8fd230",
-      "title": "Osterferienworkshop: Hinein in die für Kinder ab 8 Jahren",
-      "date_start": "2027-03-24",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "6bef00bdd67320d1",
-      "title": "Osterferienworkshop: Theater in der Box für Kinder ab 8 Jahren in Ludwigsburg",
+      "id": "a8b95c62fa6d5588",
+      "title": "Osterferienworkshop:: Fantastische Zirkuswelt! für Kinder von 6-8 Jahren in Ludwigsburg",
       "date_start": "2027-03-30",
       "source": "karlskaserne_veranstaltungen"
     },
     {
-      "id": "a4ebefae29e32b20",
-      "title": "Osterferienworkshop: Ich habe Recht! für Kinder ab 10 Jahren in Ludwigsburg",
-      "date_start": "2027-03-24",
+      "id": "40ee1c34248a73fa",
+      "title": "Osterferienworkshop: Theater-Ferienwerkstatt für Kinder von 9-12 Jahren in Ludwigsburg",
+      "date_start": "2027-03-30",
       "source": "karlskaserne_veranstaltungen"
     },
     {
-      "id": "28b158ce14da77dd",
-      "title": "Osterferienworkshop: Magisches Fotolabor für Kinder ab 10 Jahren",
-      "date_start": "2027-03-24",
+      "id": "39805fe207cfabcd",
+      "title": "Osterferienworkshop: Märchen aus Südamerika für Kinder von 6-10 Jahren in Ludwigsburg",
+      "date_start": "2027-03-30",
       "source": "karlskaserne_veranstaltungen"
     },
     {
-      "id": "9109cbcade3938a0",
-      "title": "Osterferienworkshop: Urban Sketching Zeichenworkshop ab 10 Jahren",
-      "date_start": "2027-03-24",
+      "id": "d186b27777cd08bc",
+      "title": "Geisterjagd im Schloss",
+      "date_start": "2026-12-29",
+      "source": "schloss"
+    },
+    {
+      "id": "9430e1a43fd3b307",
+      "title": "Nachts im Schloss",
+      "date_start": "2026-12-29",
+      "source": "schloss"
+    },
+    {
+      "id": "79d398bcd6053f29",
+      "title": "Vom Alltag einer herzoglichen Hofdame",
+      "date_start": "2026-12-30",
+      "source": "schloss"
+    },
+    {
+      "id": "dd3ec84f0b2640f3",
+      "title": "Geisterjagd im Schloss",
+      "date_start": "2026-12-30",
+      "source": "schloss"
+    },
+    {
+      "id": "5629faf6452754e6",
+      "title": "Freifrau von Schwarzenfels",
+      "date_start": "2027-05-22",
+      "source": "schloss"
+    },
+    {
+      "id": "a14404920f6cc819",
+      "title": "Meine erste Schlossführung",
+      "date_start": "2027-05-23",
+      "source": "schloss"
+    },
+    {
+      "id": "52dc8f2456211dd5",
+      "title": "Faschingsferienworkshop: Ein verwunschener Feuerdrache für Kinder ab 6 Jahren in Bietigheim-Bissingen",
+      "date_start": "2027-02-08",
       "source": "karlskaserne_veranstaltungen"
     },
     {
-      "id": "7f452cadc38ece88",
-      "title": "Workshop: Mini Kunst Lab für Kinder von 1-3 Jahren und Mütter, Väter, Begleitpersonen in Ludwigsburg",
-      "date_start": "2027-04-09",
-      "source": "karlskaserne_veranstaltungen"
+      "id": "620c7c71bf4d2048",
+      "title": "Literatur am Vormittag",
+      "date_start": "2027-01-13",
+      "source": "ludwigsburg_stadt"
     },
     {
-      "id": "19c419cc881d956b",
-      "title": "Workshop: Raku in der Tonwerkstatt ab 18 Jahren Ludwigsburg",
-      "date_start": "2027-03-13",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "5cc5e6e2983e797c",
-      "title": "Workshop: Raku in der Tonwerkstatt ab 18 Jahren Ludwigsburg",
-      "date_start": "2027-03-13",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "69a6e01307b65d2b",
-      "title": "Workshop: Zeichnen macht Spaß ab 18 Jahren in Ludwigsburg",
-      "date_start": "2027-03-13",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "004bb52c21079e01",
-      "title": "Workshop: Raku in der Tonwerkstatt ab 18 Jahren Ludwigsburg",
-      "date_start": "2027-03-14",
-      "source": "karlskaserne_veranstaltungen"
-    },
+      "id": "feff22ae74826f55",
+      "title": "Kostenfreie Beratung rund um’s Balkonkraftwerk",
+      "date_start": "2027-01-13",
+      "source": "ludwigsburg_stadt"
+    }
+  ],
+  "removed": [
     {
       "id": "fffeb549fd24639b",
       "title": "Mitmach-Ausstellung flott, flott!",
@@ -140,6 +152,48 @@
       "source": "museum"
     },
     {
+      "id": "b0d321edb3776c57",
+      "title": "Die Liebe am Ludwigsburger Hof",
+      "date_start": "2026-12-28",
+      "source": "schloss"
+    },
+    {
+      "id": "9a0bc03a8f7a209b",
+      "title": "Vom Alltag einer herzoglichen Hofdame",
+      "date_start": "2026-12-28",
+      "source": "schloss"
+    },
+    {
+      "id": "499286371720c410",
+      "title": "Dschungelbuch – das Musical",
+      "date_start": "2026-12-28",
+      "source": "forum_schlosspark"
+    },
+    {
+      "id": "5740d065b00ea877",
+      "title": "Geisterjagd im Schloss",
+      "date_start": "2026-12-28",
+      "source": "schloss"
+    },
+    {
+      "id": "a38669a50887eb1e",
+      "title": "Nachts im Schloss",
+      "date_start": "2026-12-28",
+      "source": "schloss"
+    },
+    {
+      "id": "00124a6416f7648e",
+      "title": "Dinner for One - Express",
+      "date_start": "2026-12-28",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "261aa3da88e65f71",
+      "title": "Dinner for One - Express",
+      "date_start": "2026-12-28",
+      "source": "ludwigsburg_stadt"
+    },
+    {
       "id": "5b2fa53b4d224e27",
       "title": "Aktiv im MIK: Qigong im Museumsfoyer",
       "date_start": "2027-01-12",
@@ -150,6 +204,12 @@
       "title": "Aktiv im MIK: Qigong im Museumsfoyer",
       "date_start": "2027-01-19",
       "source": "museum"
+    },
+    {
+      "id": "8002a09bcc247b65",
+      "title": "Ausstellung: Wirklichkeit: sanft, hart, zerbrechlich",
+      "date_start": "2027-01-24",
+      "source": "karlskaserne_ausstellungen"
     },
     {
       "id": "4970b2b5f1feeba4",
@@ -254,6 +314,12 @@
       "source": "museum"
     },
     {
+      "id": "9b2f7fdcac58738d",
+      "title": "Workshop: Zirkus- und Stelzenlaufwerkstatt für Kinder von 5-7 Jahren in Ludwigsburg",
+      "date_start": "2027-03-06",
+      "source": "labyrinth"
+    },
+    {
       "id": "b9d5b252faa669ca",
       "title": "Workshop flott, flott: Stecken-Schnecke",
       "date_start": "2027-03-06",
@@ -302,6 +368,12 @@
       "source": "museum"
     },
     {
+      "id": "b12ec192a99a0f83",
+      "title": "Workshop: Zirkus- und Stelzenlaufwerkstatt für Kinder von 8-12 Jahren in Ludwigsburg",
+      "date_start": "2027-03-20",
+      "source": "labyrinth"
+    },
+    {
       "id": "2a5cbfbe20f45915",
       "title": "Werkstatt für Kinder",
       "date_start": "2027-03-20",
@@ -318,6 +390,54 @@
       "title": "Aktiv im MIK: Qigong im Museumsfoyer",
       "date_start": "2027-03-23",
       "source": "museum"
+    },
+    {
+      "id": "3cca350a63a175ac",
+      "title": "Osterferienworkshop: Stelzenlauf-Ferienwerkstatt für Kinder und Jugendliche von 7-12 Jahren in Ludwigsburg",
+      "date_start": "2027-03-24",
+      "source": "labyrinth"
+    },
+    {
+      "id": "f3cfba5e68e67486",
+      "title": "Osterferienworkshop: Contemporary Dance für Kinder und Jugendliche von 10-14 Jahren in Ludwigsburg",
+      "date_start": "2027-03-24",
+      "source": "labyrinth"
+    },
+    {
+      "id": "59ed9be05b83c245",
+      "title": "Osterferienworkshop: Kunst ist Spiel und Spiel ist Kunst! für Kinder von 6-10 Jahren in Ludwigsburg",
+      "date_start": "2027-03-24",
+      "source": "labyrinth"
+    },
+    {
+      "id": "356a5d68280af7f2",
+      "title": "Osterferienworkshop:: Fantastische Zirkuswelt! für Kinder von 6-8 Jahren in Ludwigsburg",
+      "date_start": "2027-03-30",
+      "source": "labyrinth"
+    },
+    {
+      "id": "54c9a7d520ac01a9",
+      "title": "Osterferienworkshop: Märchen aus Südamerika für Kinder von 6-10 Jahren in Ludwigsburg",
+      "date_start": "2027-03-30",
+      "source": "labyrinth"
+    },
+    {
+      "id": "235cdf88bb58087d",
+      "title": "Osterferienworkshop: Kreativ in der Linoldruckwerkstatt für Jugendliche von 10-14 Jahren in Ludwigsburg",
+      "date_start": "2027-03-30",
+      "source": "labyrinth"
+    },
+    {
+      "id": "8a95eaf0e0f3d12d",
+      "title": "Osterferienworkshop: Theater-Ferienwerkstatt für Kinder von 9-12 Jahren in Ludwigsburg",
+      "date_start": "2027-03-30",
+      "source": "labyrinth"
+    },
+    {
+      "id": "5d97005b46169199",
+      "title": "Osterferienworkshop: Mein eigenes Puppentheater für Kinder von 8-10 Jahren in Ludwigsburg",
+      "date_start": "2027-03-30",
+      "source": "labyrinth"
     },
     {
       "id": "67d5b9195f916e23",
@@ -366,6 +486,18 @@
       "title": "Stadtgeschichten",
       "date_start": "2027-05-12",
       "source": "museum"
+    },
+    {
+      "id": "7f2cc40bed582383",
+      "title": "Treppauf, treppab",
+      "date_start": "2027-05-18",
+      "source": "schloss"
+    },
+    {
+      "id": "2406948d24413d55",
+      "title": "Tiere im Schloss",
+      "date_start": "2027-05-18",
+      "source": "schloss"
     },
     {
       "id": "73de0fcdb0d75a85",
@@ -428,162 +560,52 @@
       "source": "museum"
     },
     {
-      "id": "be50365222eedafd",
-      "title": "Workshop: Modelliere dein Tier! ab 5 Jahren in Bietigheim-Bissingen",
-      "date_start": "2027-03-13",
-      "source": "karlskaserne_veranstaltungen"
+      "id": "864f308631d99e2f",
+      "title": "Nachts im Schloss",
+      "date_start": "2027-10-08",
+      "source": "schloss"
     },
     {
-      "id": "6e0a39198dd477d3",
-      "title": "Alle seine Entlein",
-      "date_start": "2027-03-14",
-      "source": "karlskaserne_veranstaltungen"
+      "id": "756c01c098320b0c",
+      "title": "Vom Alltag einer herzoglichen Hofdame",
+      "date_start": "2027-10-09",
+      "source": "schloss"
     },
     {
-      "id": "27ad689d05a9d5e1",
-      "title": "Alle seine Entlein",
-      "date_start": "2027-03-15",
-      "source": "karlskaserne_veranstaltungen"
+      "id": "c7bde7c88bce8422",
+      "title": "Mythos Mätresse",
+      "date_start": "2027-10-09",
+      "source": "schloss"
     },
     {
-      "id": "a206230887f1c216",
-      "title": "Alle seine Entlein",
-      "date_start": "2027-03-15",
-      "source": "karlskaserne_veranstaltungen"
+      "id": "d165c1371cad69f6",
+      "title": "Schaurig schön",
+      "date_start": "2027-10-09",
+      "source": "schloss"
     },
     {
-      "id": "dd96a7781b1b0ddf",
-      "title": "Osterferienworkshop: Kikeriki - Verrückte Hähne für Kinder von 8-10 Jahren in Bietigheim-Bissingen",
-      "date_start": "2027-03-24",
-      "source": "karlskaserne_veranstaltungen"
+      "id": "73e3f30502296903",
+      "title": "Etikette und Intrigen",
+      "date_start": "2027-10-10",
+      "source": "schloss"
     },
     {
-      "id": "ebd5fddf5e06bd11",
-      "title": "Osterferienworkshop: Endlich Frühling! Malen und Gestalten für Kinder ab 6 Jahren in Bietigheim-Bissingen",
-      "date_start": "2027-03-24",
-      "source": "karlskaserne_veranstaltungen"
+      "id": "2b9367d789df59df",
+      "title": "Revolution im Kleiderschrank",
+      "date_start": "2027-10-10",
+      "source": "schloss"
     },
     {
-      "id": "1059a3e755466cbe",
-      "title": "Osterferienworkshop: Die Sonnenkäferwiese für Kinder ab 4 Jahren in Bietigheim-Bissingen",
-      "date_start": "2027-03-30",
-      "source": "karlskaserne_veranstaltungen"
+      "id": "48df7615b9d9c496",
+      "title": "Die Diebin",
+      "date_start": "2027-10-10",
+      "source": "schloss"
     },
     {
-      "id": "4c259732c1d42f73",
-      "title": "Osterferienworkshop: Dampflokomotive für Kinder ab 6 Jahren in Bietigheim-Bissingen",
-      "date_start": "2027-03-30",
-      "source": "karlskaserne_veranstaltungen"
-    }
-  ],
-  "removed": [
-    {
-      "id": "7ab35b37f1b244c9",
-      "title": "Workshop: Raku in der Tonwerkstatt ab 18 Jahren Ludwigsburg",
-      "date_start": "2027-03-13",
-      "source": "labyrinth"
-    },
-    {
-      "id": "752f7ee2ce3279e7",
-      "title": "Workshop: Zeichnen macht Spaß ab 18 Jahren in Ludwigsburg",
-      "date_start": "2027-03-13",
-      "source": "labyrinth"
-    },
-    {
-      "id": "b95f0760c502e1bb",
-      "title": "Workshop: Raku in der Tonwerkstatt ab 18 Jahren Ludwigsburg",
-      "date_start": "2027-03-13",
-      "source": "labyrinth"
-    },
-    {
-      "id": "fea4cd7ac87ed8e8",
-      "title": "Workshop: Raku in der Tonwerkstatt ab 18 Jahren Ludwigsburg",
-      "date_start": "2027-03-14",
-      "source": "labyrinth"
-    },
-    {
-      "id": "529b894ad5b1fed0",
-      "title": "Workshop: Luftakrobatik-Werkstatt für Anfänger von 9-16 Jahren in Ludwigsburg",
-      "date_start": "2027-03-16",
-      "source": "labyrinth"
-    },
-    {
-      "id": "c0f57410e1a6de9f",
-      "title": "Workshop: Luftakrobatik-Werkstatt für Fortgeschrittene von 9-16 Jahren",
-      "date_start": "2027-03-16",
-      "source": "labyrinth"
-    },
-    {
-      "id": "ad729d1ccb09e529",
-      "title": "Workshop: Ein Feldhase aus Ton Keramikworkshop für Kinder ab 7 Jahren in Ludwigsburg",
-      "date_start": "2027-03-20",
-      "source": "labyrinth"
-    },
-    {
-      "id": "d34a29ec3cc2b3dd",
-      "title": "Osterferienworkshop: Das geheime Haus des Hasen für Kinder ab 6 Jahren in Ludwigsburg",
-      "date_start": "2027-03-24",
-      "source": "labyrinth"
-    },
-    {
-      "id": "4d73d610c57dc677",
-      "title": "Osterferienworkshop: Hinein in die für Kinder ab 8 Jahren",
-      "date_start": "2027-03-24",
-      "source": "labyrinth"
-    },
-    {
-      "id": "f7ab39948dde9a4e",
-      "title": "Osterferienworkshop: Magisches Fotolabor für Kinder ab 10 Jahren",
-      "date_start": "2027-03-24",
-      "source": "labyrinth"
-    },
-    {
-      "id": "780b160930a1db76",
-      "title": "Osterferienworkshop: Urban Sketching Zeichenworkshop ab 10 Jahren",
-      "date_start": "2027-03-24",
-      "source": "labyrinth"
-    },
-    {
-      "id": "34b893ab28104e45",
-      "title": "Osterferienworkshop: Zauberhafte Wundertiere für Kinder ab 8 Jahren in Ludwigsburg",
-      "date_start": "2027-03-24",
-      "source": "labyrinth"
-    },
-    {
-      "id": "4711074cbb368487",
-      "title": "Osterferienworkshop: Ich habe Recht! für Kinder ab 10 Jahren in Ludwigsburg",
-      "date_start": "2027-03-24",
-      "source": "labyrinth"
-    },
-    {
-      "id": "188d12d61271c66b",
-      "title": "Osterferienworkshop: Theater in der Box für Kinder ab 8 Jahren in Ludwigsburg",
-      "date_start": "2027-03-30",
-      "source": "labyrinth"
-    },
-    {
-      "id": "a288379042d33ca3",
-      "title": "Osterferienworkshop: Mensch ärgere dich nicht! für Kinder ab 7 Jahren in Ludwigsburg",
-      "date_start": "2027-03-30",
-      "source": "labyrinth"
-    },
-    {
-      "id": "8f8d98b8c34c1172",
-      "title": "Osterferienworkshop: Der Zufall malt Gesichter für Kinder ab 6 Jahren in Ludwigsburg",
-      "date_start": "2027-03-30",
-      "source": "labyrinth"
-    },
-    {
-      "id": "1375964e27a1f3df",
-      "title": "Workshop: Mini Kunst Lab für Kinder von 1-3 Jahren und Mütter, Väter, Begleitpersonen in Ludwigsburg",
-      "date_start": "2027-04-09",
-      "source": "labyrinth"
-    },
-    {
-      "id": "e8285d74d42e8f41",
-      "title": "Pfingstferienworkshop: Hip-Hop Streetdance Kids für Kinder von 8-9 Jahren in Ludwigsburg",
-      "date_start": "2027-05-18",
-      "source": "labyrinth"
+      "id": "d64a9148c9eba98f",
+      "title": "Nachts im Schloss",
+      "date_start": "2027-10-15",
+      "source": "schloss"
     }
   ]
 }

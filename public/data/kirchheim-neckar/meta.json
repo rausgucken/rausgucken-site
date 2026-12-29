@@ -1,40 +1,44 @@
 {
-  "scraped_at": "2026-12-28T02:19:47.919943+01:00",
+  "scraped_at": "2026-12-29T02:18:29.284476+01:00",
   "city": "kirchheim-neckar",
-  "event_count": 84,
+  "event_count": 58,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
     "kirchheim-neckar_gemeinde"
   ],
   "source_counts": {
-    "kirchheim-neckar_gemeinde": 84
+    "kirchheim-neckar_gemeinde": 58
   },
   "sources_failed": [],
-  "data_hash": "6a37dc66005ac98c",
+  "data_hash": "1a813bb3d314d396",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 28.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 29.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "kirchheim-neckar_gemeinde": 0.93
   },
   "source_event_counts": {
-    "kirchheim-neckar_gemeinde": 84
+    "kirchheim-neckar_gemeinde": 58
   },
-  "count_drift_warnings": {},
+  "count_drift_warnings": {
+    "kirchheim-neckar_gemeinde": "Count drift: 58 vs historical avg 84"
+  },
   "quality_report": {
     "regression_pass_rate": 1.0,
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 8.7,
-    "runtime_delta_vs_baseline": -0.638,
+    "runtime_minutes": 20.5,
+    "runtime_delta_vs_baseline": -0.146,
     "source_health": {
       "kirchheim-neckar_gemeinde": 0.93
     },
-    "count_drift_warnings": {},
+    "count_drift_warnings": {
+      "kirchheim-neckar_gemeinde": "Count drift: 58 vs historical avg 84"
+    },
     "quarantined_sources": [],
-    "status": "warning",
-    "generated_at": "2026-12-28T05:09:37.341963+01:00"
+    "status": "healthy",
+    "generated_at": "2026-12-29T02:21:17.328317+01:00"
   }
 }

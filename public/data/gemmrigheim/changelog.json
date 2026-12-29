@@ -1,12 +1,31 @@
 {
-  "generated_at": "2026-12-28T02:19:07.089734+01:00",
+  "generated_at": "2026-12-29T02:17:29.620178+01:00",
   "city": "gemmrigheim",
   "sources": [
     "gemmrigheim_gemeinde"
   ],
-  "previous_run": "2026-12-27T02:14:25.077065+01:00",
+  "previous_run": "2026-12-28T02:19:07.797006+01:00",
   "count_added": 0,
-  "count_removed": 0,
+  "count_removed": 3,
   "added": [],
-  "removed": []
+  "removed": [
+    {
+      "id": "eeb1d2fd2967e4af",
+      "title": "Gemeinderatssitzung",
+      "date_start": "2027-01-25",
+      "source": "gemmrigheim_gemeinde"
+    },
+    {
+      "id": "6e8d71ab917031f0",
+      "title": "Gemeinderatssitzung",
+      "date_start": "2027-02-22",
+      "source": "gemmrigheim_gemeinde"
+    },
+    {
+      "id": "eaf6e6db469961d1",
+      "title": "Gemeinderatssitzung",
+      "date_start": "2027-03-22",
+      "source": "gemmrigheim_gemeinde"
+    }
+  ]
 }
