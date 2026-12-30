@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-29T02:11:56.405786+01:00",
+  "generated_at": "2026-12-30T02:12:07.613417+01:00",
   "city": "asperg",
   "sources": [
-    "asperg_veranstaltungen",
     "schwaben_buehne",
+    "asperg_veranstaltungen",
     "glasperlenspiel"
   ],
-  "previous_run": "2026-12-28T02:11:23.313944+01:00",
-  "count_added": 14,
-  "count_removed": 5,
+  "previous_run": "2026-12-29T02:11:57.109931+01:00",
+  "count_added": 19,
+  "count_removed": 0,
   "added": [
     {
       "id": "0238795088f7808d",
@@ -89,18 +89,16 @@
       "source": "glasperlenspiel"
     },
     {
+      "id": "79a8dc9f685bd195",
+      "title": "Weihnachts-Mix",
+      "date_start": "2026-12-28",
+      "source": "glasperlenspiel"
+    },
+    {
       "id": "0b1f1d7d1c33925a",
       "title": "Weihnachts-Mix mit Frl. Wommy Wonder",
       "date_start": "2026-12-24",
       "source": "glasperlenspiel"
-    }
-  ],
-  "removed": [
-    {
-      "id": "b8dc50b5011e2833",
-      "title": "Kabarett - Fräulein Wommy Wonder: Weihnachts-Spezial 2026",
-      "date_start": "2026-12-28",
-      "source": "asperg_veranstaltungen"
     },
     {
       "id": "f5bc55e33acd36ed",
@@ -126,5 +124,6 @@
       "date_start": "2027-12-12",
       "source": "asperg_veranstaltungen"
     }
-  ]
+  ],
+  "removed": []
 }

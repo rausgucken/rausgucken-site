@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-29T02:11:57.109931+01:00",
+  "scraped_at": "2026-12-30T02:12:08.316671+01:00",
   "city": "asperg",
-  "event_count": 272,
+  "event_count": 276,
   "flagged_count": 0,
   "expired_count": 15,
   "sources_scraped": [
@@ -10,14 +10,14 @@
     "schwaben_buehne"
   ],
   "source_counts": {
-    "asperg_veranstaltungen": 200,
+    "asperg_veranstaltungen": 204,
     "glasperlenspiel": 68,
     "schwaben_buehne": 4
   },
   "sources_failed": [],
-  "data_hash": "c6dd04d8a4ccb30e",
+  "data_hash": "369f1ba72bc95b7d",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 29.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 30.12.2026. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "asperg_veranstaltungen": 1.0,
@@ -25,7 +25,7 @@
     "schwaben_buehne": 0.98
   },
   "source_event_counts": {
-    "asperg_veranstaltungen": 200,
+    "asperg_veranstaltungen": 204,
     "glasperlenspiel": 68,
     "schwaben_buehne": 4
   },
@@ -35,8 +35,8 @@
     "flagged_rate_current": 0.014,
     "flagged_rate_4week_avg": 0.014,
     "trend": "stable",
-    "runtime_minutes": 8.8,
-    "runtime_delta_vs_baseline": -0.633,
+    "runtime_minutes": 17.3,
+    "runtime_delta_vs_baseline": -0.279,
     "source_health": {
       "asperg_veranstaltungen": 1.0,
       "glasperlenspiel": 0.92,
@@ -45,6 +45,6 @@
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2026-12-29T05:09:31.028017+01:00"
+    "generated_at": "2026-12-30T02:17:53.078676+01:00"
   }
 }
