@@ -1,12 +1,26 @@
 {
-  "generated_at": "2026-12-30T02:12:13.359182+01:00",
+  "generated_at": "2026-12-31T02:12:18.065762+01:00",
   "city": "freiberg",
   "sources": [
     "freiberg_veranstaltungen"
   ],
-  "previous_run": "2026-12-29T02:12:02.883297+01:00",
-  "count_added": 0,
-  "count_removed": 0,
-  "added": [],
-  "removed": []
+  "previous_run": "2026-12-30T02:12:14.059550+01:00",
+  "count_added": 1,
+  "count_removed": 1,
+  "added": [
+    {
+      "id": "c6c007855436b15c",
+      "title": "Freiberger Wochenmarkt",
+      "date_start": "2027-07-31",
+      "source": "freiberg_veranstaltungen"
+    }
+  ],
+  "removed": [
+    {
+      "id": "aae35dae41d7ddd1",
+      "title": "Freiberger Wochenmarkt",
+      "date_start": "2026-12-30",
+      "source": "freiberg_veranstaltungen"
+    }
+  ]
 }
