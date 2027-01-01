@@ -1,7 +1,7 @@
 {
   "subset": "tomorrow",
-  "generated_at": "2026-12-31T06:00:02.493794+01:00",
-  "event_count": 2,
+  "generated_at": "2027-01-01T02:19:43.169872+01:00",
+  "event_count": 5,
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
   "events": [
     {
@@ -34,7 +34,7 @@
         5,
         6
       ],
-      "scraped_at": "2026-12-31T02:00:55.524330+01:00",
+      "scraped_at": "2027-01-01T02:00:47.607561+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
@@ -44,35 +44,122 @@
       "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/workshop-mini-kunst-lab-fuer-kinder-von-1-3-jahren-und-muetter-vaeter-2027-01-01-karl/"
     },
     {
-      "id": "67fc791737053184",
-      "title": "NEUJAHRSKONZERT – AKTUELL AUSVERKAUFT!",
-      "date_start": "2027-01-01",
+      "id": "4d9f88aa79a4a23c",
+      "title": "Kinderkino: Mein Freund Barry",
+      "date_start": "2027-01-02",
       "date_end": null,
-      "time": "16",
-      "description": "Bei diesem Neujahrskonzert steht Live-Musik im Mittelpunkt. Angaben zu Programm und Mitwirkenden liegen derzeit nicht vor.",
-      "location": "Forum am Schlosspark",
+      "time": "14:00",
+      "description": "Ein Kinderfilm über die Freundschaft mit Barry wird im Caligari-Kino gezeigt.",
+      "location": "Caligari - Kino",
       "price": null,
       "age_min": null,
       "age_max": null,
-      "tags": [
-        "Musik"
-      ],
-      "link": "https://forum.ludwigsburg.de/site/Ludwigsburg-Forum-2024/node/23055517/zmdetail_523255343276/index.html",
-      "original_url": "https://forum.ludwigsburg.de/site/Ludwigsburg-Forum-2024/node/23055517/zmdetail_523255343276/index.html",
-      "source": "forum_schlosspark",
+      "tags": [],
+      "link": "https://www.kinokult.de/filme/mein-freund-barry.html",
+      "original_url": "https://www.kinokult.de/filme/mein-freund-barry.html",
+      "source": "ludwigsburg_stadt",
       "city": "ludwigsburg",
-      "slug": "neujahrskonzert-aktuell-ausverkauft-2027-01-01-foru",
+      "slug": "kinderkino-mein-freund-barry-2027-01-02-ludw",
       "weekdays": [
-        5
+        6
       ],
-      "scraped_at": "2026-12-31T02:03:42.097004+01:00",
+      "scraped_at": "2027-01-01T02:03:43.222828+01:00",
       "extraction_confidence": 1.0,
       "is_new": false,
       "is_booked_out": false,
       "sponsored": false,
       "editorial_tip": null,
-      "source_label": "Forum am Schlosspark Ludwigsburg",
-      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/neujahrskonzert-aktuell-ausverkauft-2027-01-01-foru/"
+      "source_label": "Stadt Ludwigsburg",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/kinderkino-mein-freund-barry-2027-01-02-ludw/"
+    },
+    {
+      "id": "0d68fe6b8755e956",
+      "title": "Geschichtsführung: Ludwigsburg auf einen Blick",
+      "date_start": "2027-01-02",
+      "date_end": null,
+      "time": "14:00",
+      "description": "Eine Führung durch Ludwigsburg bietet einen Überblick über die Geschichte der Stadt.",
+      "location": "Brunnen im mittleren Schlosshof des Residenzschlosses",
+      "price": null,
+      "age_min": null,
+      "age_max": null,
+      "tags": [
+        "Fuehrung"
+      ],
+      "link": "https://ludwigsburg-booking.inet-mainz.de/formular/uebersicht/15",
+      "original_url": "https://ludwigsburg-booking.inet-mainz.de/formular/uebersicht/15",
+      "source": "ludwigsburg_stadt",
+      "city": "ludwigsburg",
+      "slug": "geschichtsfuehrung-ludwigsburg-auf-einen-blick-2027-01-02-ludw",
+      "weekdays": [
+        6
+      ],
+      "scraped_at": "2027-01-01T02:03:43.223133+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": false,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Stadt Ludwigsburg",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/geschichtsfuehrung-ludwigsburg-auf-einen-blick-2027-01-02-ludw/"
+    },
+    {
+      "id": "a6e37a96ed4f3c82",
+      "title": "Nein zur Bezahlkarte – Geflüchteten Bargeld wieder zugänglich machen",
+      "date_start": "2027-01-02",
+      "date_end": null,
+      "time": "14:00 - 16:00",
+      "description": "Bei dieser Veranstaltung im DemoZ Ludwigsburg geht es um die Bezahlkarte für Geflüchtete, die als Alternative zu Bargeld eingeführt wird. Die Initiative versteht sich als solidarische Aktion in der Stadt und im Landkreis und fordert, Geflüchteten wieder einen unkomplizierten Zugang zu Bargeld zu ermöglichen.",
+      "location": "DemoZ Ludwigsburg",
+      "price": "Kostenlos",
+      "age_min": null,
+      "age_max": null,
+      "tags": [],
+      "link": "https://www.demoz-lb.de/event/tauschaktion-bargeld-gegen-gutscheine-va45/",
+      "original_url": "https://www.demoz-lb.de/event/tauschaktion-bargeld-gegen-gutscheine-va45/",
+      "source": "demokratisches_zentrum",
+      "city": "ludwigsburg",
+      "slug": "nein-zur-bezahlkarte-gefluechteten-bargeld-wieder-zugaenglich-machen-2027-01-02-demo",
+      "weekdays": [
+        6
+      ],
+      "scraped_at": "2027-01-01T02:03:38.403663+01:00",
+      "extraction_confidence": 0.6,
+      "is_new": false,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Demokratisches Zentrum Ludwigsburg",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/nein-zur-bezahlkarte-gefluechteten-bargeld-wieder-zugaenglich-machen-2027-01-02-demo/"
+    },
+    {
+      "id": "1cd2790733de9474",
+      "title": "MHP RIESEN vs. RASTA Vechta",
+      "date_start": "2027-01-02",
+      "date_end": null,
+      "time": "18:30",
+      "description": "Ein Basketballspiel zwischen den MHP RIESEN und Rasta Vechta steht an.",
+      "location": "<b>MHP</b>Arena",
+      "price": null,
+      "age_min": null,
+      "age_max": null,
+      "tags": [],
+      "link": "https://www.ludwigsburg.de/site/Ludwigsburg-Internet-2020/node/16990284/zmdetail_523257788950/index.html",
+      "original_url": "https://www.ludwigsburg.de/site/Ludwigsburg-Internet-2020/node/16990284/zmdetail_523257788950/index.html",
+      "source": "ludwigsburg_stadt",
+      "city": "ludwigsburg",
+      "slug": "mhp-riesen-vs-rasta-vechta-2027-01-02-ludw",
+      "weekdays": [
+        6
+      ],
+      "scraped_at": "2027-01-01T02:03:43.223186+01:00",
+      "extraction_confidence": 1.0,
+      "is_new": false,
+      "is_booked_out": false,
+      "sponsored": false,
+      "editorial_tip": null,
+      "source_label": "Stadt Ludwigsburg",
+      "canonical_url": "https://www.rausgucken.de/ludwigsburg/events/mhp-riesen-vs-rasta-vechta-2027-01-02-ludw/"
     }
   ]
 }

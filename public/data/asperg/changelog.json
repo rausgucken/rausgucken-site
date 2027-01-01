@@ -1,14 +1,21 @@
 {
-  "generated_at": "2026-12-31T02:12:06.149175+01:00",
+  "generated_at": "2027-01-01T02:12:15.115560+01:00",
   "city": "asperg",
   "sources": [
+    "glasperlenspiel",
     "asperg_veranstaltungen",
-    "schwaben_buehne",
-    "glasperlenspiel"
+    "schwaben_buehne"
   ],
-  "previous_run": "2026-12-30T02:12:08.316671+01:00",
+  "previous_run": "2026-12-31T02:12:06.848589+01:00",
   "count_added": 0,
-  "count_removed": 0,
+  "count_removed": 1,
   "added": [],
-  "removed": []
+  "removed": [
+    {
+      "id": "d011ad44b67aae96",
+      "title": "Wochenmarkt",
+      "date_start": "2026-12-31",
+      "source": "asperg_veranstaltungen"
+    }
+  ]
 }

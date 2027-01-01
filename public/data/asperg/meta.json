@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-31T02:12:06.848589+01:00",
+  "scraped_at": "2027-01-01T02:12:15.829684+01:00",
   "city": "asperg",
-  "event_count": 276,
+  "event_count": 275,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
@@ -10,14 +10,14 @@
     "schwaben_buehne"
   ],
   "source_counts": {
-    "asperg_veranstaltungen": 204,
+    "asperg_veranstaltungen": 203,
     "glasperlenspiel": 68,
     "schwaben_buehne": 4
   },
   "sources_failed": [],
-  "data_hash": "2238b41d1392c519",
+  "data_hash": "975ce46090db9844",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 31.12.2026. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 01.01.2027. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "asperg_veranstaltungen": 1.0,
@@ -25,7 +25,7 @@
     "schwaben_buehne": 0.98
   },
   "source_event_counts": {
-    "asperg_veranstaltungen": 204,
+    "asperg_veranstaltungen": 203,
     "glasperlenspiel": 68,
     "schwaben_buehne": 4
   },
@@ -35,8 +35,8 @@
     "flagged_rate_current": 0.014,
     "flagged_rate_4week_avg": 0.014,
     "trend": "stable",
-    "runtime_minutes": 29.9,
-    "runtime_delta_vs_baseline": 0.246,
+    "runtime_minutes": 22.8,
+    "runtime_delta_vs_baseline": -0.05,
     "source_health": {
       "asperg_veranstaltungen": 1.0,
       "glasperlenspiel": 0.92,
@@ -44,7 +44,7 @@
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
-    "status": "warning",
-    "generated_at": "2026-12-31T02:30:29.993490+01:00"
+    "status": "healthy",
+    "generated_at": "2027-01-01T02:23:21.940862+01:00"
   }
 }

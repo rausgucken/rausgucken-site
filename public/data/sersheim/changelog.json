@@ -1,17 +1,30 @@
 {
-  "generated_at": "2026-12-31T02:17:53.551632+01:00",
+  "generated_at": "2027-01-01T02:20:59.571205+01:00",
   "city": "sersheim",
   "sources": [
     "sersheim_gemeinde"
   ],
-  "previous_run": "2026-12-30T02:16:29.832411+01:00",
-  "count_added": 0,
-  "count_removed": 1,
-  "added": [],
-  "removed": [
+  "previous_run": "2026-12-31T02:17:54.246895+01:00",
+  "count_added": 1,
+  "count_removed": 2,
+  "added": [
     {
       "id": "11337e3f341443e5",
       "title": "Hauptversammlung",
+      "date_start": "2027-03-11",
+      "source": "sersheim_gemeinde"
+    }
+  ],
+  "removed": [
+    {
+      "id": "cc9909f97b109682",
+      "title": "Silvester-Hocketse",
+      "date_start": "2026-12-31",
+      "source": "sersheim_gemeinde"
+    },
+    {
+      "id": "53e6eaaefd85221a",
+      "title": "Socken stricken",
       "date_start": "2027-03-11",
       "source": "sersheim_gemeinde"
     }
