@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2027-01-01T02:21:17.508473+01:00",
+  "scraped_at": "2027-01-02T02:15:35.300857+01:00",
   "city": "kirchheim-neckar",
   "event_count": 57,
   "flagged_count": 0,
@@ -11,9 +11,9 @@
     "kirchheim-neckar_gemeinde": 57
   },
   "sources_failed": [],
-  "data_hash": "730d41da0af70cfd",
+  "data_hash": "aa3bde2a80094d1c",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 01.01.2027. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 02.01.2027. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "kirchheim-neckar_gemeinde": 0.93
@@ -27,14 +27,14 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 22.8,
-    "runtime_delta_vs_baseline": -0.05,
+    "runtime_minutes": 16.4,
+    "runtime_delta_vs_baseline": -0.317,
     "source_health": {
       "kirchheim-neckar_gemeinde": 0.93
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
-    "status": "healthy",
-    "generated_at": "2027-01-01T02:23:33.958958+01:00"
+    "status": "warning",
+    "generated_at": "2027-01-02T02:17:13.355705+01:00"
   }
 }

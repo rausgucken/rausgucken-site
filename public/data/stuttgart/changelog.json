@@ -1,635 +1,203 @@
 {
-  "generated_at": "2027-01-01T02:22:41.020773+01:00",
+  "generated_at": "2027-01-02T02:16:14.669486+01:00",
   "city": "stuttgart",
   "sources": [
-    "werkstatthaus",
     "linkes_zentrum_lilo_hermann",
+    "werkstatthaus",
     "schwarzer_keiler",
     "stadtbibliothek_stuttgart",
     "stuttgart_master_feed_index"
   ],
-  "previous_run": "2026-12-31T02:29:53.405807+01:00",
-  "count_added": 74,
-  "count_removed": 29,
+  "previous_run": "2027-01-01T02:22:41.761162+01:00",
+  "count_added": 26,
+  "count_removed": 5,
   "added": [
     {
-      "id": "dd2abb2b1380bc8c",
-      "title": "Kulinarischer Spaziergang Stuttgart West",
-      "date_start": "2027-02-20",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "c4d3548bbe9a6185",
-      "title": "Kulinarischer Spaziergang Ost",
-      "date_start": "2027-03-12",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "d967a880d9c39782",
-      "title": "Bachfest goes Steinway: Piano Sessions",
-      "date_start": "2027-03-13",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "e310c98a3c1b45be",
-      "title": "Frühjahrskonzert Paulus Symphonie Orchester",
-      "date_start": "2027-03-13",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "1bcc73f687d941c8",
-      "title": "Opium fürs Volk - Die Toten Hosen Tribute Band",
-      "date_start": "2027-03-13",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "24ac410a84d181b0",
-      "title": "Literaturkonzert: Lebensfuge – Hommage an Zuzana Růžičková",
-      "date_start": "2027-03-13",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "40a92c14f2c69153",
-      "title": "Chormusik zur Fastenzeit",
-      "date_start": "2027-03-13",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "2af12d292dc257bb",
-      "title": "Nightfever - Gebet, Gespräch, Musik",
-      "date_start": "2027-03-13",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "d6d04329e6d9e617",
-      "title": "Bowling: Blau Weiss 84 Stuttgart - BC 99 Ingelheim",
-      "date_start": "2027-03-14",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "b7a58438e3ce04f6",
-      "title": "Bowling: KV Stuttgart - BC Blau Gelb Frankfurt",
-      "date_start": "2027-03-14",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "72a50cf3389133fb",
-      "title": "Frühjahrskonzert Paulus Symphonie Orchester",
-      "date_start": "2027-03-14",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "18abdf8006b36a6e",
-      "title": "JSB Ensemble Finale: Matthäus-Passion",
-      "date_start": "2027-03-14",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "e871b941fe1944f1",
-      "title": "Osterfest bei Pettersson und Findus",
-      "date_start": "2027-03-14",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "d6f0dba7d96253ed",
-      "title": "Osterfest bei Pettersson und Findus",
-      "date_start": "2027-03-27",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "474490386f3431ee",
-      "title": "Neue Lieder zur Fastenzeit",
-      "date_start": "2027-03-14",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "02a311a0d6d7ab9a",
-      "title": "Jazz in der Dürnitz: Irregular Pearls",
-      "date_start": "2027-03-15",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "a44b50dca08dcc46",
-      "title": "Age of Passion: Lachrimae-Tango für Gamben & Bandoneon",
-      "date_start": "2027-03-16",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "19e62d0b4dc36062",
-      "title": "Mitmachkonzert: Die geheimnisvolle Truhe",
-      "date_start": "2027-03-16",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "371af7d0ae1a9fba",
-      "title": "Mitmachkonzert: Die geheimnisvolle Truhe",
-      "date_start": "2027-03-17",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "ebfd43f5e3ae71e4",
-      "title": "Mitmachkonzert: Die geheimnisvolle Truhe",
-      "date_start": "2027-03-17",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "58adf6a05cf827b6",
-      "title": "Mitmachkonzert: Die geheimnisvolle Truhe",
-      "date_start": "2027-03-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "20b16aee8ce8a16d",
-      "title": "Mitmachkonzert: Die geheimnisvolle Truhe",
-      "date_start": "2027-03-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "c140ad77adaed308",
-      "title": "Demokratie entdecken: Blick hinter die Kulissen des Finanzamts Stuttgart I",
-      "date_start": "2027-03-16",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "f1b1fe4af6c24aa4",
-      "title": "Familienforschung im Stadtarchiv",
-      "date_start": "2027-03-16",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "71025e704b26b8bb",
-      "title": "Adam Ben Ezra DUO // BIX TIPP",
-      "date_start": "2027-03-17",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "3a98b9b23c75982a",
-      "title": "Ernesto Hase hat ein Loch in der Tasche",
-      "date_start": "2027-03-17",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "61ac72177774196a",
-      "title": "Ernesto Hase hat ein Loch in der Tasche",
-      "date_start": "2027-03-19",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "3659fe835ae237f7",
-      "title": "Ernesto Hase hat ein Loch in der Tasche",
-      "date_start": "2027-04-03",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "9960fc34f0a08364",
-      "title": "Ernesto Hase hat ein Loch in der Tasche",
-      "date_start": "2027-04-04",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "6c9094b46797e48b",
-      "title": "Musikalischer Salon: Bach und die Schumanns",
-      "date_start": "2027-03-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "d8dd8d1748c0c792",
-      "title": "Orchesterkonzert",
-      "date_start": "2027-03-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "2b49e7b3dd17afc5",
-      "title": "Orchesterkonzert",
-      "date_start": "2027-03-19",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "38b5461e2126803a",
-      "title": "Musikalischer Salon – Bach und die Schumanns – Gespräch und Konzert",
-      "date_start": "2027-03-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "a2c6a2c54b627dd9",
-      "title": "Spiritualität im Alltag. Gelebter Islam der Sufis",
-      "date_start": "2027-03-18",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "93d8182063d07e2c",
-      "title": "Kammerchor des Helmholtz-Gymnasiums Karlsruhe / Stephan Aufenanger",
-      "date_start": "2027-03-19",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "34a227f26b0d561a",
-      "title": "Sieben letzte Worte",
-      "date_start": "2027-03-19",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "ca45e2ad05de451b",
-      "title": "Warte, bis es dunkel ist",
-      "date_start": "2027-03-19",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "c0c905e2d4728379",
-      "title": "Warte, bis es dunkel ist",
+      "id": "1b6c21a9575b570f",
+      "title": "Mayumi Hirasaki & Friends: Bach hautnah",
       "date_start": "2027-03-20",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "9c5472c629f046d4",
-      "title": "Warte, bis es dunkel ist",
+      "id": "4efee605025042f0",
+      "title": "DORIS REICHENAUER – „Jetzt isst er sogar Brokkoli“",
+      "date_start": "2027-03-20",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "1e7912b65ffc8069",
+      "title": "Quellentour durch Berg und Cannstatt",
+      "date_start": "2027-03-20",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "10b93fa6339bad01",
+      "title": "Hölderlin`s Geburtstag – Ein idealistischer Stadtspaziergang mit Frank Ackermann",
+      "date_start": "2027-03-20",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "4322566fdac7fb67",
+      "title": "Neugierig auf Stuttgart: Die Wunderkammer der Herzöge",
+      "date_start": "2027-03-20",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "1b2c0890b15afdae",
+      "title": "Snooker: BC Stuttgart - 1. SC Schwalbach",
+      "date_start": "2027-03-21",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "b6059cd9b519a753",
+      "title": "Palmsonntagskonzert - Peace I Leave With You",
+      "date_start": "2027-03-21",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "f272494289b24d77",
+      "title": "J.S. Bach Johannes-Passion BWV 245",
+      "date_start": "2027-03-21",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "fecd893e1fccafe5",
+      "title": "N`goni – Die westafrikanische Rhythmus-Harfe",
+      "date_start": "2027-03-21",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "606413042d5a7f9a",
+      "title": "5. Sinfoniekonzert",
+      "date_start": "2027-03-21",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "c9bb6524244a4549",
+      "title": "5. Sinfoniekonzert",
+      "date_start": "2027-03-22",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "808540cf1bde52d1",
+      "title": "Bach/Schumann Johannes-Passion",
+      "date_start": "2027-03-21",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "16161c5a0aecb3c8",
+      "title": "Best of Musicals - Highlights aus über 20 Musicals",
+      "date_start": "2027-03-21",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "8f584cc57f6ea2bc",
+      "title": "Stadtlust statt Stadtfrust: Was Orte zum Begegnen brauchen",
+      "date_start": "2027-03-22",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "1ab25d6ac76c037b",
+      "title": "DIE GROSSE REIHE #5 - Tempo, Tempo!",
+      "date_start": "2027-03-23",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "dd55fb6d9008f5e9",
+      "title": "Cajon - für Anfänger und Wiedereinsteiger",
+      "date_start": "2027-03-23",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "e19a79678aee9533",
+      "title": "Werner Acker Organ Trio // Souljazz, Jazz, Rhythm & Blues",
       "date_start": "2027-03-24",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "ef1564a52e861d10",
-      "title": "Warte, bis es dunkel ist",
+      "id": "faeb0df0de029da6",
+      "title": "Klaus Graf Jazz Quartett feat. Volker Engelberth",
       "date_start": "2027-03-25",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "401531f31be07046",
-      "title": "Warte, bis es dunkel ist",
+      "id": "b83289bbb9c5386d",
+      "title": "Staubfrau",
+      "date_start": "2027-03-25",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "55d0440fba9a8187",
+      "title": "Abendmahlfeier",
+      "date_start": "2027-03-25",
+      "source": "stuttgart_master_feed_index"
+    },
+    {
+      "id": "1243e84d957224ca",
+      "title": "VIA CRUCIS - Der Weg des Leidens - der Weg des Lebens",
       "date_start": "2027-03-26",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "0ffdcc9f515a4d45",
-      "title": "Warte, bis es dunkel ist",
-      "date_start": "2027-03-27",
+      "id": "9e834c9a170bddcb",
+      "title": "Musik zur Todesstunde Jesu",
+      "date_start": "2027-03-26",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "30bdfe94435e7e74",
-      "title": "Warte, bis es dunkel ist",
-      "date_start": "2027-03-27",
+      "id": "9dfe0643a590a095",
+      "title": "Antonín Dvořák: Requiem op. 89",
+      "date_start": "2027-03-26",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "91e0c21345e795c4",
-      "title": "Warte, bis es dunkel ist",
-      "date_start": "2027-03-30",
+      "id": "9e3de53331ae5ff2",
+      "title": "Band in the BIX // night of ballads and blues",
+      "date_start": "2027-03-26",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "2352be758e2556cf",
-      "title": "Warte, bis es dunkel ist",
-      "date_start": "2027-03-31",
+      "id": "7f965a857fb9af71",
+      "title": "Feier vom Leiden und Sterben Christi, Albanische Gemeinde",
+      "date_start": "2027-03-26",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "bc869c4d40c7d3ee",
-      "title": "Warte, bis es dunkel ist",
-      "date_start": "2027-04-01",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "b20ce1bc99ddc9c5",
-      "title": "Warte, bis es dunkel ist",
-      "date_start": "2027-04-02",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "e1831e00592da7b8",
-      "title": "Warte, bis es dunkel ist",
-      "date_start": "2027-04-03",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "2edf7c98a63a4e9b",
-      "title": "Warte, bis es dunkel ist",
-      "date_start": "2027-04-04",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "c769b268c7e89738",
-      "title": "Warte, bis es dunkel ist",
-      "date_start": "2027-04-06",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "ad22db0e235a0d29",
-      "title": "Warte, bis es dunkel ist",
-      "date_start": "2027-04-07",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "fe323621e374157a",
-      "title": "Warte, bis es dunkel ist",
-      "date_start": "2027-04-08",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "c6b1175139ff4b71",
-      "title": "Warte, bis es dunkel ist",
-      "date_start": "2027-04-09",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "9a3f47b2bbf0f452",
-      "title": "Warte, bis es dunkel ist",
-      "date_start": "2027-04-10",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "e65c30a412dc84d4",
-      "title": "Warte, bis es dunkel ist",
-      "date_start": "2027-04-10",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "c5adb1703bb75152",
-      "title": "Warte, bis es dunkel ist",
-      "date_start": "2027-04-13",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "3595b036df092578",
-      "title": "Warte, bis es dunkel ist",
-      "date_start": "2027-04-14",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "ae6c6bcc21875608",
-      "title": "Warte, bis es dunkel ist",
-      "date_start": "2027-04-15",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "729f2d39fb79ec15",
-      "title": "Warte, bis es dunkel ist",
-      "date_start": "2027-04-16",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "2ab0996219f9cfa1",
-      "title": "Warte, bis es dunkel ist",
-      "date_start": "2027-04-17",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "e5705056bfeefb40",
-      "title": "Warte, bis es dunkel ist",
-      "date_start": "2027-04-17",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "bd6eafb472d5b4e9",
-      "title": "Warte, bis es dunkel ist",
-      "date_start": "2027-04-19",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "253a20f71ca49912",
-      "title": "Warte, bis es dunkel ist",
-      "date_start": "2027-04-20",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "5274ba05650426f1",
-      "title": "Warte, bis es dunkel ist",
-      "date_start": "2027-04-21",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "71a8c3fef69d7c06",
-      "title": "Warte, bis es dunkel ist",
-      "date_start": "2027-04-22",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "0fd15a4127df1495",
-      "title": "Warte, bis es dunkel ist",
-      "date_start": "2027-04-23",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "3a7521eb5d137f31",
-      "title": "Warte, bis es dunkel ist",
-      "date_start": "2027-04-24",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "2f3e8139ed1f453c",
-      "title": "Erschütterungen",
-      "date_start": "2027-03-19",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "b931fb5cd9f35d57",
-      "title": "Kulinarischer Spaziergang durch das Hospitalviertel",
-      "date_start": "2027-03-19",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "e83fcf272f2e5de8",
-      "title": "Lange Nacht der Museen - 175 Jahre Feuerwehr Stuttgart: Geschichte hautnah erleben",
-      "date_start": "2027-03-20",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "384a84415d785854",
-      "title": "Snooker: BC Stuttgart - BC Frankfurt",
-      "date_start": "2027-03-20",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "542717c3d6762695",
-      "title": "Chorkonzert",
-      "date_start": "2027-03-20",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "8f90cf0ddbbf52e2",
-      "title": "GEORG FRIEDRICH HÄNDEL: CÄCILIENODE und LAUDATE PUERI",
-      "date_start": "2027-03-20",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "10eac015df9a40c4",
-      "title": "Lange Nacht der Museen: Tamar Halperin",
-      "date_start": "2027-03-20",
+      "id": "d8e3b15e0f011b71",
+      "title": "Karliturgie mit dem Kirchenchor",
+      "date_start": "2027-03-26",
       "source": "stuttgart_master_feed_index"
     }
   ],
   "removed": [
     {
-      "id": "b821d05fc8d2a31e",
-      "title": "Silveterlauf Hofen 2026",
-      "date_start": "2026-12-31",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "b461972977bc9f17",
-      "title": "34. Stuttgarter Silvesterlauf",
-      "date_start": "2026-12-31",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "6f2261d340073282",
-      "title": "Der Nussknacker - Grand Classic Ballet - Die traditionelle Wintertournee",
-      "date_start": "2026-12-31",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "a7262250c8286b3f",
+      "id": "8e4f05ed57f5c80f",
       "title": "Es klopft bei Wanja in der Nacht",
-      "date_start": "2026-12-31",
+      "date_start": "2027-01-01",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "400f920db36f8bbf",
-      "title": "Die Drei von der Tankstelle",
-      "date_start": "2026-12-31",
+      "id": "230e8034a5a0414c",
+      "title": "Neujahrskonzert",
+      "date_start": "2027-01-01",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "b561ce66205c03a8",
-      "title": "Ziemlich beste Freunde",
-      "date_start": "2026-12-31",
+      "id": "1f703c1b8df6257d",
+      "title": "Kneipe „Cafe Südstern“",
+      "date_start": "2027-01-01",
+      "source": "linkes_zentrum_lilo_hermann"
+    },
+    {
+      "id": "394928c9f8a3d12e",
+      "title": "Stuttgarter Philharmoniker / Kolsimcha: Neujahrskonzert – Von Athen nach Granada",
+      "date_start": "2027-01-01",
       "source": "stuttgart_master_feed_index"
     },
     {
-      "id": "30b0fedbd7da52ca",
-      "title": "Altjahresfeier in der ev. Versöhnungskirche",
-      "date_start": "2026-12-31",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "59d8744bd0409f94",
-      "title": "Silvesterkonzert 2026",
-      "date_start": "2026-12-31",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "f2b2fb187f744c2b",
-      "title": "Die sieben Schwaben",
-      "date_start": "2026-12-31",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "09a2967ebb97efc3",
-      "title": "50 Jahr blondes Haar",
-      "date_start": "2026-12-31",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "e98272bdbc766933",
-      "title": "Dinner for One - Miss Sophies 90. Geburtstag",
-      "date_start": "2026-12-31",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "8073aad74189f858",
-      "title": "Schwanensee - Grand Classic Ballet - Die traditionelle Wintertournee",
-      "date_start": "2026-12-31",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "67d6f60abfc511ad",
-      "title": "Ginger Bread House",
-      "date_start": "2026-12-31",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "97a60b3e2d125d34",
-      "title": "Jahresschluss in St. Fidelis",
-      "date_start": "2026-12-31",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "6899143308a577f7",
-      "title": "Liebgewonnenes zu Silvester",
-      "date_start": "2026-12-31",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "35fab117cc0702e6",
-      "title": "Konzertante Silvesterandacht mit Orgel und Blasinstrumenten",
-      "date_start": "2026-12-31",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "d360d4ab62620a78",
-      "title": "Silvester 2026: Das kalte Herz",
-      "date_start": "2026-12-31",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "1913bda1aadcc1f1",
-      "title": "Konfetti! Ein Zauberabend für politisch Verwirrte (von Ingrid Lausund)",
-      "date_start": "2026-12-31",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "decb74a5da83411d",
-      "title": "Silvester Party – Sinnvoll Feiern im buddhistischen Meditationszentrum",
-      "date_start": "2026-12-31",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "9da8826658e68dce",
-      "title": "Die Drei von der Tankstelle",
-      "date_start": "2026-12-31",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "590d0440c130a6b1",
-      "title": "Ziemlich beste Freunde",
-      "date_start": "2026-12-31",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "07ba8fc358dfa6a2",
-      "title": "Die sieben Schwaben",
-      "date_start": "2026-12-31",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "b0b2f64980b99dff",
-      "title": "\"HAUTNAH III - Jenseits des Fassbaren\"",
-      "date_start": "2026-12-31",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "1ce015f73f839fcd",
-      "title": "TOCCATA - ein Feuerwerk der Orgelmusik",
-      "date_start": "2026-12-31",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "3a72f8b2e2eb9ce3",
-      "title": "Jahresabschlussmeditation",
-      "date_start": "2026-12-31",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "68076c80d964130b",
-      "title": "Silvester 2026: Das kalte Herz",
-      "date_start": "2026-12-31",
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "46486135709e8ae3",
-      "title": "Silvester Party 2026",
-      "date_start": "2026-12-31",
-      "source": "schwarzer_keiler"
-    },
-    {
-      "id": "4a96da1f00f6a920",
-      "title": "„Die doppelte Lücke“",
-      "date_start": null,
-      "source": "stuttgart_master_feed_index"
-    },
-    {
-      "id": "bc68bc16a8f03c0e",
-      "title": "Digital im Alter",
-      "date_start": null,
+      "id": "8d31fb063a02b4bd",
+      "title": "Der Nussknacker - Grand Classic Ballet - Die traditionelle Wintertournee",
+      "date_start": "2027-01-01",
       "source": "stuttgart_master_feed_index"
     }
   ]

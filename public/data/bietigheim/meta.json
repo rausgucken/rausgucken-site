@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2027-01-01T02:14:52.935431+01:00",
+  "scraped_at": "2027-01-02T02:12:30.961305+01:00",
   "city": "bietigheim",
-  "event_count": 267,
+  "event_count": 266,
   "flagged_count": 0,
   "expired_count": 0,
   "sources_scraped": [
@@ -9,37 +9,37 @@
     "bietigheim_galerie"
   ],
   "source_counts": {
-    "bietigheim_galerie": 50,
-    "bietigheim": 217
+    "bietigheim": 221,
+    "bietigheim_galerie": 45
   },
   "sources_failed": [],
-  "data_hash": "c3eea67dbcd65bf8",
+  "data_hash": "7cef30fedd1baf1f",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 01.01.2027. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 02.01.2027. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
-    "bietigheim_galerie": 0.82,
-    "bietigheim": 1.0
+    "bietigheim": 1.0,
+    "bietigheim_galerie": 0.82
   },
   "source_event_counts": {
-    "bietigheim_galerie": 50,
-    "bietigheim": 217
+    "bietigheim": 221,
+    "bietigheim_galerie": 45
   },
   "count_drift_warnings": {},
   "quality_report": {
     "regression_pass_rate": 1.0,
-    "flagged_rate_current": 0.018,
-    "flagged_rate_4week_avg": 0.0,
+    "flagged_rate_current": 0.004,
+    "flagged_rate_4week_avg": 0.004,
     "trend": "rising",
-    "runtime_minutes": 22.8,
-    "runtime_delta_vs_baseline": -0.05,
+    "runtime_minutes": 16.4,
+    "runtime_delta_vs_baseline": -0.317,
     "source_health": {
-      "bietigheim_galerie": 0.82,
-      "bietigheim": 1.0
+      "bietigheim": 1.0,
+      "bietigheim_galerie": 0.82
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
     "status": "warning",
-    "generated_at": "2027-01-01T02:23:24.062528+01:00"
+    "generated_at": "2027-01-02T02:17:03.540911+01:00"
   }
 }

@@ -1,77 +1,193 @@
 {
-  "generated_at": "2027-01-01T02:19:41.721330+01:00",
+  "generated_at": "2027-01-02T02:14:49.001255+01:00",
   "city": "ludwigsburg",
   "sources": [
-    "forum_schlosspark",
-    "musikhalle_lb",
-    "stabi",
-    "labyrinth",
     "karlskaserne_veranstaltungen",
+    "garnisonmuseum",
+    "museum",
+    "ludwigsburg_stadt",
+    "stabi",
+    "musikhalle_lb",
+    "schloss",
+    "labyrinth",
+    "forum_schlosspark",
     "karlskaserne_ausstellungen",
     "demokratisches_zentrum",
-    "ludwigsburg_stadt",
-    "schloss",
-    "museum",
-    "blueba",
-    "garnisonmuseum"
+    "blueba"
   ],
-  "previous_run": "2026-12-31T02:16:50.650662+01:00",
+  "previous_run": "2027-01-01T02:19:42.452624+01:00",
   "count_added": 17,
   "count_removed": 20,
   "added": [
     {
-      "id": "0753d25868ec2195",
-      "title": "Pfingstferienworkshop: Luftakrobatik-Ferienwerkstatt für Anfänger von 9-16 Jahren in Ludwigsburg",
+      "id": "2c15c7564a02e640",
+      "title": "Pfingstferienworkshop: Fantastische Zirkuswelt! für Kinder von 6-8 Jahren in Ludwigsburg",
       "date_start": "2027-05-18",
       "source": "karlskaserne_veranstaltungen"
     },
     {
-      "id": "c1baf6dfb222edcc",
-      "title": "Pfingstferienworkshop: Im Teich ist was los! für Kinder ab 6 Jahren in Ludwigsburg",
+      "id": "a27e06b5e112c196",
+      "title": "Pfingstferienworkshop: Contemporary Kids für Kinder von 6-9 Jahren in Ludwigsburg",
       "date_start": "2027-05-18",
       "source": "karlskaserne_veranstaltungen"
     },
     {
-      "id": "ddde3f0b398fbd7f",
-      "title": "Geisterjagd im Schloss",
-      "date_start": "2027-01-05",
+      "id": "ad729d1ccb09e529",
+      "title": "Workshop: Ein Feldhase aus Ton Keramikworkshop für Kinder ab 7 Jahren in Ludwigsburg",
+      "date_start": "2027-03-20",
+      "source": "labyrinth"
+    },
+    {
+      "id": "59ed9be05b83c245",
+      "title": "Osterferienworkshop: Kunst ist Spiel und Spiel ist Kunst! für Kinder von 6-10 Jahren in Ludwigsburg",
+      "date_start": "2027-03-24",
+      "source": "labyrinth"
+    },
+    {
+      "id": "529b894ad5b1fed0",
+      "title": "Workshop: Luftakrobatik-Werkstatt für Anfänger von 9-16 Jahren in Ludwigsburg",
+      "date_start": "2027-03-16",
+      "source": "labyrinth"
+    },
+    {
+      "id": "c0f57410e1a6de9f",
+      "title": "Workshop: Luftakrobatik-Werkstatt für Fortgeschrittene von 9-16 Jahren",
+      "date_start": "2027-03-16",
+      "source": "labyrinth"
+    },
+    {
+      "id": "b12ec192a99a0f83",
+      "title": "Workshop: Zirkus- und Stelzenlaufwerkstatt für Kinder von 8-12 Jahren in Ludwigsburg",
+      "date_start": "2027-03-20",
+      "source": "labyrinth"
+    },
+    {
+      "id": "34b893ab28104e45",
+      "title": "Osterferienworkshop: Zauberhafte Wundertiere für Kinder ab 8 Jahren in Ludwigsburg",
+      "date_start": "2027-03-24",
+      "source": "labyrinth"
+    },
+    {
+      "id": "4d73d610c57dc677",
+      "title": "Osterferienworkshop: Hinein in die für Kinder ab 8 Jahren",
+      "date_start": "2027-03-24",
+      "source": "labyrinth"
+    },
+    {
+      "id": "4711074cbb368487",
+      "title": "Osterferienworkshop: Ich habe Recht! für Kinder ab 10 Jahren in Ludwigsburg",
+      "date_start": "2027-03-24",
+      "source": "labyrinth"
+    },
+    {
+      "id": "84fc53ce3143e051",
+      "title": "Der Schatz des Herzogs",
+      "date_start": "2027-05-26",
       "source": "schloss"
     },
     {
-      "id": "35b240879485f5f0",
+      "id": "66cfd44fd474309a",
       "title": "Freifrau von Schwarzenfels",
-      "date_start": "2027-01-06",
+      "date_start": "2027-05-27",
       "source": "schloss"
     },
     {
-      "id": "7adbbd7526451a13",
-      "title": "Tiere im Schloss",
-      "date_start": "2027-05-24",
-      "source": "schloss"
-    },
-    {
-      "id": "993db2a68167b3fb",
-      "title": "Treppauf, treppab",
-      "date_start": "2027-05-25",
-      "source": "schloss"
-    },
-    {
-      "id": "792d88248d1c97f4",
+      "id": "63dcf9dbf1b92b9a",
       "title": "Württembergs First Ladies",
+      "date_start": "2027-05-27",
+      "source": "schloss"
+    },
+    {
+      "id": "51d462a856bb53db",
+      "title": "Geisterjagd im Schloss",
       "date_start": "2027-10-16",
       "source": "schloss"
     },
     {
-      "id": "58e2092cfe43f2f3",
-      "title": "Zwischen List und Lust",
-      "date_start": "2027-10-16",
+      "id": "de833f92d8fb30a7",
+      "title": "Von weißer Wäsche und bunten Geschichten",
+      "date_start": "2027-10-17",
       "source": "schloss"
     },
     {
-      "id": "7da13764bd83f56a",
-      "title": "Schaurig schön",
-      "date_start": "2027-10-16",
+      "id": "ca2689a16e971405",
+      "title": "Kaffee, Tee und Schokolade",
+      "date_start": "2027-10-17",
       "source": "schloss"
+    },
+    {
+      "id": "dc88aef59c1d2bfc",
+      "title": "Dr. Petra Schad: Häuserzauber – magische Praktiken zum Schutz von Haus und Bewohnern",
+      "date_start": "2027-01-14",
+      "source": "ludwigsburg_stadt"
+    }
+  ],
+  "removed": [
+    {
+      "id": "67fc791737053184",
+      "title": "NEUJAHRSKONZERT – AKTUELL AUSVERKAUFT!",
+      "date_start": "2027-01-01",
+      "source": "forum_schlosspark"
+    },
+    {
+      "id": "a206230887f1c216",
+      "title": "Alle seine Entlein",
+      "date_start": "2027-03-15",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "27ad689d05a9d5e1",
+      "title": "Alle seine Entlein",
+      "date_start": "2027-03-15",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "c34ea72ae84c24dc",
+      "title": "Workshop: Luftakrobatik-Werkstatt für Anfänger von 9-16 Jahren in Ludwigsburg",
+      "date_start": "2027-03-16",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "cab5e2fdb1599e2a",
+      "title": "Workshop: Luftakrobatik-Werkstatt für Fortgeschrittene von 9-16 Jahren",
+      "date_start": "2027-03-16",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "26136330590e54ee",
+      "title": "Workshop: Zirkus- und Stelzenlaufwerkstatt für Kinder von 8-12 Jahren in Ludwigsburg",
+      "date_start": "2027-03-20",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "e795d2583af00b7e",
+      "title": "Workshop: Ein Feldhase aus Ton Keramikworkshop für Kinder ab 7 Jahren in Ludwigsburg",
+      "date_start": "2027-03-20",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "58683210ce8fd230",
+      "title": "Osterferienworkshop: Hinein in die für Kinder ab 8 Jahren",
+      "date_start": "2027-03-24",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "70ebaa57335d9636",
+      "title": "Osterferienworkshop: Zauberhafte Wundertiere für Kinder ab 8 Jahren in Ludwigsburg",
+      "date_start": "2027-03-24",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "bf1f67bf56a8fdf5",
+      "title": "Osterferienworkshop: Kunst ist Spiel und Spiel ist Kunst! für Kinder von 6-10 Jahren in Ludwigsburg",
+      "date_start": "2027-03-24",
+      "source": "karlskaserne_veranstaltungen"
+    },
+    {
+      "id": "a4ebefae29e32b20",
+      "title": "Osterferienworkshop: Ich habe Recht! für Kinder ab 10 Jahren in Ludwigsburg",
+      "date_start": "2027-03-24",
+      "source": "karlskaserne_veranstaltungen"
     },
     {
       "id": "dd96a7781b1b0ddf",
@@ -80,167 +196,51 @@
       "source": "karlskaserne_veranstaltungen"
     },
     {
-      "id": "1059a3e755466cbe",
-      "title": "Osterferienworkshop: Die Sonnenkäferwiese für Kinder ab 4 Jahren in Bietigheim-Bissingen",
-      "date_start": "2027-03-30",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "922b7b59eafcfb57",
-      "title": "Offene Gründungswerkstatt",
-      "date_start": "2027-01-14",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "b3a1eba325cc15f8",
-      "title": "Treffpunkt Kino: Lügen über meine Mutter",
-      "date_start": "2027-01-14",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "c40b3f17a76d7068",
-      "title": "Storytime",
-      "date_start": "2027-01-14",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "b684ecc1d64ee265",
-      "title": "Storytime",
-      "date_start": "2027-01-14",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "f5b9960c979f9ef9",
-      "title": "Internationale Geschichteninsel auf Spanisch",
-      "date_start": "2027-01-14",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "30c6582e2b5f51e2",
-      "title": "Storytime",
-      "date_start": "2027-01-14",
-      "source": "ludwigsburg_stadt"
-    }
-  ],
-  "removed": [
-    {
-      "id": "4ebb0221684308d5",
-      "title": "HUNDERTWASSER ORIGINALGRAFIK AUSSTELLUNG",
-      "date_start": "2026-11-02",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "c431ea69b3b2a199",
-      "title": "Abschied von 2026",
-      "date_start": "2026-12-31",
-      "source": "demokratisches_zentrum"
-    },
-    {
-      "id": "2782e54aa547001c",
-      "title": "Zwischen List und Lust",
-      "date_start": "2026-12-31",
-      "source": "schloss"
-    },
-    {
-      "id": "07ffbc3c6954ce8b",
-      "title": "Das Silvesterkonzert der Berliner Philharmoniker",
-      "date_start": "2026-12-31",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "26a52d9d88a06a3a",
-      "title": "Silvesterkonzert der Berliner Philharmoniker live im Kino",
-      "date_start": "2026-12-31",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "0106e4251452c5cb",
-      "title": "Dinner for One - Express",
-      "date_start": "2026-12-31",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "d1f6fd5f4c73a0c6",
-      "title": "Dinner for One - Express",
-      "date_start": "2026-12-31",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "6e1c2187786ed91f",
-      "title": "Dinner for One - Express",
-      "date_start": "2026-12-31",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "b4a6e23f242d6056",
-      "title": "Dinner for One - Express",
-      "date_start": "2026-12-31",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "4e070e9e6d2b7be4",
-      "title": "Dinner for One - Express",
-      "date_start": "2026-12-31",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "7b2dce11d1408307",
-      "title": "Dinner for One - Express",
-      "date_start": "2026-12-31",
-      "source": "ludwigsburg_stadt"
-    },
-    {
-      "id": "ebd5fddf5e06bd11",
-      "title": "Osterferienworkshop: Endlich Frühling! Malen und Gestalten für Kinder ab 6 Jahren in Bietigheim-Bissingen",
-      "date_start": "2027-03-24",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "4c259732c1d42f73",
-      "title": "Osterferienworkshop: Dampflokomotive für Kinder ab 6 Jahren in Bietigheim-Bissingen",
-      "date_start": "2027-03-30",
-      "source": "karlskaserne_veranstaltungen"
-    },
-    {
-      "id": "c5e0c3941d978d3b",
-      "title": "Pfingstferienworkshop: Im Teich ist was los! für Kinder ab 6 Jahren in Ludwigsburg",
+      "id": "78d13cc32551d062",
+      "title": "Pfingstferienworkshop: Contemporary Kids für Kinder von 6-9 Jahren in Ludwigsburg",
       "date_start": "2027-05-18",
       "source": "labyrinth"
     },
     {
-      "id": "d9784f3827b649b4",
-      "title": "Pfingstferienworkshop: Luftakrobatik-Ferienwerkstatt für Anfänger von 9-16 Jahren in Ludwigsburg",
+      "id": "a267d03b33829b82",
+      "title": "Pfingstferienworkshop: Fantastische Zirkuswelt! für Kinder von 6-8 Jahren in Ludwigsburg",
       "date_start": "2027-05-18",
       "source": "labyrinth"
     },
     {
-      "id": "0c7082890ae37f4b",
-      "title": "Mission Schlossbau: Baumeister gesucht!",
-      "date_start": "2027-05-21",
+      "id": "c28e4d0eaf0a1ab9",
+      "title": "Führung durch das Schlosstheater",
+      "date_start": "2027-05-22",
       "source": "schloss"
     },
     {
-      "id": "a2bec6d7f33ac3e9",
-      "title": "Blick hinter die Kulissen",
-      "date_start": "2027-05-21",
+      "id": "a460b4a54fe568a5",
+      "title": "Caché = verborgen",
+      "date_start": "2027-05-22",
       "source": "schloss"
     },
     {
-      "id": "756c01c098320b0c",
-      "title": "Vom Alltag einer herzoglichen Hofdame",
-      "date_start": "2027-10-09",
+      "id": "5629faf6452754e6",
+      "title": "Freifrau von Schwarzenfels",
+      "date_start": "2027-05-22",
       "source": "schloss"
     },
     {
-      "id": "c7bde7c88bce8422",
-      "title": "Mythos Mätresse",
-      "date_start": "2027-10-09",
+      "id": "73e3f30502296903",
+      "title": "Etikette und Intrigen",
+      "date_start": "2027-10-10",
       "source": "schloss"
     },
     {
-      "id": "d165c1371cad69f6",
-      "title": "Schaurig schön",
-      "date_start": "2027-10-09",
+      "id": "2b9367d789df59df",
+      "title": "Revolution im Kleiderschrank",
+      "date_start": "2027-10-10",
+      "source": "schloss"
+    },
+    {
+      "id": "48df7615b9d9c496",
+      "title": "Die Diebin",
+      "date_start": "2027-10-10",
       "source": "schloss"
     }
   ]

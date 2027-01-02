@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2027-01-01T02:21:06.106061+01:00",
+  "scraped_at": "2027-01-02T02:13:51.150863+01:00",
   "city": "markgroeningen",
   "event_count": 275,
   "flagged_count": 0,
@@ -11,9 +11,9 @@
     "markgroeningen": 275
   },
   "sources_failed": [],
-  "data_hash": "7d8bf34eea958aa6",
+  "data_hash": "ebe07b18c590e181",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 01.01.2027. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 02.01.2027. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "markgroeningen": 1.0
@@ -27,14 +27,14 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 22.8,
-    "runtime_delta_vs_baseline": -0.05,
+    "runtime_minutes": 16.4,
+    "runtime_delta_vs_baseline": -0.317,
     "source_health": {
       "markgroeningen": 1.0
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
-    "status": "healthy",
-    "generated_at": "2027-01-01T02:23:38.231566+01:00"
+    "status": "warning",
+    "generated_at": "2027-01-02T02:17:17.567135+01:00"
   }
 }

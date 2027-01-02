@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2027-01-01T02:12:27.368908+01:00",
+  "scraped_at": "2027-01-02T02:12:04.732508+01:00",
   "city": "moeglingen",
   "event_count": 18,
   "flagged_count": 0,
@@ -11,9 +11,9 @@
     "moeglingen": 18
   },
   "sources_failed": [],
-  "data_hash": "6276e5aa5a60535b",
+  "data_hash": "b452b03a2a026ce9",
   "disclaimer": "Die auf rausgucken.de angezeigten Veranstaltungsinformationen werden automatisch von öffentlich zugänglichen Webseiten gesammelt. Trotz größtmöglicher Sorgfalt übernehmen wir keine Gewähr für die Richtigkeit, Vollständigkeit oder Aktualität der Daten. Bitte überprüfen Sie alle Angaben auf der jeweiligen Originalseite (siehe original_url jedes Eintrags) bevor Sie teilnehmen.",
-  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 01.01.2027. Bitte Originalseite prüfen.",
+  "disclaimer_note": "Alle Angaben ohne Gewähr. Stand: 02.01.2027. Bitte Originalseite prüfen.",
   "pipeline_version": "multi-city-v2",
   "source_health": {
     "moeglingen": 0.99
@@ -27,14 +27,14 @@
     "flagged_rate_current": 0.0,
     "flagged_rate_4week_avg": 0.0,
     "trend": "stable",
-    "runtime_minutes": 22.8,
-    "runtime_delta_vs_baseline": -0.05,
+    "runtime_minutes": 16.4,
+    "runtime_delta_vs_baseline": -0.317,
     "source_health": {
       "moeglingen": 0.99
     },
     "count_drift_warnings": {},
     "quarantined_sources": [],
-    "status": "healthy",
-    "generated_at": "2027-01-01T02:23:38.934648+01:00"
+    "status": "warning",
+    "generated_at": "2027-01-02T02:17:18.261439+01:00"
   }
 }
